@@ -1,4 +1,4 @@
-// Aula 37, parte B: recebimento do título 64090 (falas 11, 12, nova 13 e 14; a baixa a receber não pede NF nem forma). Antes de inicioUtil (cortado) abre Contas a Receber.
+// Aula 37, parte B: recebimento do título lançado na parte A (aba Em aberto) (falas 11, 12, nova 13 e 14; a baixa a receber não pede NF nem forma). Antes de inicioUtil (cortado) abre Contas a Receber.
 // Aula 37: contas a receber. Financeiro → Contas a Pagar / Receber → Contas a Receber → + Novo Lançamento:
 // Agropecuária Boa Esperança; cliente José Antônio Ribeiro (fictício); Recibo 0001; operação 1.02.01.01.003 Prestação de serviço;
 // "Serviço de plantio — 100 ha na Gleba Sul"; R$ 15.000,00 à vista, vencimento hoje; PIX, BANCO DO BRASIL; Safra 2026/2027;
@@ -36,7 +36,7 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 
   await p.goto('https://web.arato.agr.br/financeiro/receber', { waitUntil: 'networkidle' }); await pausa(p, 3000); await p.mouse.move(900, 700); await pausa(p, 500);
   const inicioUtil = (Date.now() - t0) / 1000;
-  const tit = () => V(p.getByText('64090', { exact: true }));
+  const tit = () => V(p.getByText(/Serviço de plantio — 100 ha/));
   await fala(1, async () => { await pausa(p, 600); await tenta(V(p.getByText(/Serviço de plantio — 100 ha/))); await pausa(p, 1500); await clicar(p, tit(), 600); });
   await fala(2, async () => { await pausa(p, 800); await clicar(p, V(p.getByRole('button', { name: /Baixar/ })), 600); });
   await fala(3, async () => { await pausa(p, 800); const B = V(p.locator('[role=dialog], dialog[open], [data-arato-overlay="true"]').filter({ hasText: 'Baixar Lançamento' }));

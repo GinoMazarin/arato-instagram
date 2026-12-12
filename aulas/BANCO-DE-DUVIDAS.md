@@ -97,7 +97,7 @@
 
 | 69 | "Filtrei por produtor e, ao voltar para Contas a Pagar, o filtro **sumiu**." | O filtro de produtor não fica salvo ao recarregar ou navegar; na conta Raccolto a lista sem filtro mostra a folha de teste (salários). Para o Gino: lembrar o último filtro por usuário. |
 
-| 70 | "Dei baixa numa conta a receber e o título **sumiu de todas as abas**, inclusive Baixados." | Título 64090 (José Antônio Ribeiro, serviço de plantio, R$ 15.000,00): após Confirmar Baixa ele sai de Em aberto, mas não aparece em Todos nem em Baixados (mesmo com vencimento de 01/01/2026 a 31/12/2027). No Contas a Pagar, a parcela baixada (64088) continua visível. Para o Gino: conferir a baixa no Contas a Receber. |
+| 70 | (corrigido em 12/12/2026) "Dei baixa numa conta a receber e o título **sumiu de todas as abas**, inclusive Baixados." | Título 64090 (José Antônio Ribeiro, serviço de plantio, R$ 15.000,00): após Confirmar Baixa ele sai de Em aberto, mas não aparece em Todos nem em Baixados (mesmo com vencimento de 01/01/2026 a 31/12/2027). No Contas a Pagar, a parcela baixada (64088) continua visível. Para o Gino: conferir a baixa no Contas a Receber. |
 
 | 71 | "Excluí a carga e o **título a receber dela continuou lá**." | Ao excluir a carga ROM-0001 (primeira tentativa da Aula 35), o aviso já dizia que o título não seria apagado: ficou o 64086 "Receita Grãos — Trading Exemplo S.A. (ROM-0001)", além do 64087 da carga atual. Para o Gino: excluir o título junto com a carga, ou oferecer essa opção. |
 

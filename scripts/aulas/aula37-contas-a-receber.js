@@ -2,7 +2,7 @@
 // Agropecuária Boa Esperança; cliente José Antônio Ribeiro (fictício); Recibo 0001; operação 1.02.01.01.003 Prestação de serviço;
 // "Serviço de plantio — 100 ha na Gleba Sul"; R$ 15.000,00 à vista, vencimento hoje; PIX, BANCO DO BRASIL; Safra 2026/2027;
 // Soja 26/27 Boa Esperança; CC 1 — Agricultura → Salvar → título → Baixar → (Baixar sem NF) → Confirmar Baixa.
-// Locução audio37 (falas 2–3 e 12 da Aula 36).
+// PARTE=A grava só as falas 1–10 (o recebimento é a parte B, aula37b-recebimento.js). Locução audio37 (falas 2–3 e 12 da Aula 36).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
@@ -53,6 +53,7 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
     const c = S('Soja 26/27 Boa'); const o = await c.evaluate(e => [...e.options].find(x => /Soja 26\/27 Boa Esperança/.test(x.text))?.value); await sel(c, o, 600); await sel(S('Agricultura'), { label: '1 — Agricultura' }, 600); });
   await p.screenshot({ path: `${SAIDA}/aula37-form.png`, fullPage: true });
   await fala(10, async () => { await tenta(m().getByText('À Vista', { exact: true })); await pausa(p, 1200); await clicar(p, V(m().getByRole('button', { name: /Salvar Lançamento/ })), 500); await conf(); await pausa(p, 1000); });
+  if (process.env.PARTE !== 'A') {
   const tit = () => V(p.getByText(/Serviço de plantio/).first());
   await fala(11, async () => { await pausa(p, 800); await tenta(tit()); await pausa(p, 1500); await clicar(p, tit(), 600); });
   await fala(12, async () => { await pausa(p, 800); await clicar(p, V(p.getByRole('button', { name: /Baixar/ })), 600); });
@@ -62,6 +63,7 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
     await tenta(I(3)); await pausa(p, 700); await tenta(I(4)); await pausa(p, 500); await escolher(p, I(6), { label: 'PIX' }, 400); await escolher(p, I(7), { label: 'BANCO DO BRASIL' }, 400);
     await clicar(p, V(p.getByRole('button', { name: 'Confirmar Baixa' })), 400); await conf(); });
   await fala(15, async () => { await fecha(); await pausa(p, 800); await tenta(tit()); await pausa(p, 1500); await tenta(p.getByText(/Recebido:/).first()); });
+  }
   await p.screenshot({ path: `${SAIDA}/aula37-final.png` });
   await pausa(p, 1500);
   const video = p.video(); await ctx.close(); await b.close();
