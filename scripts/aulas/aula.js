@@ -23,8 +23,8 @@ const CURSOR = `
 })();`;
 
 async function abrir(pastaVideo, sessao) {
-  const b = await chromium.launch();
-  const ctx = await b.newContext({ viewport: { width: 1920, height: 1080 }, recordVideo: pastaVideo ? { dir: pastaVideo, size: { width: 1920, height: 1080 } } : undefined, storageState: sessao });
+  const b = await chromium.launch({ args: ['--lang=pt-BR'] });
+  const ctx = await b.newContext({ locale: 'pt-BR', timezoneId: 'America/Cuiaba', viewport: { width: 1920, height: 1080 }, recordVideo: pastaVideo ? { dir: pastaVideo, size: { width: 1920, height: 1080 } } : undefined, storageState: sessao });
   await ctx.addInitScript(CURSOR);
   const p = await ctx.newPage();
   p.__pos = { x: 960, y: 540 };

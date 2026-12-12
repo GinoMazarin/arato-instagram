@@ -101,4 +101,8 @@
 
 | 71 | "Excluí a carga e o **título a receber dela continuou lá**." | Ao excluir a carga ROM-0001 (primeira tentativa da Aula 35), o aviso já dizia que o título não seria apagado: ficou o 64086 "Receita Grãos — Trading Exemplo S.A. (ROM-0001)", além do 64087 da carga atual. Para o Gino: excluir o título junto com a carga, ou oferecer essa opção. |
 
+| 72 | "No detalhe do título da carga aparece **500.000 sc**." | Detalhes do lançamento 64086/64087: "Faturamento de romaneio ROM-0001 · 500.000 sc" para uma carga de 500 sc. Para o Gino: conferir a formatação. |
+
+| 73 | "Na previsão de gastos, digitei 3000000 e virou **3 milhões**." | O campo Valor previsto não tem máscara de centavos (ao contrário do Contas a Pagar, onde 480000 vira 4.800,00). Para o Gino: padronizar a máscara. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
