@@ -75,7 +75,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 5. Financeiro
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 36 | Contas a pagar | Financeiro → Contas a Pagar (lançar, parcelar, baixar, vincular NF) | ⏳ |
+| 36 | Contas a pagar | Financeiro → Contas a Pagar / Receber → Contas a Pagar (filtro, novo lançamento parcelado, baixa) | ✅ `aula36-contas-a-pagar.mp4` (2min16). Lista sem filtro (salários reais) borrada. |
 | 37 | Contas a receber | Contas a Receber | ⏳ |
 | 38 | Adiantamentos e previsão de gastos | Adiantamentos a Fornecedores; Previsão de Gastos | ⏳ |
 | 39 | Folha de pagamento | Folha de Pagamento; Folha — Empresa; relatório da folha | ⏳ |

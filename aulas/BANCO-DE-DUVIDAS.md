@@ -93,4 +93,8 @@
 
 | 67 | "Na NF-e emitida pela carga, a aba Transporte veio com a placa e os pesos, mas **sem a transportadora**." | A carga ROM-0001 tinha Transportes Exemplo Ltda, mas a razão social da transportadora ficou vazia na nota. Para o Gino: levar a transportadora da carga para a NF-e. |
 
+| 68 | "Na tela de baixa aparece **Rota: /api/financeiro/baixar (mesma da tela real)**." | Texto técnico de desenvolvimento visível ao usuário em Baixar Lançamento. Para o Gino: remover. |
+
+| 69 | "Filtrei por produtor e, ao voltar para Contas a Pagar, o filtro **sumiu**." | O filtro de produtor não fica salvo ao recarregar ou navegar; na conta Raccolto a lista sem filtro mostra a folha de teste (salários). Para o Gino: lembrar o último filtro por usuário. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._
