@@ -105,4 +105,6 @@
 
 | 73 | "Na previsão de gastos, digitei 3000000 e virou **3 milhões**." | O campo Valor previsto não tem máscara de centavos (ao contrário do Contas a Pagar, onde 480000 vira 4.800,00). Para o Gino: padronizar a máscara. |
 
+| 74 | "Na Nova Aplicação Financeira, as listas de **Conta Corrente** e **Conta Investimento** vêm vazias." | Em Financeiro → Tesouraria → Aplicações Financeiras, com Fazenda Boa Esperança ou Raccolto, os dois campos só têm "— não informado —", embora exista a Sicredi Conta Movimento (Conta Corrente, Fazenda Boa Esperança). Sem isso a aplicação não pode ser registrada. Para o Gino: conferir a carga das contas no formulário. |
+
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._

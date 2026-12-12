@@ -79,7 +79,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 37 | Contas a receber | Financeiro → Contas a Pagar / Receber → Contas a Receber (lançamento e recebimento) | ✅ `aula37-contas-a-receber.mp4` (1min38). Regravada após a correção da baixa (Banco de Dúvidas 70). |
 | 38 | Adiantamentos e previsão de gastos | Adiantamentos a Fornecedores; Previsão de Gastos; Previsto × Realizado | ✅ `aula38-adiantamento-e-previsao.mp4` (2min09). |
 | 39 | Funcionário e folha de pagamento | Cadastros → Funcionários (+ Novo); Financeiro → Folha de Pagamento (nova, salvar, fechar) → Contas a Pagar | ✅ `aula39-funcionario-e-folha.mp4` (3min01). Inclui o cadastro de funcionário. Folha — Empresa, 13º e rescisões ficam para depois. |
-| 40 | Tesouraria e aplicações | Lançamento e Operações de Tesouraria; Aplicações Financeiras | ⏳ |
+| 40 | Tesouraria e aplicações | Lançamento e Operações de Tesouraria; Contas Bancárias (conta investimento); Aplicações Financeiras | ⏸ Roteiro e script prontos (`aula40-tesouraria-e-aplicacao.js`, ensaio ok até a aplicação). Aguardando a lista de contas na Nova Aplicação (Banco de Dúvidas 74). |
 | 41 | Conciliação bancária | Conciliação Bancária; Posição Bancária | ⏳ |
 | 42 | Contratos financeiros e endividamento | Contratos Financeiros (custeio, carência); Endividamento | ⏳ |
 | 43 | Seguros e consórcios | Seguros / Apólices; Consórcios | ⏳ |
