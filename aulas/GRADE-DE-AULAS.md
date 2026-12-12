@@ -76,7 +76,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 36 | Contas a pagar | Financeiro → Contas a Pagar / Receber → Contas a Pagar (filtro, novo lançamento parcelado, baixa) | ✅ `aula36-contas-a-pagar.mp4` (2min16). Lista sem filtro (salários reais) borrada. |
-| 37 | Contas a receber | Financeiro → Contas a Pagar / Receber → Contas a Receber (lançamento e recebimento) | ✅ `aula37-contas-a-receber.mp4`. Regravada após a correção da baixa (Banco de Dúvidas 70). |
+| 37 | Contas a receber | Financeiro → Contas a Pagar / Receber → Contas a Receber (lançamento e recebimento) | ✅ `aula37-contas-a-receber.mp4` (1min38). Regravada após a correção da baixa (Banco de Dúvidas 70). |
 | 38 | Adiantamentos e previsão de gastos | Adiantamentos a Fornecedores; Previsão de Gastos; Previsto × Realizado | ✅ `aula38-adiantamento-e-previsao.mp4` (2min09). |
 | 39 | Folha de pagamento | Folha de Pagamento; Folha — Empresa; relatório da folha | ⏳ |
 | 40 | Tesouraria e aplicações | Lançamento e Operações de Tesouraria; Aplicações Financeiras | ⏳ |
