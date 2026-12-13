@@ -68,3 +68,8 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | qua 09/12 | Story de continuidade (IG 18501990400108863 · FB 1879829466694931) | IG + FB | Gino pediu para apagar ("continua sem carrossel"). A API não deixa (mesma limitação). **O Gino apaga pelo app.** Carrossel conferido pela API: IG 18080267033758317 está no perfil, https://www.instagram.com/p/DguW3eLjnQy/ | |
 | qui 10/12 12:00 | Story interação (qui-1200-interacao.jpg) | IG + FB | **publicado** | Story IG 18461251474124916 · Story FB 1695259835549415 |
 | qui 10/12 19:00 | Story CTA (qui-1900-cta.jpg) | IG + FB | **publicado** | Story IG 18152956879559911 · Story FB 1603073051586451 |
+
+## Carrossel diário "Agro em 1 minuto" (plano de arranque, Collab com @ginomigotto)
+| Data | Notícias | Status | ids |
+|---|---|---|---|
+| dom 13/12 06:30 | Soja +0,70% na semana; fertilizantes −19,3%; diesel R$ 7,11; chuva de 170 mm no RS (compilados/2026-12-13) | aprovado pelo Gino ("Sim"), agendado (trig_01H6MPZ8tEEUnWi92v7WgpqF) | |
