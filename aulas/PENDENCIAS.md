@@ -2,8 +2,11 @@
 
 ## A. Aulas bloqueadas por correção no sistema
 1. ~~Aula 40~~ e ~~Aula 42 (Garantias)~~: gravadas em 13/12/2026 depois das correções 74 e 77.
-2. **Aula 46 · final da GNRE** (salvar) espera o item 84; **Triangulação de NF** espera o item 85 (falas e script prontos: `GNRE_SALVA=1`, `TRI=1`).
-3. **Aula 49 · salvar a parceria** espera o item 89 (`PARC_SALVA=1`).
+2. **Aula 46**: GNRE e menu da Triangulação corrigidos e regravados; falta **salvar a triangulação** (item 96, `TRI_SALVA=1`).
+3. **Aula 49 · salvar a parceria** espera o item 89 (`PARC_SALVA=1`) — conferido em 13/12: ainda 404.
+3b. **Aula 50 · carregar os NCMs** espera o item 90 (permissão do usuário demo) — conferido em 13/12: ainda bloqueado.
+3c. **Aula 52 · DRE por Empresa**: abre (item 91 corrigido), mas sai zerada (item 97).
+3d. **Aula 53 · criar a regra de rateio**: centros de custo aparecem (item 93 corrigido), mas salvar dá erro nas linhas (item 98, `RATEIO_SALVA=1`).
 
 ## B. Aulas ainda a fazer na grade
 3. ~~21b~~ · Corrigir romaneio lançado errado — pronta.
@@ -55,18 +58,21 @@
 - **81** · "OG sem descrição" no Financeiro por Classificação.
 - **82** · Titular duplicado no Carregar certificado A1.
 - **83** · Card da aplicação mostra a conta corrente como código (UUID).
-- **84** · Criar GNRE dá erro 400 (data vazia).
-- **85** · Triangulação de NF desabilitada no menu.
+- ~~84~~ · Criar GNRE dá erro 400 (data vazia). **Corrigido.**
+- ~~85~~ · Triangulação de NF desabilitada no menu. **Corrigido.**
 - **86** · Aporte em aplicação sem titular → fora do LCDPR.
 - **87** · Apuração do eSocial diverge da folha fechada.
 - **88** · Preparação contábil lista pendências por código interno.
 - **89** · Salvar Parceria: tabela `parcerias` inexistente (404).
 - **90** · Usuário demo sem permissão para carregar os padrões de NCM.
-- **91** · DRE por Empresa: coluna `empresas.cnpj` inexistente.
+- ~~91~~ · DRE por Empresa: coluna `empresas.cnpj` inexistente. **Corrigido.**
 - **92** · DRE Agrícola e Margens por Safra abrem a mesma tela.
-- **93** · Nova Regra de rateio sem lista de Centros de Custo.
+- ~~93~~ · Nova Regra de rateio sem lista de Centros de Custo. **Corrigido.**
 - **94** · Taxas de Referência com meses fora de ordem.
 - **95** · Olívia mostra markdown cru (asteriscos).
+- **96** · Salvar triangulação: tabela `triangulacoes` inexistente.
+- **97** · DRE por Empresa zerada.
+- **98** · Regra de rateio: tabela `regras_rateio_linhas` inexistente.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.

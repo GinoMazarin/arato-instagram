@@ -78,7 +78,7 @@ const SALVAR = process.env.SALVAR !== '0';
     await digita(V(m().getByPlaceholder('Ex: 001/2026')), 'CTR-2026/006', 300, 70);
     await tenta(m().locator('select').filter({ hasText: 'Milho 1ª' }));
     await digita(V(m().getByPlaceholder('0', { exact: true })), '5000', 300, 100);
-    await digita(V(m().getByPlaceholder('0,00')), '11800', 300, 100);
+    await digita(V(m().getByPlaceholder('0,00')), '118,00', 300, 100);
   });
   await fala(15, async () => {
     await clicar(p, V(m().getByText('— Selecionar —')), 500); await clicar(p, V(m().getByText('Agropecuária Boa Esperança', { exact: true })), 500);
@@ -87,8 +87,10 @@ const SALVAR = process.env.SALVAR !== '0';
     await clicar(p, V(m().getByRole('button', { name: /Próximo/ })), 600);
   });
   await fala(16, async () => { await pausa(p, 800); for (const c of ['CFOP 5101', 'CFOP 5108', 'CFOP 5923']) { await tenta(m().getByText(c, { exact: true })); await pausa(p, 900); } await shot('tri');
-    await clicar(p, V(m().getByRole('button', { name: /Salvar e gerar documentos/ })), 500); await conf(); });
-  await fala(17, async () => { await pausa(p, 800); await tenta(p.getByText(/CTR-2026\/006/).first()); await shot('final'); });
+    const sv = V(m().getByRole('button', { name: /Salvar e gerar documentos/ }));
+    if (process.env.TRI_SALVA === '1') { await clicar(p, sv, 500); await conf(); } else { await moverPara(p, sv); await pausa(p, 1500); const c = V(m().getByRole('button', { name: /^(Cancelar|✕)$/ })); if (await c.count()) await clicar(p, c, 500); else await p.keyboard.press('Escape'); } });
+  // Salvar triangulação dá 404 (tabela triangulacoes inexistente, Banco de Dúvidas 96): fala 17 só com TRI_SALVA=1.
+  if (process.env.TRI_SALVA === '1') await fala(17, async () => { await pausa(p, 800); await tenta(p.getByText(/CTR-2026\/006/).first()); await shot('final'); });
   await pausa(p, 1500);
   const video = p.video(); await ctx.close(); await b.close();
   const caminho = await video.path();

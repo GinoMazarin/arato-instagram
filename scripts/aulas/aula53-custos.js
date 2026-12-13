@@ -4,7 +4,7 @@
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '7.58,1.83,1.80,1.75,11.62,7.44,6.37,5.04,8.67,6.71,5.98,13.01').split(',').map(Number);
+const DUR = (process.env.DUR || '7.58,1.83,1.80,1.75,11.62,7.44,6.37,5.04,8.67,6.71,5.98,13.01,7.13').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 const SALVAR = process.env.SALVAR !== '0';
 
@@ -68,7 +68,9 @@ const SALVAR = process.env.SALVAR !== '0';
     await tenta(r.getByText('Atribuído', { exact: true })); await pausa(p, 900); await clicar(p, V(r.getByText('Por Área Plantada', { exact: true })), 700);
     await sel(V(r.locator('select').nth(0)), 'Fazenda Boa Esperança', 600); await sel(V(r.locator('select').nth(1)), 'Safra 2026/2027', 900);
     await digita(V(r.getByPlaceholder('Ex: Regra Soja 25/26')), 'Rateio Administrativo 26/27', 300, 40); await tenta(r.getByText(/Soja · 2400 ha/)); await pausa(p, 800); await shot('regra');
-    await tenta(r.getByRole('button', { name: /Criar Regra/ })); await pausa(p, 1000); await clicar(p, V(r.getByRole('button', { name: 'Cancelar', exact: true })), 500); });
+    await clicar(p, V(r.getByText('7 · Administrativo', { exact: true })), 600);
+    const cr = V(r.getByRole('button', { name: /Criar Regra/ })); if (process.env.RATEIO_SALVA === '1') { await clicar(p, cr, 600); await conf(); } else { await moverPara(p, cr); await pausa(p, 1000); await clicar(p, V(r.getByRole('button', { name: 'Cancelar', exact: true })), 500); } });
+  if (process.env.RATEIO_SALVA === '1') await fala(13, async () => { await pausa(p, 800); await tenta(p.getByText('Rateio Administrativo 26/27').first()); await pausa(p, 1500); await tenta(p.getByText(/Por Área|Área Plantada/).last()); await shot('regra-lista'); });
   await pausa(p, 1500);
   const video = p.video(); await ctx.close(); await b.close();
   const caminho = await video.path();

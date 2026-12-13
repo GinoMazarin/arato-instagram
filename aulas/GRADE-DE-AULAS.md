@@ -89,7 +89,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 45 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ✅ `aula45-certificado-e-certidoes.mp4` (1min53). Certificado só mostrado (formulário cancelado, nada carregado). CND Federal fictícia cadastrada. |
-| 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ✅ parcial `aula46-pendencias-e-gnre.mp4` (1min22). GNRE só preenchida (salvar dá erro, Banco de Dúvidas 84); Triangulação desabilitada no menu (85) — falas e script prontos. |
+| 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ✅ `aula46-pendencias-gnre-triangulacao.mp4` (2min05). Regravada após as correções 84 e 85. Triangulação mostrada sem salvar (tabela inexistente, Banco de Dúvidas 96). |
 | 47 | LCDPR | Fiscal → Obrigações → LCDPR | ✅ `aula47-lcdpr.mp4` (1min35). Cadastro LCDPR (CAEPF, contador), Auditoria, Importação, Exportação. Produtor de exemplo é PJ: livro vazio (falta um produtor PF de exemplo para mostrar o livro cheio). |
 | 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ✅ `aula48-contabil-e-esocial.mp4` (1min29). Só leitura. |
 | 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ✅ parcial `aula49-parceria-e-ibs.mp4` (1min54). Parceria preenchida e não salva (Banco de Dúvidas 89); IBS/CBS completo. |
