@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "mcp__HeyGen__publish_video_to_social_platforms"
+      "mcp__HeyGen__publish_video_to_social_platforms",
+      "mcp__Windsor_ai__execute_action"
     ]
   }
 }
