@@ -3,10 +3,11 @@
 ## A. Aulas bloqueadas por correção no sistema
 1. ~~Aula 40~~ e ~~Aula 42 (Garantias)~~: gravadas em 13/12/2026 depois das correções 74 e 77.
 2. **Aula 46 · final da GNRE** (salvar) espera o item 84; **Triangulação de NF** espera o item 85 (falas e script prontos: `GNRE_SALVA=1`, `TRI=1`).
+3. **Aula 49 · salvar a parceria** espera o item 89 (`PARC_SALVA=1`).
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
-4. **Bloco 6 · Fiscal (49 a 51)** (45 a 48 prontas): parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
+4. **Bloco 6 · Fiscal (50 e 51)** (45 a 49 prontas): parâmetros e operações fiscais; relatórios de notas.
 5. **Bloco 7 · Resultados (52 a 55)**: DRE e margens; custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
@@ -59,6 +60,7 @@
 - **86** · Aporte em aplicação sem titular → fora do LCDPR.
 - **87** · Apuração do eSocial diverge da folha fechada.
 - **88** · Preparação contábil lista pendências por código interno.
+- **89** · Salvar Parceria: tabela `parcerias` inexistente (404).
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
