@@ -43,7 +43,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 19 | Recomendações agronômicas | Produção → Monitoramento → Recomendações Agronômicas | ✅ `aula19-recomendacoes.mp4` (2min15) |
 | 20 | Pragas, doenças e chuva | Produção → Monitoramento → Pragas & Doenças; Pluviometria | ✅ `aula20-pragas-doencas-e-chuva.mp4` (2min34) |
 | 21 | Colheita e romaneio | Produção → Colheita → Colheita, Romaneios de Produção, Classificação de Grãos | ✅ (layout novo; colheita do Talhão 01 com um romaneio de 500 sc no Silo Boa Esperança; sem finalizar) |
-| 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ⏳ |
+| 21b | Corrigir romaneio lançado errado | Romaneio de Entrada → Abrir → ↩ Estornar entrada → volta a Rascunho → corrigir ou ✕ excluir (aula curta de correção) | ✅ `aula21b-estornar-romaneio.mp4` (1min06). Romaneio 0002 criado errado só para a aula e excluído no fim. |
 | 22 | Combustível: saldo inicial e abastecimento | Comercial & Logística → Relatórios → Posição de Insumos (Ajuste de saldo); Produção → Máquinas → Abastecimento de Máquinas | ✅ `aula22-combustivel-saldo-e-abastecimento.mp4` (3min07). Saldo inicial do Comboio por ajuste de estoque (inventário físico), não por compra. Manutenção e custos por máquina ficam para depois. |
 
 ## Bloco 3. Compras, notas e estoque
@@ -108,8 +108,8 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 56 | Olívia, aprendizado e suporte | Ajuda → Aprendizado; Suporte Remoto; Olívia (assistente) | ✅ `aula56-olivia-e-suporte.mp4` (1min24). Resposta real da Olívia. |
-| 57 | App Campo | App mobile do operador (se a conta de teste tiver o módulo) | ⏳ |
-| 58 | Algodão (add-on) | Módulo Algodão (se habilitado na conta de teste) | ⏳ |
+| 57 | App Campo | App mobile do operador (se a conta de teste tiver o módulo) | ⏸ Não há App Campo na versão web (/app e /campo: "Este módulo não existe"). |
+| 58 | Algodão (add-on) | Módulo Algodão (se habilitado na conta de teste) | ⏸ Módulo bloqueado na conta Raccolto ("contratado à parte"). |
 
 **Regras de produção:** só conta de teste; dados fictícios com selo EXEMPLO; nada publicado sem o "sim" do Gino;
 erros e estranhezas da gravação viram linha no `BANCO-DE-DUVIDAS.md`.

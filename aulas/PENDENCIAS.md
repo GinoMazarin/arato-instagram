@@ -6,10 +6,10 @@
 3. **Aula 49 · salvar a parceria** espera o item 89 (`PARC_SALVA=1`).
 
 ## B. Aulas ainda a fazer na grade
-3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
+3. ~~21b~~ · Corrigir romaneio lançado errado — pronta.
 4. ~~Bloco 6 · Fiscal~~: 45 a 51 prontas (com as partes pendentes dos itens 84, 85, 89 e 90).
 5. ~~Bloco 7 · Resultados~~: 52 a 55 prontas (faltam DRE por Empresa — item 91 — e criar regra de rateio — item 93).
-6. **Bloco 8 (57 e 58)** (56 pronta): App Campo; Algodão (se a conta tiver os módulos).
+6. **Bloco 8 (57 e 58)** (56 pronta): App Campo não existe na versão web; Algodão bloqueado na conta (contratado à parte). Precisa de liberação do Gino.
 
 ## C. Temas deixados "para depois" dentro de aulas prontas
 7. Bloco 4 · Logística e fiscal de saída:
