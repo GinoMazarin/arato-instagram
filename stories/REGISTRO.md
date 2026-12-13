@@ -72,4 +72,5 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 ## Carrossel diário "Agro em 1 minuto" (plano de arranque, Collab com @ginomigotto)
 | Data | Notícias | Status | ids |
 |---|---|---|---|
-| dom 13/12 06:30 | Soja +0,70% na semana; fertilizantes −19,3%; diesel R$ 7,11; chuva de 170 mm no RS (compilados/2026-12-13) | aprovado pelo Gino ("Sim"), agendado (trig_01H6MPZ8tEEUnWi92v7WgpqF) | |
+| dom 13/12 06:30 | Soja +0,70% na semana; fertilizantes −19,3%; diesel R$ 7,11; chuva de 170 mm no RS (compilados/2026-12-13) | **publicado**: IG ~06:47 (Collab convite @ginomigotto); FB só ~12:05 (a chamada das 06:30 ficou presa em pedido de permissão) | Carrossel IG 18090414461321328 · FB 1494933203703982_122100344067580415 |
+| dom 13/12 12:00 | Story leve (dom-1200.jpg) | **publicado** | Story IG 17922885597540507 · Story FB 30075829888701190 |
