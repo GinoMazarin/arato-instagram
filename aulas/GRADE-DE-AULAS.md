@@ -83,7 +83,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 41 | Conciliação bancária | Conciliação Bancária; Posição Bancária | ✅ `aula41-conciliacao-bancaria.mp4` (1min48). Extrato OFX fictício da Sicredi: boleto do armazém (Baixar e Conciliar) e tarifa (+ Tesouraria com regra). |
 | 42 | Contratos financeiros e endividamento | Contratos Financeiros (custeio, carência); Endividamento | ✅ `aula42-contrato-financeiro.mp4` (2min28). Custeio BB R$ 1 milhão: liberação, parcela, centro de custo, Endividamento. Garantias ficam de fora até corrigir o Banco de Dúvidas 77. |
 | 43 | Seguros e consórcios | Seguros / Apólices; Consórcios | ✅ `aula43-seguros-e-consorcios.mp4` (2min34). Apólice do Trator 01 (prêmio em 3×) e consórcio de colheitadeira (plano de 100 parcelas lançado no CP). Lista de seguradoras borrada. Sinistros e contemplação ficam para depois. |
-| 44 | Fluxo de caixa e relatórios | CP/CR; Fluxo Previsto e Realizado; Gastos por Classificação; Movimentos de Tesouraria; Posição de Comercialização | ⏳ |
+| 44 | Fluxo de caixa e relatórios | CP/CR; Fluxo Previsto e Realizado; Gastos por Classificação; Movimentos de Tesouraria; Posição de Comercialização | ✅ `aula44-fluxo-e-relatorios.mp4` (1min51). Só leitura. Posição de Comercialização fica para a aula de comercialização. |
 
 ## Bloco 6. Fiscal e obrigações
 | # | Aula | Telas | Status |
