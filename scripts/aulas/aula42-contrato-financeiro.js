@@ -96,6 +96,8 @@ const SALVAR = process.env.SALVAR !== '0';
     await pausa(p, 1000); await clicar(p, V(m().getByRole('button', { name: /Salvar Parcelas e Lançar no CP/ })), 500); await conf();
     await shot('pagamento');
   });
+  // Fala 14 (Garantias) fora: a aba dá erro de banco "matricula_id" (Banco de Dúvidas 77). Volta quando corrigir.
+  if (process.env.GARANTIA === '1') {
   await fala(14, async () => {
     await aba('Garantias');
     await sel(S('Alienação Fiduciária'), 'Hipoteca', 500);
@@ -105,6 +107,7 @@ const SALVAR = process.env.SALVAR !== '0';
     await clicar(p, V(m().getByRole('button', { name: /\+ Adicionar/ })), 500); await conf();
     await shot('garantia');
   });
+  }
   await fala(15, async () => {
     await aba('Centro de Custo');
     await sel(S('Safra / Ciclo'), 'Soja — Soja 26/27 Boa Esperança', 500);
