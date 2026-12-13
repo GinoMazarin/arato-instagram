@@ -1,0 +1,9 @@
+{
+ "cenas": [
+  {"foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-011_cultivo_de_milho", "texto": "Quantas sacas você precisa colher *só para empatar?*"},
+  {"foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-025_cultivo_de_milho", "texto": "No milho do MT, a conta dá *93 sacas por hectare.*", "fonte": "Raccolto Gestão (10/12/2026)"},
+  {"foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-013_colheitadeira_em_operacao", "texto": "Abaixo disso, você *pagou para plantar.*"},
+  {"foto": "catalogo/Imagens/02_Operacoes_agricolas/02-023_operacao_de_plantio", "texto": "E o número muda por talhão: *terra, adubo, frete e juros.*"},
+  {"foto": "catalogo/Imagens/02_Operacoes_agricolas/02-017_operacao_de_colheita", "texto": "*Manda para o seu sócio* e façam essa conta juntos."}
+ ]
+}

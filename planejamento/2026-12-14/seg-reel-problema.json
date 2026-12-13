@@ -1,0 +1,9 @@
+{
+ "cenas": [
+  {"foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-017_colheitadeira_durante_a_colheita", "texto": "Colheu 62 sacas por hectare. *Quantas eram suas?*"},
+  {"foto": "catalogo/Imagens/05_Comercializacao_e_logistica/05-013_caminhao_graneleiro_aguarda_carregamento", "texto": "Na terra arrendada do MT, o arrendamento leva *10 sacas por hectare.*", "fonte": "Biond Agro, via Canal Rural (08/12/2026)"},
+  {"foto": "catalogo/Imagens/05_Comercializacao_e_logistica/05-018_graos_para_classificacao", "texto": "Pago tudo, a margem média fica em *1,8 saca por hectare.*", "fonte": "Biond Agro, via Canal Rural (08/12/2026)"},
+  {"foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-014_colheitadeira_no_horizonte_durante_a_safra", "texto": "Uma quebra pequena ou um frete mais caro e *a safra fecha no zero.*"},
+  {"foto": "catalogo/Imagens/02_Operacoes_agricolas/02-019_operacao_de_colheita", "texto": "*Manda para quem decide a venda* na sua fazenda."}
+ ]
+}
