@@ -6,7 +6,7 @@
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
-4. **Bloco 6 · Fiscal (47 a 51)** (45 e 46 prontas): LCDPR; preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
+4. **Bloco 6 · Fiscal (48 a 51)** (45 a 47 prontas): preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
 5. **Bloco 7 · Resultados (52 a 55)**: DRE e margens; custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
@@ -19,7 +19,8 @@
 10. **Contratos de grãos**: aditivos e novo contrato pelo saldo.
 11. **Folha**: folha da empresa, 13º e rescisões.
 12. **Seguros e consórcios**: sinistros e contemplação.
-13. **Posição de Comercialização**: entra na aula de comercialização.
+13. **LCDPR com livro cheio**: precisa de um produtor pessoa física de exemplo.
+14. **Posição de Comercialização**: entra na aula de comercialização.
 
 ## D. Banco de Dúvidas: itens com pedido ao Gino (Gino avisou em 13/12 que as correções estão em produção; 74 e 77 conferidos, os demais a conferir quando a tela voltar a aparecer)
 - **25** · Ano de fabricação mostra 2.022.
@@ -55,9 +56,11 @@
 - **83** · Card da aplicação mostra a conta corrente como código (UUID).
 - **84** · Criar GNRE dá erro 400 (data vazia).
 - **85** · Triangulação de NF desabilitada no menu.
+- **86** · Aporte em aplicação sem titular → fora do LCDPR.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
 - A regra automática da tarifa "TARIFA PACOTE DE SERVICOS" não foi criada: a 2ª confirmação ficou pendente na gravação (item 76).
 - CND Federal fictícia (EX0001.2026.1234, válida até 30/05/2027) da Agropecuária Boa Esperança: entra nas informações complementares das NF-e desse produtor enquanto válida.
 - Fornecedor fictício "Trading Destino Exemplo Ltda" (CNPJ 22.333.444/0001-81), criado para a triangulação.
+- CAEPF fictício 12345678900012 na Fazenda Boa Esperança e contador fictício "Contabilidade Exemplo Ltda" no Cadastro LCDPR.
