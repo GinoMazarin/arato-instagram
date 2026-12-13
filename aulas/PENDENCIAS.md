@@ -22,7 +22,7 @@
 9. **Relatório de Pedidos de Compra**; **SIEG**, que precisa de uma chave na conta.
 10. **Contratos de grãos**: aditivos e novo contrato pelo saldo.
 11. **Folha**: folha da empresa, 13º e rescisões.
-12. **Seguros e consórcios**: sinistros e contemplação.
+12. ~~Seguros e consórcios: sinistros e contemplação~~ — Aula 43b pronta.
 13. **LCDPR com livro cheio**: precisa de um produtor pessoa física de exemplo.
 14. **Posição de Comercialização**: entra na aula de comercialização.
 
