@@ -6,7 +6,7 @@
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
-4. **Bloco 6 · Fiscal (48 a 51)** (45 a 47 prontas): preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
+4. **Bloco 6 · Fiscal (49 a 51)** (45 a 48 prontas): parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
 5. **Bloco 7 · Resultados (52 a 55)**: DRE e margens; custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
@@ -57,6 +57,8 @@
 - **84** · Criar GNRE dá erro 400 (data vazia).
 - **85** · Triangulação de NF desabilitada no menu.
 - **86** · Aporte em aplicação sem titular → fora do LCDPR.
+- **87** · Apuração do eSocial diverge da folha fechada.
+- **88** · Preparação contábil lista pendências por código interno.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
