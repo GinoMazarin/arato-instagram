@@ -20,7 +20,7 @@
    - **Não exigem:** CT-e, acerto de frete (TAC), retorno de armazém, romaneios de transferência, cargas em trânsito.
 8. **Mapa de Talhões**: espera o GPS aceitar coordenadas negativas.
 9. **Relatório de Pedidos de Compra**; **SIEG**, que precisa de uma chave na conta.
-10. **Contratos de grãos**: aditivos e novo contrato pelo saldo.
+10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
 11. **Folha**: folha da empresa, 13º e rescisões.
 12. ~~Seguros e consórcios: sinistros e contemplação~~ — Aula 43b pronta.
 13. **LCDPR com livro cheio**: precisa de um produtor pessoa física de exemplo.
@@ -73,6 +73,8 @@
 - **96** · Salvar triangulação: tabela `triangulacoes` inexistente.
 - **97** · DRE por Empresa zerada.
 - **98** · Regra de rateio: tabela `regras_rateio_linhas` inexistente.
+- **99** · Aditivo de contrato não tem excluir nem estornar.
+- **100** · Preço no aditivo: "1200000" vira R$ 1.200.000,00/sc, sem alerta.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.

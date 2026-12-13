@@ -61,7 +61,8 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 4. Comercialização e logística
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 29 | Contrato de grãos | Comercial & Logística → Comercialização → Contratos de Grãos | ✅ `aula29-contrato-de-graos.mp4` (2min06). Aditivos e novo contrato pelo saldo ficam para depois. |
+| 29 | Contrato de grãos | Comercial & Logística → Comercialização → Contratos de Grãos | ✅ `aula29-contrato-de-graos.mp4` (2min06). Aditivos e novo contrato pelo saldo: Aula 29b. |
+| 29b | Aditivos e novo contrato pelo saldo (extra) | Contratos de Grãos → Abrir → Aditivos; Novo contrato pelo saldo | ✅ `aula29b-aditivos-e-saldo.mp4` (2min01). CTR-2026/006: prazo 30/04→31/05/2027, preço R$ 118→120; saldo de 9.500 sc foi para o CTR-2026/010 a R$ 125. Aditivos 1–6 do histórico (ensaio corrigido) borrados; ver itens 99 e 100 do banco. |
 | 30 | Compromissos e compra de terra | Compromissos em Grãos; Compra de Terra (parcelas em sacas) | ✅ `aula30-compromissos-e-compra-de-terra.mp4` (2min12). Migração de NF entre Contratos fica para depois da Aula 31 (precisa de NF faturada). |
 | 31a | Produtor pronto para emitir NF-e | Cadastros → Entidades → Produtores → Editar: CNPJ, endereço, aba Inscrições Estaduais | ✅ `aula31a-produtor-cnpj-e-ie.mp4` (1min39). Lacuna achada ao preparar a 31. |
 | 31b | Parâmetros fiscais do emitente | Configurações → Sistema → Parâmetros Fiscais (NF-e) → Fiscal — NF-e | ✅ `aula31b-parametros-fiscais.mp4` (2min03). Emitente em Homologação, sem certificado. |
