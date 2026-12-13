@@ -94,7 +94,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ✅ `aula48-contabil-e-esocial.mp4` (1min29). Só leitura. |
 | 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ✅ parcial `aula49-parceria-e-ibs.mp4` (1min54). Parceria preenchida e não salva (Banco de Dúvidas 89); IBS/CBS completo. |
 | 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ✅ `aula50-parametros-e-operacoes-fiscais.mp4` (1min35). Só leitura; padrões de NCM não carregados (permissão do usuário demo, Banco de Dúvidas 90). |
-| 51 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ⏳ |
+| 51 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ✅ `aula51-relatorios-de-notas.mp4` (1min13). Só leitura. Canceladas vazio (depende do SIEG). |
 
 ## Bloco 7. Resultados: onde a informação vira decisão
 | # | Aula | Telas | Status |
