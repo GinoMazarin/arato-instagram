@@ -107,7 +107,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 8. Ajuda e extras
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 56 | Olívia, aprendizado e suporte | Ajuda → Aprendizado; Suporte Remoto; Olívia (assistente) | ⏳ |
+| 56 | Olívia, aprendizado e suporte | Ajuda → Aprendizado; Suporte Remoto; Olívia (assistente) | ✅ `aula56-olivia-e-suporte.mp4` (1min24). Resposta real da Olívia. |
 | 57 | App Campo | App mobile do operador (se a conta de teste tiver o módulo) | ⏳ |
 | 58 | Algodão (add-on) | Módulo Algodão (se habilitado na conta de teste) | ⏳ |
 
