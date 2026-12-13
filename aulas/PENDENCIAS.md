@@ -8,7 +8,7 @@
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
 4. ~~Bloco 6 · Fiscal~~: 45 a 51 prontas (com as partes pendentes dos itens 84, 85, 89 e 90).
-5. **Bloco 7 · Resultados (54 e 55)** (52 e 53 prontas; faltam DRE por Empresa — item 91 — e criar regra de rateio — item 93): produtividade e aplicações por ciclo; taxas de referência e painel inicial.
+5. **Bloco 7 · Resultados (55)** (52 a 54 prontas; faltam DRE por Empresa — item 91 — e criar regra de rateio — item 93): taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
 ## C. Temas deixados "para depois" dentro de aulas prontas
