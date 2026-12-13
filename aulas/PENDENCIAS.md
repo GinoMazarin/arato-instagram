@@ -7,7 +7,7 @@
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
-4. **Bloco 6 · Fiscal (50 e 51)** (45 a 49 prontas): parâmetros e operações fiscais; relatórios de notas.
+4. **Bloco 6 · Fiscal (51)** (45 a 50 prontas): relatórios de notas.
 5. **Bloco 7 · Resultados (52 a 55)**: DRE e margens; custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
@@ -61,6 +61,7 @@
 - **87** · Apuração do eSocial diverge da folha fechada.
 - **88** · Preparação contábil lista pendências por código interno.
 - **89** · Salvar Parceria: tabela `parcerias` inexistente (404).
+- **90** · Usuário demo sem permissão para carregar os padrões de NCM.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.

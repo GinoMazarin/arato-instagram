@@ -93,7 +93,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 47 | LCDPR | Fiscal → Obrigações → LCDPR | ✅ `aula47-lcdpr.mp4` (1min35). Cadastro LCDPR (CAEPF, contador), Auditoria, Importação, Exportação. Produtor de exemplo é PJ: livro vazio (falta um produtor PF de exemplo para mostrar o livro cheio). |
 | 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ✅ `aula48-contabil-e-esocial.mp4` (1min29). Só leitura. |
 | 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ✅ parcial `aula49-parceria-e-ibs.mp4` (1min54). Parceria preenchida e não salva (Banco de Dúvidas 89); IBS/CBS completo. |
-| 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ⏳ |
+| 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ✅ `aula50-parametros-e-operacoes-fiscais.mp4` (1min35). Só leitura; padrões de NCM não carregados (permissão do usuário demo, Banco de Dúvidas 90). |
 | 51 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ⏳ |
 
 ## Bloco 7. Resultados: onde a informação vira decisão
