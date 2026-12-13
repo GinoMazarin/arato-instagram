@@ -88,7 +88,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 6. Fiscal e obrigações
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 45 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ⏳ |
+| 45 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ✅ `aula45-certificado-e-certidoes.mp4` (1min53). Certificado só mostrado (formulário cancelado, nada carregado). CND Federal fictícia cadastrada. |
 | 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ⏳ |
 | 47 | LCDPR | Fiscal → Obrigações → LCDPR | ⏳ |
 | 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ⏳ |

@@ -113,5 +113,6 @@
 | 79 | "Lancei o contrato, mas a parcela **não aparece no Contas a Pagar**." | As parcelas do contrato (amortização e juros, em CPs separados) só aparecem ao clicar no filtro **Contratos financeiros** no Contas a Pagar; na lista padrão elas ficam escondidas. |
 | 80 | "No Fluxo de Caixa **Mensal** apareceu uma linha **compra_terra**." | A categoria da parcela da compra de imóvel (Gleba Sul Exemplo) aparece com o nome interno `compra_terra`, sem rótulo. **Para o Gino:** dar um nome de exibição (ex.: "Compra de terra"). |
 | 81 | "No **Financeiro por Classificação**, vários lançamentos saem como **OG sem descrição**." | A tarifa bancária (lançada com 2.02.01.01.002 Tarifas bancárias na conciliação), o adiantamento de fertilizantes, a devolução de compra e os salários aparecem agrupados em "OG sem descrição". **Para o Gino:** conferir se esses lançamentos gravam a OG ou se o relatório não acha a descrição dela. |
+| 82 | "No **Carregar certificado A1**, o titular aparece **duas vezes** na lista." | Em Fiscal → Certificado Digital → + Adicionar certificado, a lista Titular mostra "Agropecuária Boa Esperança — 98.765.432/0001-98" duas vezes. **Para o Gino:** tirar a duplicata (provavelmente produtor + empresa com o mesmo CNPJ). |
 
 _Atualizado em 11/12/2026 (Aulas 06 a 22, layout novo; itens 38 a 41 após a Aula 22)._

@@ -6,7 +6,7 @@
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
-4. **Bloco 6 · Fiscal (45 a 51)**: certificado e certidões; pendências fiscais, GNRE e triangulação; LCDPR; preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
+4. **Bloco 6 · Fiscal (46 a 51)** (45 pronta): pendências fiscais, GNRE e triangulação; LCDPR; preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
 5. **Bloco 7 · Resultados (52 a 55)**: DRE e margens; custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
@@ -51,7 +51,9 @@
 - **78** · Saldo devedor de R$ 2 milhões depois da liberação.
 - **80** · Categoria "compra_terra" sem rótulo no Fluxo Mensal.
 - **81** · "OG sem descrição" no Financeiro por Classificação.
+- **82** · Titular duplicado no Carregar certificado A1.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
 - A regra automática da tarifa "TARIFA PACOTE DE SERVICOS" não foi criada: a 2ª confirmação ficou pendente na gravação (item 76).
+- CND Federal fictícia (EX0001.2026.1234, válida até 30/05/2027) da Agropecuária Boa Esperança: entra nas informações complementares das NF-e desse produtor enquanto válida.

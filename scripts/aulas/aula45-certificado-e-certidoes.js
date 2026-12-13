@@ -25,7 +25,7 @@ const SALVAR = process.env.SALVAR !== '0';
   const fecha = () => p.evaluate(() => document.querySelectorAll('dialog[open]').forEach(d => d.close()));
   const centro = async loc => { await loc.evaluate(e => e.scrollIntoView({ block: 'center', behavior: 'smooth' })).catch(() => {}); await pausa(p, 300); };
   const tenta = async loc => { if (await V(loc).count()) { await centro(V(loc)); await moverPara(p, V(loc)); } else avisos.push('não achei ' + loc); };
-  const FIS = () => V(p.getByText('Fiscal', { exact: true }));
+  const FIS = () => p.getByText('Fiscal', { exact: true }).filter({ visible: true }).last();
   const dlg = t => V(p.locator('dialog[open]').getByText(t, { exact: true }));
   const m = () => p.locator('[data-arato-overlay="true"]').filter({ hasText: /Carregar certificado A1|Nova certidão/ }).last();
   const S = t => V(m().locator('select').filter({ hasText: t }));
