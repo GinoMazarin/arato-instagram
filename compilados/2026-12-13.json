@@ -1,0 +1,42 @@
+{
+  "data": "13/12",
+  "dia": "Domingo",
+  "noticias": [
+    {
+      "selo": "Soja fecha a semana em alta",
+      "numero": "R$ 166,59",
+      "titulo": "a saca em Paranaguá. *Alta de 0,70% na semana.*",
+      "apoio": "Interior do PR: R$ 160,72 (+R$ 1,48 na semana). O milho recuou 1,29% (R$ 66,36 em Campinas).",
+      "fonte": "Canal Rural / Cepea, 11/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-015_lavoura_e_cultivo_de_soja",
+      "credito": "Daniel X. O'Neil (CC BY 2.0)"
+    },
+    {
+      "selo": "Menos adubo no campo",
+      "numero": "−19,3%",
+      "titulo": "nas entregas de fertilizantes *na janela da soja.*",
+      "apoio": "Julho a setembro, segundo a Anda. Por hectare, a queda foi de 21,1%: de 188,5 para 148,8 kg/ha.",
+      "fonte": "Canal Rural / Anda e Conab, 12/12/2026",
+      "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-018_operacao_de_plantio",
+      "credito": "Conservation Media Library (CC BY 2.0)"
+    },
+    {
+      "selo": "Diesel mais barato",
+      "numero": "R$ 7,11",
+      "titulo": "o litro do diesel S-10. *Queda de 1,11% na semana.*",
+      "apoio": "Média nacional da ANP na semana de 6 a 12/12. Na semana anterior, R$ 7,19.",
+      "fonte": "Canal Rural / ANP, 11/12/2026",
+      "foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-001_trator_agricola",
+      "credito": "Agência de Notícias do Acre (CC BY 2.0)"
+    },
+    {
+      "selo": "Chuva forte no RS",
+      "numero": "170 mm",
+      "titulo": "em 48 h em Tupanciretã. *Atenção à colheita e às máquinas.*",
+      "apoio": "Domingo e segunda: Cruz Alta 122 mm, Ibirubá 114 mm, São Borja 110 mm (previsão Climatempo).",
+      "fonte": "Canal Rural / Climatempo, 12/12/2026",
+      "foto": "catalogo/Imagens/08_Clima_riscos_e_solo/08-004_tempestade_se_aproxima_da_estrada_rural",
+      "credito": "Mike Tait (CC BY 2.0)"
+    }
+  ]
+}
