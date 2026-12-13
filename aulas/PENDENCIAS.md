@@ -62,7 +62,7 @@
 - **88** · Preparação contábil lista pendências por código interno.
 - **89** · Salvar Parceria: tabela `parcerias` inexistente (404).
 - **90** · Usuário demo sem permissão para carregar os padrões de NCM.
-- **91** · DRE por Empresa: coluna  inexistente.
+- **91** · DRE por Empresa: coluna `empresas.cnpj` inexistente.
 - **92** · DRE Agrícola e Margens por Safra abrem a mesma tela.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
