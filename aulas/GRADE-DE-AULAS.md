@@ -90,7 +90,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 |---|---|---|---|
 | 45 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ✅ `aula45-certificado-e-certidoes.mp4` (1min53). Certificado só mostrado (formulário cancelado, nada carregado). CND Federal fictícia cadastrada. |
 | 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ✅ parcial `aula46-pendencias-e-gnre.mp4` (1min22). GNRE só preenchida (salvar dá erro, Banco de Dúvidas 84); Triangulação desabilitada no menu (85) — falas e script prontos. |
-| 47 | LCDPR | Fiscal → Obrigações → LCDPR | ✅ `aula47-lcdpr.mp4`. Cadastro LCDPR (CAEPF, contador), Auditoria, Importação, Exportação. Produtor de exemplo é PJ: livro vazio (falta um produtor PF de exemplo para mostrar o livro cheio). |
+| 47 | LCDPR | Fiscal → Obrigações → LCDPR | ✅ `aula47-lcdpr.mp4` (1min35). Cadastro LCDPR (CAEPF, contador), Auditoria, Importação, Exportação. Produtor de exemplo é PJ: livro vazio (falta um produtor PF de exemplo para mostrar o livro cheio). |
 | 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ⏳ |
 | 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ⏳ |
 | 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ⏳ |
