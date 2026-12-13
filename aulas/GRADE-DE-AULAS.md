@@ -99,7 +99,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 ## Bloco 7. Resultados: onde a informação vira decisão
 | # | Aula | Telas | Status |
 |---|---|---|---|
-| 52 | DRE agrícola e margens | Resultados → DRE Agrícola; Margens por Safra; DRE por Empresa | ⏳ |
+| 52 | DRE agrícola e margens | Resultados → DRE Agrícola; Margens por Safra; DRE por Empresa | ✅ parcial `aula52-dre-agricola.mp4` (1min10). DRE por Empresa dá erro (Banco de Dúvidas 91); Margens por Safra é a mesma tela (92). |
 | 53 | Custos totais e custo por hectare | Custos Totais; Custo / ha; Regras de Rateio | ⏳ |
 | 54 | Produtividade e aplicações por ciclo | Produtividade; Aplicações por Ciclo; Manutenção de Máquinas | ⏳ |
 | 55 | Taxas de referência e painel inicial | Configurações → Taxas de Referência; tela Início (alertas e pendências) | ⏳ |
