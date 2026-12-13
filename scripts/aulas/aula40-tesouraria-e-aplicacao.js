@@ -7,7 +7,7 @@
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '7,2,2,2,9,4,6,9,2,3,9,9,2,7,6,7,2,7,6,7,2,7').split(',').map(Number);
+const DUR = (process.env.DUR || '9.48,1.57,1.78,2.32,7.52,4.83,6.97,9.20,1.46,2.72,8.39,8.49,2.01,8.41,4.21,7.03,1.88,6.32,5.49,10.50,1.46,3.45').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 const SALVAR = process.env.SALVAR !== '0';
 
