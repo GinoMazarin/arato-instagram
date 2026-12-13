@@ -8,7 +8,7 @@
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
 4. ~~Bloco 6 · Fiscal~~: 45 a 51 prontas (com as partes pendentes dos itens 84, 85, 89 e 90).
-5. **Bloco 7 · Resultados (53 a 55)** (52 pronta, sem DRE por Empresa — item 91): custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
+5. **Bloco 7 · Resultados (54 e 55)** (52 e 53 prontas; faltam DRE por Empresa — item 91 — e criar regra de rateio — item 93): produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
 ## C. Temas deixados "para depois" dentro de aulas prontas
@@ -64,6 +64,7 @@
 - **90** · Usuário demo sem permissão para carregar os padrões de NCM.
 - **91** · DRE por Empresa: coluna `empresas.cnpj` inexistente.
 - **92** · DRE Agrícola e Margens por Safra abrem a mesma tela.
+- **93** · Nova Regra de rateio sem lista de Centros de Custo.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
