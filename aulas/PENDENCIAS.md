@@ -1,11 +1,12 @@
 # Pendências das aulas (13/12/2026)
 
 ## A. Aulas bloqueadas por correção no sistema
-1. ~~Aula 40~~ e ~~Aula 42 (Garantias)~~: gravadas em 13/12/2026 depois das correções 74 e 77. Nenhuma aula bloqueada agora.
+1. ~~Aula 40~~ e ~~Aula 42 (Garantias)~~: gravadas em 13/12/2026 depois das correções 74 e 77.
+2. **Aula 46 · final da GNRE** (salvar) espera o item 84; **Triangulação de NF** espera o item 85 (falas e script prontos: `GNRE_SALVA=1`, `TRI=1`).
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
-4. **Bloco 6 · Fiscal (46 a 51)** (45 pronta): pendências fiscais, GNRE e triangulação; LCDPR; preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
+4. **Bloco 6 · Fiscal (47 a 51)** (45 e 46 prontas): LCDPR; preparação contábil e eSocial; parcerias e IBS/CBS; parâmetros e operações fiscais; relatórios de notas.
 5. **Bloco 7 · Resultados (52 a 55)**: DRE e margens; custos totais e custo/ha; produtividade e aplicações por ciclo; taxas de referência e painel inicial.
 6. **Bloco 8 (56 a 58)**: Olívia, aprendizado e suporte; App Campo; Algodão (se a conta tiver os módulos).
 
@@ -52,8 +53,11 @@
 - **81** · "OG sem descrição" no Financeiro por Classificação.
 - **82** · Titular duplicado no Carregar certificado A1.
 - **83** · Card da aplicação mostra a conta corrente como código (UUID).
+- **84** · Criar GNRE dá erro 400 (data vazia).
+- **85** · Triangulação de NF desabilitada no menu.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
 - A regra automática da tarifa "TARIFA PACOTE DE SERVICOS" não foi criada: a 2ª confirmação ficou pendente na gravação (item 76).
 - CND Federal fictícia (EX0001.2026.1234, válida até 30/05/2027) da Agropecuária Boa Esperança: entra nas informações complementares das NF-e desse produtor enquanto válida.
+- Fornecedor fictício "Trading Destino Exemplo Ltda" (CNPJ 22.333.444/0001-81), criado para a triangulação.
