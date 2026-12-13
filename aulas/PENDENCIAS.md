@@ -1,8 +1,7 @@
 # Pendências das aulas (13/12/2026)
 
 ## A. Aulas bloqueadas por correção no sistema
-1. **Aula 40 · Tesouraria e aplicações**: roteiro e script prontos. Espera o item 74 (listas de conta vazias na Nova Aplicação Financeira).
-2. **Aula 42 · parte Garantias**: a fala já está gravada. Espera o item 77 (erro `matricula_id` em `garantias_contrato`). Regravar com `GARANTIA=1`.
+1. ~~Aula 40~~ e ~~Aula 42 (Garantias)~~: gravadas em 13/12/2026 depois das correções 74 e 77. Nenhuma aula bloqueada agora.
 
 ## B. Aulas ainda a fazer na grade
 3. **21b** · Corrigir romaneio lançado errado (estornar entrada).
@@ -21,7 +20,7 @@
 12. **Seguros e consórcios**: sinistros e contemplação.
 13. **Posição de Comercialização**: entra na aula de comercialização.
 
-## D. Banco de Dúvidas: itens com pedido ao Gino ainda sem confirmação de correção
+## D. Banco de Dúvidas: itens com pedido ao Gino (Gino avisou em 13/12 que as correções estão em produção; 74 e 77 conferidos, os demais a conferir quando a tela voltar a aparecer)
 - **25** · Ano de fabricação mostra 2.022.
 - **30** · Dose/100kg mostra 2,000.
 - **36** · Criar Colheita pede produto cadastrado.
@@ -44,14 +43,15 @@
 - **71** · Título a receber continua depois de excluir a carga.
 - **72** · Detalhe do título da carga mostra "500.000 sc".
 - **73** · Valor previsto sem máscara de centavos.
-- **74** · Nova Aplicação: listas de conta vazias. **Bloqueia a Aula 40.**
+- ~~74~~ · Nova Aplicação: listas de conta vazias. **Corrigido.**
 - **75** · Excluir importação OFX não apaga.
 - **76** · Duas confirmações no + Tesouraria com regra.
-- **77** · Garantias do contrato dão erro. **Bloqueia parte da Aula 42.**
+- ~~77~~ · Garantias do contrato dão erro. **Corrigido.**
 - **78** · Saldo devedor de R$ 2 milhões depois da liberação.
 - **80** · Categoria "compra_terra" sem rótulo no Fluxo Mensal.
 - **81** · "OG sem descrição" no Financeiro por Classificação.
 - **82** · Titular duplicado no Carregar certificado A1.
+- **83** · Card da aplicação mostra a conta corrente como código (UUID).
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.

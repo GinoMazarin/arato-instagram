@@ -5,7 +5,7 @@
 > Liberação 15/09/2026 R$ 1.000.000,00 → CR "Liberação 1" (Recebimento de financiamentos). Pagamento: 1 parcela em 15/05/2027 →
 > CPs "Parcela 1 — Amortização" R$ 1.000.000,00 e "Parcela 1 — Juros" R$ 80.000,00 (no Contas a Pagar, filtro Contratos financeiros).
 > Centro de Custo: Soja 26/27 Boa Esperança, 1 — Agricultura, 100%. Excluir o contrato apaga o CR e os CPs gerados.
-> Fala 14 (Garantias) gravada em áudio mas fora do vídeo: a aba dá erro de banco (Banco de Dúvidas 77). Script: GARANTIA=1 inclui.
+> Regravada em 13/12/2026 com GARANTIA=1, depois da correção do Banco de Dúvidas 77 (o contrato da 1ª gravação não estava mais na conta).
 > Fala 2 da Aula 41.
 
 | # | Clique / tela | Fala |
@@ -23,7 +23,7 @@
 | 11 | Liberação + Adicionar | O contrato fica salvo e as outras abas se liberam. Na aba Liberação, informe a data e o valor que o banco liberou, e clique em Adicionar. O Arato cria o recebimento no financeiro. |
 | 12 | Pagamento, Calcular Parcelas | Na aba Pagamento, informe o número de parcelas, a data do primeiro pagamento e a periodicidade. No nosso exemplo, uma parcela única, em 15 de maio de 2027. Clique em Calcular Parcelas. |
 | 13 | Tabela, Salvar Parcelas e Lançar no CP | Confira a tabela, com a amortização e os juros. Clique em Salvar Parcelas e Lançar no CP: a parcela vai para o Contas a Pagar. |
-| ~~14~~ | ~~Garantias~~ | ~~Na aba Garantias, informe o que garante o contrato. No nosso exemplo, hipoteca de primeiro grau da matrícula da fazenda.~~ |
+| 14 | Garantias: hipoteca, 1º grau, Matr. 12.345, + Adicionar | Na aba Garantias, informe o que garante o contrato. No nosso exemplo, hipoteca de primeiro grau da matrícula da fazenda. |
 | 15 | Centro de Custo, Salvar Rateio | Na aba Centro de Custo, diga para qual safra e centro de custo vai o dinheiro. No nosso exemplo, soja, agricultura, 100 por cento. Clique em Salvar Rateio. |
 | 16 | Fechar → lista | Feche o contrato. Ele aparece na lista, com a taxa, o valor e a situação. |
 | 17 | Financeiro → Relatórios Financeiros → Endividamento | Para ver todas as dívidas por ano de vencimento, vá em Financeiro, Relatórios Financeiros, e clique em Endividamento. |
