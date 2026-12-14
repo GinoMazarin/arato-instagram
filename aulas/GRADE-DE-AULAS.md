@@ -57,6 +57,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 26 | Devolução de compra, retornos e notas próprias | Notas de Fornecedores → Devolver (só registrar); Retornos Recebidos; Notas Próprias | ✅ `aula26-devolucao-retornos-notas-proprias.mp4` (2min11). Emissão pela SEFAZ não é feita na gravação. |
 | 27 | Kardex e transferência entre fazendas | Comercial & Logística → Relatórios → Kardex; Estoque → Transferência entre Fazendas | ✅ `aula27-kardex-e-transferencia.mp4` (2min09). A transferência fica em rascunho (a NF de remessa não é emitida na gravação). |
 | 28 | Rastreabilidade e auditoria | Rastreabilidade do Item; Auditor Fiscal × Físico; Entradas Fiscais por Produto | ✅ `aula28-rastreabilidade-e-auditoria.mp4` (2min08) |
+| 28b | Relatórios: pedidos de compra, romaneios e posição dos contratos (extra) | Relatórios → Pedidos de Compra; Expedição → Romaneios de Saída; Contratos de Grãos → Posição de Estoque | ✅ `aula28b-relatorios-pedidos-romaneios-contratos.mp4` (1min55). Só leitura. |
 
 ## Bloco 4. Comercialização e logística
 | # | Aula | Telas | Status |

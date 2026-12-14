@@ -16,15 +16,15 @@
 
 ## C. Temas deixados "para depois" dentro de aulas prontas
 7. Bloco 4 · Logística e fiscal de saída:
-   - **Exigem nota autorizada:** peso no destino, NF complementar, migração de NF entre contratos. (~~MDF-e~~ e ~~CT-e~~ com CIOT, em rascunho: Aulas 34b e 34c.)
-   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d, sem fechar: precisa de CT-e autorizado), retorno de armazém, romaneios de transferência, cargas em trânsito.
+   - **Exigem nota autorizada:** peso no destino, NF complementar, migração de NF entre contratos, cargas em trânsito (NF emitida → MDF-e → em trânsito) e retorno de armazém (a remessa da Aula 32 está em rascunho, então não aparece em "Remessas aguardando retorno"). (~~MDF-e~~ e ~~CT-e~~ com CIOT, em rascunho: Aulas 34b e 34c.)
+   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d; o fechamento espera o item 108), retorno de armazém, romaneios de transferência, cargas em trânsito.
 8. **Mapa de Talhões**: espera o GPS aceitar coordenadas negativas.
-9. **Relatório de Pedidos de Compra**; **SIEG**, que precisa de uma chave na conta.
+9. ~~Relatório de Pedidos de Compra~~ (Aula 28b); **SIEG**, que precisa de uma chave na conta.
 10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
 11. **Folha**: folha da empresa. (~~13º e rescisões~~ — Aulas 39e e 39f prontas.)
 12. ~~Seguros e consórcios: sinistros e contemplação~~ — Aula 43b pronta.
 13. **LCDPR com livro cheio**: precisa de um produtor pessoa física de exemplo.
-14. **Posição de Comercialização**: entra na aula de comercialização.
+14. ~~Posição de Comercialização~~ — aba Posição de Estoque dos contratos, na Aula 28b (junto com o relatório de romaneios).
 
 ## D. Banco de Dúvidas: itens com pedido ao Gino (Gino avisou em 13/12 que as correções estão em produção; 74 e 77 conferidos, os demais a conferir quando a tela voltar a aparecer)
 - **25** · Ano de fabricação mostra 2.022.
