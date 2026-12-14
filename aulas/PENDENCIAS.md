@@ -23,7 +23,7 @@
 10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
 11. ~~Folha: folha da empresa, 13º e rescisões~~ — Aulas 39e, 39f e 39g prontas.
 12. ~~Seguros e consórcios: sinistros e contemplação~~ — Aula 43b pronta.
-13. **LCDPR com livro cheio**: precisa de um produtor pessoa física de exemplo.
+13. ~~LCDPR com livro cheio~~ — Aula 47b pronta (produtor PF fictício Antônio Exemplo Pereira).
 14. ~~Posição de Comercialização~~ — aba Posição de Estoque dos contratos, na Aula 28b (junto com o relatório de romaneios).
 
 ## D. Banco de Dúvidas: itens com pedido ao Gino (Gino avisou em 13/12 que as correções estão em produção; 74 e 77 conferidos, os demais a conferir quando a tela voltar a aparecer)
