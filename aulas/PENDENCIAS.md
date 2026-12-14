@@ -21,7 +21,7 @@
 8. **Mapa de Talhões**: espera o GPS aceitar coordenadas negativas.
 9. ~~Relatório de Pedidos de Compra~~ (Aula 28b); **SIEG**, que precisa de uma chave na conta.
 10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
-11. **Folha**: folha da empresa. (~~13º e rescisões~~ — Aulas 39e e 39f prontas.)
+11. ~~Folha: folha da empresa, 13º e rescisões~~ — Aulas 39e, 39f e 39g prontas.
 12. ~~Seguros e consórcios: sinistros e contemplação~~ — Aula 43b pronta.
 13. **LCDPR com livro cheio**: precisa de um produtor pessoa física de exemplo.
 14. ~~Posição de Comercialização~~ — aba Posição de Estoque dos contratos, na Aula 28b (junto com o relatório de romaneios).
@@ -82,6 +82,7 @@
 - ~~105~~ · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
 - ~~106~~ · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
 - ~~107~~ · Acerto de frete: líquido negativo aparece como R$ 0,00. **Corrigidos 105–107.**
+- **109** · Folha: aba Resumo soma funcionários de outro empregador; "INSS Patronal (28%)" com 26,8%; empregador repetido na sub-linha.
 - **108** · Fechar acerto de frete: `lancamentos.data_lancamento` nulo (erro 400). Aula 34d regravada até os itens; falta o fechamento.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
