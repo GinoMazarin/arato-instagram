@@ -1,0 +1,33 @@
+{
+  "data": "14/12",
+  "dia": "Segunda",
+  "noticias": [
+    {
+      "selo": "Soja e milho mais baratos aqui",
+      "numero": "US$ 420",
+      "titulo": "por acre no milho do MT. *Nos EUA, US$ 952.*",
+      "apoio": "Estudo do USDA (2023 a 2025). Na soja: US$ 559 por acre no Brasil, US$ 656 nos EUA. Safrinha e terra mais barata explicam a vantagem.",
+      "fonte": "Canal Rural / USDA, 13/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-026_lavoura_e_cultivo_de_soja",
+      "credito": "Michele Dorsey Walfred (CC BY 2.0)"
+    },
+    {
+      "selo": "Mas o insumo pesa mais",
+      "numero": "35%",
+      "titulo": "do custo operacional da soja aqui é *fertilizante.*",
+      "apoio": "Defensivos: 34%. Sementes: 13%. Nos EUA, a semente é o maior gasto (25%). Boa parte do insumo brasileiro é importada.",
+      "fonte": "Canal Rural / USDA, 13/12/2026",
+      "foto": "catalogo/Imagens/07_Tecnologia_e_gestao_digital/07-012_equipamento_de_direcao_por_gps",
+      "credito": "Alan Levine (CC0)"
+    },
+    {
+      "selo": "Chuva forte na semana",
+      "numero": "120 mm",
+      "titulo": "no Sul e até 100 mm no Centro-Oeste. *Atenção às operações.*",
+      "apoio": "Previsão para 14 a 18/12. O Nordeste segue com calor perto de 40 °C e chuva irregular.",
+      "fonte": "Canal Rural / meteorologia, 13/12/2026",
+      "foto": "catalogo/Imagens/08_Clima_riscos_e_solo/08-018_nuvens_de_tempestade_sobre_o_campo",
+      "credito": "WordPress Photo Directory (CC0)"
+    }
+  ]
+}
