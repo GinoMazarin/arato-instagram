@@ -91,7 +91,7 @@ const overlay = c => c.final
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-t', String(c.dur), '-i', png, '-vf', `fps=${FPS},format=yuv420p,fade=t=in:st=0:d=0.4`, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', mp4]);
     } else {
       const foto = path.join(ROOT, 'fotos', c.foto.includes('/') ? c.foto : 'unsplash/' + c.foto) + '.jpg';
-      const fundo = `scale=${W * 2}:${H * 2}:force_original_aspect_ratio=increase,crop=${W * 2}:${H * 2},zoompan=z='1+0.0009*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${n}:s=${W}x${H}:fps=${FPS},eq=saturation=1.15:contrast=1.05`;
+      const fundo = `scale=${W * 2}:${H * 2}:force_original_aspect_ratio=increase,crop=${W * 2}:${H * 2}:(iw-ow)*${(parseFloat(String(c.pos || '50%').split(' ')[0]) || 50) / 100}:(ih-oh)/2,zoompan=z='1+0.0009*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${n}:s=${W}x${H}:fps=${FPS},eq=saturation=1.15:contrast=1.05`;
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', foto, '-loop', '1', '-i', png,
         '-filter_complex', `[0:v]${fundo}[bg];[1:v]format=rgba,${fade}[ov];[bg][ov]overlay=0:0,format=yuv420p`,
         '-frames:v', String(n), '-r', String(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', mp4]);
