@@ -53,6 +53,10 @@ pela HeyGen (`publish_video_to_social_platforms`, plataforma `tiktok`), na mesma
   Confirmado pelo Gino em 08/12: **fica no Windsor** (marcação vale mais que o risco de atraso).
 - **Stories**: sem Collab (a API não aceita).
 - Post com crítica política: perguntar ao Gino antes de colocar a Raccolto como coautora (exceto notícias, abaixo).
+- **REGRA ATUAL (Gino, 14/12/2026), substitui as linhas acima sobre quem entra no Collab:**
+  - **Notícia** → Collab só com **@raccolto.gestao**.
+  - **Propaganda do Arato** (Reels "problema", gestão, "resolvido na tela", carrosséis/posts do Arato) → Collab só com **@ginomigotto**
+    (`collaborators: ["ginomigotto"]`; em Reel pelo Windsor, `user_tags` com ginomigotto). @raccolto.consultoria sai dos posts do Arato.
 - **Notícias (Gino, 14/12/2026): TODA publicação de notícia no feed sai em Collab com @raccolto.gestao**, sempre
   (`collaborators` inclui `"raccolto.gestao"`). Vale para o carrossel "Agro em 1 minuto" e qualquer post/Reel de notícia.
   Story e TikTok não aceitam Collab pela API: nesses, marcar/mencionar @raccolto.gestao no texto quando possível.
@@ -72,11 +76,11 @@ Meta das 2 primeiras semanas (até 27/12): passar de 23 para 100 seguidores do a
 | Story "Reel novo no perfil" (capa do Reel do dia) | seg, qua, sex 07:00 | 3 | — | — |
 | Story de notícia (rodada seg e qua à noite) | ter e qui 06:30 | 2 | 2 | — |
 | Story leve | dom 12:00 | 1 | — | — |
-| **Carrossel "Agro em 1 minuto"** (compilado de 3 a 4 notícias, **Collab com @raccolto.gestao e @ginomigotto**) | todo dia 06:30 | 7 | — | — |
+| **Carrossel "Agro em 1 minuto"** (compilado de 3 a 4 notícias, **Collab só com @raccolto.gestao**) | todo dia 06:30 | 7 | — | — |
 Total IG+FB: 3 Reels + 6 Stories + 7 carrosséis por semana. Fora o carrossel diário, sábado não tem nada.
 - **Carrossel diário (Gino, 12/12):** feito na rodada de notícias de toda noite (21:38, aprovação até 22:00), publica às 06:30.
   Capa com a data + 1 slide por notícia (fonte e data em cada um, nada inventado) + slide final do Arato. Instagram:
-  `create_carousel_post` com `collaborators: ["raccolto.gestao", "ginomigotto"]`; Facebook: `create_multi_photo_post`. A rodada de seg e qua também faz
+  `create_carousel_post` com `collaborators: ["raccolto.gestao"]`; Facebook: `create_multi_photo_post`. A rodada de seg e qua também faz
   o Story de notícia de ter e qui (e o vídeo do TikTok). Trigger da rodada: `CRON_TZ=America/Sao_Paulo 38 21 * * *`.
 - **Reel para não seguidor:** começa pela dor (frase na tela em até 2 s), um número real e coerente, fecha com algo que dê vontade
   de mandar para o sócio, o pai ou o gerente ("manda para quem decide a venda na sua fazenda"). Sem pedir comentário com palavra-chave.
