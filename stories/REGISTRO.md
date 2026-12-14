@@ -74,3 +74,15 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 |---|---|---|---|
 | dom 13/12 06:30 | Soja +0,70% na semana; fertilizantes −19,3%; diesel R$ 7,11; chuva de 170 mm no RS (compilados/2026-12-13) | **publicado**: IG ~06:47 (Collab convite @ginomigotto); FB só ~12:05 (a chamada das 06:30 ficou presa em pedido de permissão) | Carrossel IG 18090414461321328 · FB 1494933203703982_122100344067580415 |
 | dom 13/12 12:00 | Story leve (dom-1200.jpg) | **publicado** | Story IG 17922885597540507 · Story FB 30075829888701190 |
+| seg 14/12 06:30 | USDA: milho MT US$ 420/acre × US$ 952 nos EUA; fertilizante 35% do custo da soja; chuva de até 120 mm (compilados/2026-12-14) | aprovado pelo Gino ("Pode"), agendado (trig_01SZKdUnjuEPM3f6zdRAX4a1) | |
+
+## Semana 14–20/12 (plano de arranque, aprovada pelo Gino em 13/12: "Pode")
+| Quando | Peça | Onde | Status | ids |
+|---|---|---|---|---|
+| seg 14/12 05:30 | Reel "problema" (seg-reel-problema.mp4) | IG + FB (Windsor) · TikTok (HeyGen) | agendado | trig_01KdMLWz2DdkY7q7ujjHjwuW · TikTok job 7ec2f020df8e4204b656fb45ca9c8f29 · asset 363743f9662746599dd641381d02b63e |
+| seg 14/12 07:00 | Story "Reel novo" | IG + FB | agendado (só se o Reel estiver no ar) | trig_01H49w5rM1tNrh5UepW1N1AU |
+| qua 16/12 05:30 | Reel de gestão, versão texto + trilha (Gino não respondeu sobre o clone) | IG + FB + LinkedIn página (Windsor) · TikTok + LinkedIn Gino (HeyGen) | agendado | trig_01BEzeESjKTyWSC7PtXhXZ14 · TikTok job 99361a4f01b44780984f788e765d9f91 · LinkedIn Gino job 40256fbb16ab4fa69a6ca9431d8d143b · asset 9f934104768d462c9c2f506665dee61e |
+| qua 16/12 07:00 | Story "Reel novo" | IG + FB | agendado | trig_01CMtVdhgW9rr7YRojCeAjMW |
+| sex 18/12 05:30 | Reel "resolvido na tela" (aula 53, dados fictícios) | IG + FB + LinkedIn página (Windsor) · TikTok (HeyGen) | agendado | trig_01BihF4NmWh7FmZcR3mkNXQW · TikTok job d1ff22c6ab454d2a8554a3c9cc3e724d · asset 351e4886cac243afaff4ff687bf78f98 |
+| sex 18/12 07:00 | Story "Reel novo" | IG + FB | agendado | trig_01DzhgQDi1Ft9QsevYQeFASj |
+| dom 20/12 12:00 | Story leve | IG + FB | agendado | trig_01NJFve7pV5thujj9SPxpksV |
