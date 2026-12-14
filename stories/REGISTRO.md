@@ -86,3 +86,5 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | sex 18/12 05:30 | Reel "resolvido na tela" (aula 53, dados fictícios) | IG + FB + LinkedIn página (Windsor) · TikTok (HeyGen) | agendado | trig_01BihF4NmWh7FmZcR3mkNXQW · TikTok job d1ff22c6ab454d2a8554a3c9cc3e724d · asset 351e4886cac243afaff4ff687bf78f98 |
 | sex 18/12 07:00 | Story "Reel novo" | IG + FB | agendado | trig_01DzhgQDi1Ft9QsevYQeFASj |
 | dom 20/12 12:00 | Story leve | IG + FB | agendado | trig_01NJFve7pV5thujj9SPxpksV |
+
+> Respostas do Gino (13/12, planejamento da semana 14–20/12): (a) vai gravar mais material na seg 14/12 para melhorar o clone; o Reel de quarta segue na versão texto + trilha, salvo nova versão aprovada até ter 15/12. (b) parceiro de Collab: responde na seg 14/12. (c) kit de semeadura: 10 convites enviados até 13/12 (seguidores em 12/12: 23; meta 100 até 27/12).
