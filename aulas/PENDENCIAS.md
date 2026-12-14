@@ -79,9 +79,10 @@
 - **102** · MDF-e mostra "CIOT ✓ GERADO" para CIOT só informado.
 - **103** · Textos de CIOT se contradizem (CLT isento × obrigatório em todo frete).
 - **104** · Espelho do CT-e usa a rota de emissão (`emitir-cte` com `previa: true`).
-- **105** · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
-- **106** · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
-- **107** · Acerto de frete: líquido negativo aparece como R$ 0,00.
+- ~~105~~ · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
+- ~~106~~ · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
+- ~~107~~ · Acerto de frete: líquido negativo aparece como R$ 0,00. **Corrigidos 105–107.**
+- **108** · Fechar acerto de frete: `lancamentos.data_lancamento` nulo (erro 400). Aula 34d regravada até os itens; falta o fechamento.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.

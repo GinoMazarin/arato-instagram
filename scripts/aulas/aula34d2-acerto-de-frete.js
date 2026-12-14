@@ -1,11 +1,11 @@
 // Aula 34d, parte B: acerto de frete do motorista TAC. Comercial & Logística → Fretes e Transporte → Acerto de Frete →
-// Fazenda Boa Esperança, Novembro/2026 → + Abrir Acerto — Carlos Autônomo Exemplo → Confirmar; itens: Adiantamento R$ 1.500,00,
-// Combustível (diesel 200 L) R$ 1.240,00, Bônus (entrega no prazo) R$ 250,00. Não fecha: sem CT-e autorizado o líquido é negativo
-// (o acerto só importa CT-e autorizado/encerrado). Rotas de emissão bloqueadas. Locução audio34d2 (f2 da Aula 29, f3 da 34b).
+// Fazenda Boa Esperança, Novembro/2026 → + Abrir Acerto — Carlos Autônomo Exemplo → Confirmar; itens: Frete (sem CT-e) 37 t × R$ 100,00/t
+// = R$ 3.700,00, Adiantamento R$ 1.500,00, Combustível (diesel 200 L) R$ 1.240,00, Bônus R$ 250,00 → líquido R$ 1.210,00 →
+// Fechar Acerto e Gerar CP. Rotas de emissão bloqueadas. Locução audio34d3 (f2 da Aula 29, f3 da 34b; f10, f11 da versão anterior).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '2.27,2.85,2.87,1.99,6.09,6.50,11.44,9.69,9.48,7.44,16.25').split(',').map(Number);
+const DUR = (process.env.DUR || '2.27,2.85,2.87,1.99,6.09,6.50,9.48,14.42,5.96,9.48,7.44,12.72,4.88').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 const SALVAR = process.env.SALVAR !== '0';
 
@@ -18,7 +18,7 @@ const SALVAR = process.env.SALVAR !== '0';
   p.on('dialog', d => d.accept());
   const t0 = Date.now(); const marcas = []; const avisos = [];
   const fala = async (i, acao) => {
-    const ini = Date.now(); marcas.push({ i, t: (ini - t0) / 1000 });
+    const ini = Date.now(); marcas.push({ i, t: (ini - t0) / 1000 }); if (process.env.DBG) console.error('fala', i, ((ini - t0) / 1000).toFixed(1));
     if (acao) { try { await acao(); } catch (e) { avisos.push(`fala ${i}: ${e.message.split('\n')[0].slice(0, 120)}`); } }
     const resto = DUR[i - 1] * 1000 + 500 - (Date.now() - ini);
     if (resto > 0) await pausa(p, resto); else if (resto < -300) avisos.push(`fala ${i} estourou ${(-resto / 1000).toFixed(1)} s`);
@@ -48,14 +48,17 @@ const SALVAR = process.env.SALVAR !== '0';
   await fala(2, async () => { await clicar(p, CL(), 400); });
   await fala(3, async () => { await clicar(p, dlg('Fretes e Transporte'), 400); });
   await fala(4, async () => { await clicar(p, dlg('Acerto de Frete (TAC)'), 400); });
-  await fala(5, async () => { await V(p.getByText(/^Período:/)).waitFor({ timeout: 15000 }).catch(() => {}); await tenta(S('Fazenda Boa Esperança')); await pausa(p, 800); await sel(S('Novembro'), { label: 'Novembro' }, 800); await tenta(S('2026')); });
-  await fala(6, async () => { const ab = V(p.getByText(/Abrir Acerto — Carlos/)); await ab.waitFor({ timeout: 10000 }).catch(() => {}); await tenta(p.getByText(/Motoristas TAC sem acerto/i).first()); await pausa(p, 1500); if (SALVAR) { await clicar(p, ab, 500); await conf(); } });
-  await fala(7, async () => { await pausa(p, 1200); await tenta(m().getByText(/Itens do acerto/i).first()); await pausa(p, 3000); await tenta(m().getByText(/Valor Bruto/).first()); });
-  await fala(8, async () => { await item('Adiantamento', 'Adiantamento de 05/11', '1500'); });
-  await fala(9, async () => { await item('Combustível', 'Diesel 200 L no posto', '1240'); });
-  await fala(10, async () => { await item('Bônus', 'Bônus pela entrega no prazo', '250'); });
+  await fala(5, async () => { await V(p.getByText(/^Período:/)).waitFor({ timeout: 15000 }).catch(() => {}); await sel(S('Fazenda Boa Esperança'), { label: 'Fazenda Boa Esperança' }, 1500); await sel(S('Novembro'), { label: 'Novembro' }, 800); await tenta(S('2026')); });
+  await fala(6, async () => { const ab = V(p.getByText(/Abrir Acerto — Carlos/)); await ab.waitFor({ timeout: 10000 }).catch(() => {}); await tenta(p.getByText(/Motoristas TAC sem acerto/i).first()); await pausa(p, 1500); if (SALVAR) { await clicar(p, ab, 500); const c = p.getByRole('button', { name: 'Confirmar', exact: true }).filter({ visible: true }); await c.last().waitFor({ timeout: 5000 }).catch(() => {}); if (await c.count()) { await moverPara(p, c.last()); await c.last().click(); await pausa(p, 1200); } } });
+  const ap = t => V(m().locator(`xpath=.//*[normalize-space(text())="${t}"]/following::input[1]`));
+  await fala(7, async () => { await pausa(p, 1200); await tenta(m().getByText(/Itens do acerto/i).first()); await pausa(p, 3500); await tenta(V(m().locator('select').filter({ hasText: 'Frete (sem CT-e)' }))); });
+  await fala(8, async () => { await sel(V(m().locator('select').filter({ hasText: 'Frete (sem CT-e)' })), { label: 'Frete (sem CT-e)' }, 500); await digita(V(m().getByPlaceholder(/Ex: /)), 'Soja Nova Mutum → Rondonópolis', 300, 30); await digita(V(m().getByPlaceholder('0,000')), '37', 400, 90); await digita(m().getByPlaceholder('0,00', { exact: true }).nth(1), '100', 400, 90); await pausa(p, 1000); await tenta(m().getByPlaceholder('0,00').first()); await pausa(p, 800); await clicar(p, V(m().getByRole('button', { name: '+ Adicionar' })), 500); await pausa(p, 1200); });
+  await fala(9, async () => { await item('Adiantamento', 'Adiantamento de 05/11', '1500'); });
+  await fala(10, async () => { await item('Combustível', 'Diesel 200 L no posto', '1240'); });
+  await fala(11, async () => { await item('Bônus', 'Bônus pela entrega no prazo', '250'); });
   await p.screenshot({ path: `${SAIDA}/aula34d2-itens.png` });
-  await fala(11, async () => { await tenta(m().getByText(/Valor Bruto/).first()); await pausa(p, 2500); await tenta(m().getByText(/Combustível/).first()); await pausa(p, 2500); await tenta(V(m().getByRole('button', { name: /Fechar Acerto e Gerar CP/ }))); });
+  await fala(12, async () => { await tenta(m().getByText(/^Líquido a Pagar/).first()); await pausa(p, 4500); if (SALVAR) { await clicar(p, V(m().getByRole('button', { name: /Fechar Acerto e Gerar CP/ })), 600); const c = p.getByRole('button', { name: 'Confirmar', exact: true }).filter({ visible: true }); await c.last().waitFor({ timeout: 5000 }).catch(() => {}); if (await c.count()) { await moverPara(p, c.last()); await c.last().click(); await pausa(p, 1500); } else avisos.push('sem confirmação ao fechar'); } });
+  await fala(13, async () => { await pausa(p, 1000); const r = V(p.locator('tr').filter({ hasText: 'Carlos' })); await tenta(r.getByText(/Fechado/i).first()); await pausa(p, 1200); await tenta(r.locator('td').nth(5)); });
   await p.screenshot({ path: `${SAIDA}/aula34d2-final.png` });
   await pausa(p, 1500);
   const video = p.video(); await ctx.close(); await b.close();
