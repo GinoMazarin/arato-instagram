@@ -17,7 +17,7 @@
 ## C. Temas deixados "para depois" dentro de aulas prontas
 7. Bloco 4 · Logística e fiscal de saída:
    - **Exigem nota autorizada:** peso no destino, NF complementar, migração de NF entre contratos, cargas em trânsito (NF emitida → MDF-e → em trânsito) e retorno de armazém (a remessa da Aula 32 está em rascunho, então não aparece em "Remessas aguardando retorno"). (~~MDF-e~~ e ~~CT-e~~ com CIOT, em rascunho: Aulas 34b e 34c.)
-   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d; o fechamento espera o item 108), retorno de armazém, romaneios de transferência, cargas em trânsito.
+   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d; o fechamento espera o item 108). Romaneios de transferência entre fazendas já estão na Aula 27.
 8. **Mapa de Talhões**: espera o GPS aceitar coordenadas negativas.
 9. ~~Relatório de Pedidos de Compra~~ (Aula 28b); **SIEG**, que precisa de uma chave na conta.
 10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
