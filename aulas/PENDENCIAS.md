@@ -71,7 +71,7 @@
 - **94** · Taxas de Referência com meses fora de ordem.
 - **95** · Olívia mostra markdown cru (asteriscos).
 - **96** · Salvar triangulação: tabela `triangulacoes` inexistente.
-- **97** · DRE por Empresa zerada.
+- ~~97~~ · DRE por Empresa zerada. **Corrigido (14/12).**
 - **98** · Regra de rateio: tabela `regras_rateio_linhas` inexistente.
 - **99** · Aditivo de contrato não tem excluir nem estornar.
 - **100** · Preço no aditivo: "1200000" vira R$ 1.200.000,00/sc, sem alerta.
@@ -82,6 +82,7 @@
 - ~~105~~ · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
 - ~~106~~ · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
 - ~~107~~ · Acerto de frete: líquido negativo aparece como R$ 0,00. **Corrigidos 105–107.**
+- **110** · DRE por Empresa sem a folha fechada de Dez/2026 (Transportes zerada).
 - **109** · Folha: aba Resumo soma funcionários de outro empregador; "INSS Patronal (28%)" com 26,8%; empregador repetido na sub-linha.
 - **108** · Fechar acerto de frete: `lancamentos.data_lancamento` nulo (erro 400). Aula 34d regravada até os itens; falta o fechamento.
 
