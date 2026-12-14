@@ -17,7 +17,7 @@
 ## C. Temas deixados "para depois" dentro de aulas prontas
 7. Bloco 4 · Logística e fiscal de saída:
    - **Exigem nota autorizada:** peso no destino, NF complementar, migração de NF entre contratos. (~~MDF-e~~ e ~~CT-e~~ com CIOT, em rascunho: Aulas 34b e 34c.)
-   - **Não exigem:** acerto de frete (TAC), retorno de armazém, romaneios de transferência, cargas em trânsito.
+   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d, sem fechar: precisa de CT-e autorizado), retorno de armazém, romaneios de transferência, cargas em trânsito.
 8. **Mapa de Talhões**: espera o GPS aceitar coordenadas negativas.
 9. **Relatório de Pedidos de Compra**; **SIEG**, que precisa de uma chave na conta.
 10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
@@ -79,6 +79,9 @@
 - **102** · MDF-e mostra "CIOT ✓ GERADO" para CIOT só informado.
 - **103** · Textos de CIOT se contradizem (CLT isento × obrigatório em todo frete).
 - **104** · Espelho do CT-e usa a rota de emissão (`emitir-cte` com `previa: true`).
+- **105** · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
+- **106** · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
+- **107** · Acerto de frete: líquido negativo aparece como R$ 0,00.
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.
