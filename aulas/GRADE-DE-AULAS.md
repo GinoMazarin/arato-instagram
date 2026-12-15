@@ -106,6 +106,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ✅ `aula49-parceria-e-ibs.mp4` (1min57). Regravada em 15/12/2026: parceria salva (item 89 corrigido); IBS/CBS completo. |
 | 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ✅ `aula50-parametros-e-operacoes-fiscais.mp4` (1min41). Regravada em 15/12/2026: padrões do agro carregados (51 NCMs; item 90 corrigido). |
 | 51 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ✅ `aula51-relatorios-de-notas.mp4` (1min13). Só leitura. Canceladas vazio (depende do SIEG). |
+| 51b | Painel de Notas e venda avulsa (extra) | Documentos Fiscais → Painel de Notas; Saídas → Venda Avulsa → + Nova NF-e Avulsa → Salvar e enviar ao painel | ✅ `aula51b-painel-e-venda-avulsa.mp4` (2min13). NF-e avulsa à Trading Exemplo, 100 sc de soja a R$ 120,00 (R$ 12.000,00), CFOP 5.101, em Rascunho. Nada transmitido (Emitir agora e Espelho não foram clicados). Ver item 113. |
 
 ## Bloco 7. Resultados: onde a informação vira decisão
 | # | Aula | Telas | Status |
