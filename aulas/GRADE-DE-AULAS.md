@@ -95,6 +95,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | 43 | Seguros e consórcios | Seguros / Apólices; Consórcios | ✅ `aula43-seguros-e-consorcios.mp4` (2min34). Apólice do Trator 01 (prêmio em 3×) e consórcio de colheitadeira (plano de 100 parcelas lançado no CP). Lista de seguradoras borrada. Sinistros e contemplação ficam para depois. |
 | 43b | Sinistro e contemplação (extra) | Seguros → Sinistro; Consórcios → Contemplar | ✅ `aula43b-sinistro-e-contemplacao.mp4` (1min34). |
 | 44 | Fluxo de caixa e relatórios | CP/CR; Fluxo Previsto e Realizado; Gastos por Classificação; Movimentos de Tesouraria; Posição de Comercialização | ✅ `aula44-fluxo-e-relatorios.mp4` (1min51). Só leitura. Posição de Comercialização fica para a aula de comercialização. |
+| 44b | Relatórios da folha e da comercialização (extra) | Financeiro → Relatórios Financeiros → Folha de Pagamento; Posição de Comercialização | ✅ `aula44b-relatorios-folha-e-comercializacao.mp4` (2min19). Só leitura. Folha na tela (3 funcionários fictícios, total R$ 18.233,15); comercialização da Trading Exemplo, analítico em PDF (10.000 sc contratadas, 500 entregues). Ver item 116. |
 
 ## Bloco 6. Fiscal e obrigações
 | # | Aula | Telas | Status |
