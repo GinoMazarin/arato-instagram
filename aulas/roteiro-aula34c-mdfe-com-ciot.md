@@ -7,7 +7,7 @@
 > Seguro: Seguradora Exemplo S.A. (11.444.777/0001-61), apólice RCTRC-0001-2026, PIX do frete 33444555000181, averbação AV-2026-000123.
 > O CT-e da 34b não aparece para vincular porque só CT-e autorizado entra no MDF-e.
 > **Nada transmitido**: MDF-e salvo como Rascunho; Autorizar SEFAZ e Gerar CIOT via ANTT não foram clicados; chamadas de emissão bloqueadas.
-> Falas 2 da Aula 29 e 3 da Aula 34b.
+> Regravada em 15/12/2026 depois das correções 102 e 103 (CIOT aparece como "✓ INFORMADO — emitido fora do Arato"). Falas 2 da Aula 29 e 3 da Aula 34b.
 
 | # | Clique / tela | Fala |
 |---|---|---|

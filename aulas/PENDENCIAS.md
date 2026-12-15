@@ -72,14 +72,14 @@
 - **99** · Aditivo de contrato não tem excluir nem estornar.
 - **100** · Preço no aditivo: "1200000" vira R$ 1.200.000,00/sc, sem alerta.
 - **101** · Rescisão desconta o 13º já pago, mas não soma o 13º proporcional.
-- **102** · MDF-e mostra "CIOT ✓ GERADO" para CIOT só informado.
-- **103** · Textos de CIOT se contradizem (CLT isento × obrigatório em todo frete).
-- **104** · Espelho do CT-e usa a rota de emissão (`emitir-cte` com `previa: true`).
+- ~~102~~ · MDF-e mostra "CIOT ✓ GERADO" para CIOT só informado.
+- ~~103~~ · Textos de CIOT se contradizem (CLT isento × obrigatório em todo frete).
+- ~~104~~ · Espelho do CT-e usa a rota de emissão (`emitir-cte` com `previa: true`).
 - ~~105~~ · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
 - ~~106~~ · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
 - ~~107~~ · Acerto de frete: líquido negativo aparece como R$ 0,00. **Corrigidos 105–107.**
 - ~~110~~ · DRE por Empresa sem a folha fechada de Dez/2026 (Transportes zerada).
-- **109** · Folha: aba Resumo soma funcionários de outro empregador; "INSS Patronal (28%)" com 26,8%; empregador repetido na sub-linha.
+- ~~109~~ · Folha: aba Resumo soma funcionários de outro empregador; "INSS Patronal (28%)" com 26,8%; empregador repetido na sub-linha.
 - ~~108~~ · Fechar acerto de frete. **Corrigido (15/12); Aula 34d regravada com o fechamento.**
 
 ## E. Sobras na conta Raccolto (dados fictícios)
