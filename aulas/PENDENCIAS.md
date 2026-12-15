@@ -21,6 +21,7 @@
 12. ~~Seguros e consórcios: sinistros e contemplação~~ — Aula 43b pronta.
 13. ~~LCDPR com livro cheio~~ — Aula 47b pronta (produtor PF fictício Antônio Exemplo Pereira).
 14. ~~Posição de Comercialização~~ — aba Posição de Estoque dos contratos, na Aula 28b (junto com o relatório de romaneios).
+15. **As 11 telas sem gravação (15/12/2026):** 10 gravadas nas Aulas ~~12b~~ (Manutenções, Custos por Máquina), ~~51b~~ (Painel de Notas, Venda Avulsa), ~~33b~~ (Pesagem Avulsa, Estoque de Grãos, Romaneios de Terceiros), ~~44b~~ (relatórios Folha de Pagamento e Posição de Comercialização) e ~~40b~~ (Cartões de Crédito). **Apoio Financeiro bloqueado:** não aparece no menu e `/financeiro/apoio` mostra "O módulo Apoio Financeiro não está habilitado para esta conta." Precisa que o Gino habilite o módulo na conta Raccolto.
 
 ## D. Banco de Dúvidas: itens com pedido ao Gino (Gino avisou em 13/12 que as correções estão em produção; 74 e 77 conferidos, os demais a conferir quando a tela voltar a aparecer)
 - **25** · Ano de fabricação mostra 2.022.
@@ -88,3 +89,7 @@
 - CND Federal fictícia (EX0001.2026.1234, válida até 30/05/2027) da Agropecuária Boa Esperança: entra nas informações complementares das NF-e desse produtor enquanto válida.
 - Fornecedor fictício "Trading Destino Exemplo Ltda" (CNPJ 22.333.444/0001-81), criado para a triangulação.
 - CAEPF fictício 12345678900012 na Fazenda Boa Esperança e contador fictício "Contabilidade Exemplo Ltda" no Cadastro LCDPR.
+- Manutenção do Trator 01 pela NF 7001 da Agro Insumos Exemplo (R$ 850,00, boleto 10/01/2027) — Aula 12b.
+- NF-e avulsa em rascunho à Trading Exemplo (100 sc de soja, R$ 12.000,00), também numerada NF-e 000003 (item 113) — Aula 51b.
+- Dois tickets de pesagem avulsa finalizados: EXE1A23 (calcário, teste; o cancelamento não funcionou, item 114) e EXE2B34 (milho) — Aula 33b.
+- Cartão Exemplo — Banco Exemplo •••• 4321 com a fatura de Janeiro 2027 (R$ 1.650,00) paga pela Conta Caixa — Aula 40b.
