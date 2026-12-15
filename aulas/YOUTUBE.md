@@ -28,17 +28,17 @@ Os arquivos estão em `aulas/` no repositório (link de download de cada um abai
 
 ## Lista, em ordem
 
-### 01. Aula 01 · Cadastrando o produtor (0:58)
+### 01. Aula 01 · Cadastro de Produtores (0:58)
 
-Arquivo: [`aula01-cadastrando-o-produtor.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula01-cadastrando-o-produtor.mp4)
+Arquivo: [`Aula 01 - Cadastro de Produtores.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2001%20-%20Cadastro%20de%20Produtores.mp4)
 
 Título:
 ```
-Aula 01 · Cadastrando o produtor | Arato
+Aula 01: Cadastro de Produtores | Arato
 ```
 Descrição:
 ```
-Cadastrando o produtor: videoaula 01 do Arato, sistema de gestão para fazendas.
+Cadastro de Produtores: videoaula 01 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -50,17 +50,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 02. Aula 02 · Cadastrando a fazenda (1:44)
+### 02. Aula 02 · Cadastro de Fazendas (1:44)
 
-Arquivo: [`aula02-cadastrando-a-fazenda.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula02-cadastrando-a-fazenda.mp4)
+Arquivo: [`Aula 02 - Cadastro de Fazendas.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2002%20-%20Cadastro%20de%20Fazendas.mp4)
 
 Título:
 ```
-Aula 02 · Cadastrando a fazenda | Arato
+Aula 02: Cadastro de Fazendas | Arato
 ```
 Descrição:
 ```
-Cadastrando a fazenda: videoaula 02 do Arato, sistema de gestão para fazendas.
+Cadastro de Fazendas: videoaula 02 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -72,17 +72,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 03. Aula 03 · Documentos da fazenda (2:52)
+### 03. Aula 03 · Documentos da Fazenda (2:52)
 
-Arquivo: [`aula03-documentos-da-fazenda.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula03-documentos-da-fazenda.mp4)
+Arquivo: [`Aula 03 - Documentos da Fazenda.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2003%20-%20Documentos%20da%20Fazenda.mp4)
 
 Título:
 ```
-Aula 03 · Documentos da fazenda | Arato
+Aula 03: Documentos da Fazenda | Arato
 ```
 Descrição:
 ```
-Documentos da fazenda: videoaula 03 do Arato, sistema de gestão para fazendas.
+Documentos da Fazenda: videoaula 03 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -94,17 +94,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 04. Aula 04 · Talhões (2:09)
+### 04. Aula 04 · Cadastro de Talhões (2:09)
 
-Arquivo: [`aula04-talhoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula04-talhoes.mp4)
+Arquivo: [`Aula 04 - Cadastro de Talhões.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2004%20-%20Cadastro%20de%20Talh%C3%B5es.mp4)
 
 Título:
 ```
-Aula 04 · Talhões | Arato
+Aula 04: Cadastro de Talhões | Arato
 ```
 Descrição:
 ```
-Talhões: videoaula 04 do Arato, sistema de gestão para fazendas.
+Cadastro de Talhões: videoaula 04 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -116,17 +116,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 05. Aula 05 · Culturas e produtos agrícolas (2:44)
+### 05. Aula 05 · Culturas e Produtos (2:44)
 
-Arquivo: [`aula05-culturas-e-produtos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula05-culturas-e-produtos.mp4)
+Arquivo: [`Aula 05 - Culturas e Produtos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2005%20-%20Culturas%20e%20Produtos.mp4)
 
 Título:
 ```
-Aula 05 · Culturas e produtos agrícolas | Arato
+Aula 05: Culturas e Produtos | Arato
 ```
 Descrição:
 ```
-Culturas e produtos agrícolas: videoaula 05 do Arato, sistema de gestão para fazendas.
+Culturas e Produtos: videoaula 05 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -138,17 +138,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 06. Aula 06 · Safras e ciclos (2:38)
+### 06. Aula 06 · Safras e Ciclos (2:38)
 
-Arquivo: [`aula06-safras-e-ciclos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula06-safras-e-ciclos.mp4)
+Arquivo: [`Aula 06 - Safras e Ciclos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2006%20-%20Safras%20e%20Ciclos.mp4)
 
 Título:
 ```
-Aula 06 · Safras e ciclos | Arato
+Aula 06: Safras e Ciclos | Arato
 ```
 Descrição:
 ```
-Safras e ciclos: videoaula 06 do Arato, sistema de gestão para fazendas.
+Safras e Ciclos: videoaula 06 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -160,17 +160,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 07. Aula 07 · Pessoas e entidades (2:37)
+### 07. Aula 07 · Pessoas e Entidades (2:37)
 
-Arquivo: [`aula07-pessoas-e-entidades.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula07-pessoas-e-entidades.mp4)
+Arquivo: [`Aula 07 - Pessoas e Entidades.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2007%20-%20Pessoas%20e%20Entidades.mp4)
 
 Título:
 ```
-Aula 07 · Pessoas e entidades | Arato
+Aula 07: Pessoas e Entidades | Arato
 ```
 Descrição:
 ```
-Pessoas e entidades: videoaula 07 do Arato, sistema de gestão para fazendas.
+Pessoas e Entidades: videoaula 07 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -184,11 +184,11 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 
 ### 08. Aula 08 · Arrendamento (3:14)
 
-Arquivo: [`aula08-arrendamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula08-arrendamento.mp4)
+Arquivo: [`Aula 08 - Arrendamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2008%20-%20Arrendamento.mp4)
 
 Título:
 ```
-Aula 08 · Arrendamento | Arato
+Aula 08: Arrendamento | Arato
 ```
 Descrição:
 ```
@@ -204,17 +204,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 09. Aula 09 · Contas bancárias e formas de pagamento (2:45)
+### 09. Aula 09 · Contas Bancárias e Formas de Pagamento (2:45)
 
-Arquivo: [`aula09-contas-e-formas-de-pagamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula09-contas-e-formas-de-pagamento.mp4)
+Arquivo: [`Aula 09 - Contas Bancárias e Formas de Pagamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2009%20-%20Contas%20Banc%C3%A1rias%20e%20Formas%20de%20Pagamento.mp4)
 
 Título:
 ```
-Aula 09 · Contas bancárias e formas de pagamento | Arato
+Aula 09: Contas Bancárias e Formas de Pagamento | Arato
 ```
 Descrição:
 ```
-Contas bancárias e formas de pagamento: videoaula 09 do Arato, sistema de gestão para fazendas.
+Contas Bancárias e Formas de Pagamento: videoaula 09 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -226,17 +226,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 10. Aula 10 · Centros de custo e operações gerenciais (3:07)
+### 10. Aula 10 · Centros de Custo e Operações Gerenciais (3:07)
 
-Arquivo: [`aula10-centros-de-custo-e-operacoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula10-centros-de-custo-e-operacoes.mp4)
+Arquivo: [`Aula 10 - Centros de Custo e Operações Gerenciais.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2010%20-%20Centros%20de%20Custo%20e%20Opera%C3%A7%C3%B5es%20Gerenciais.mp4)
 
 Título:
 ```
-Aula 10 · Centros de custo e operações gerenciais | Arato
+Aula 10: Centros de Custo e Operações Gerenciais | Arato
 ```
 Descrição:
 ```
-Centros de custo e operações gerenciais: videoaula 10 do Arato, sistema de gestão para fazendas.
+Centros de Custo e Operações Gerenciais: videoaula 10 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -248,17 +248,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 11. Aula 11 · Insumos e depósitos (3:03)
+### 11. Aula 11 · Insumos e Depósitos (3:03)
 
-Arquivo: [`aula11-insumos-e-depositos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula11-insumos-e-depositos.mp4)
+Arquivo: [`Aula 11 - Insumos e Depósitos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2011%20-%20Insumos%20e%20Dep%C3%B3sitos.mp4)
 
 Título:
 ```
-Aula 11 · Insumos e depósitos | Arato
+Aula 11: Insumos e Depósitos | Arato
 ```
 Descrição:
 ```
-Insumos e depósitos: videoaula 11 do Arato, sistema de gestão para fazendas.
+Insumos e Depósitos: videoaula 11 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -270,17 +270,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 12. Aula 12 · Máquinas e combustível (2:50)
+### 12. Aula 12 · Máquinas e Combustível (2:50)
 
-Arquivo: [`aula12-maquinas-e-combustivel.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula12-maquinas-e-combustivel.mp4)
+Arquivo: [`Aula 12 - Máquinas e Combustível.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2012%20-%20M%C3%A1quinas%20e%20Combust%C3%ADvel.mp4)
 
 Título:
 ```
-Aula 12 · Máquinas e combustível | Arato
+Aula 12: Máquinas e Combustível | Arato
 ```
 Descrição:
 ```
-Máquinas e combustível: videoaula 12 do Arato, sistema de gestão para fazendas.
+Máquinas e Combustível: videoaula 12 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -292,17 +292,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 13. Aula 12b · Manutenção e custo por máquina (2:25)
+### 13. Aula 12b · Manutenção e Custo por Máquina (2:25)
 
-Arquivo: [`aula12b-manutencao-e-custo-por-maquina.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula12b-manutencao-e-custo-por-maquina.mp4)
+Arquivo: [`Aula 12b - Manutenção e Custo por Máquina.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2012b%20-%20Manuten%C3%A7%C3%A3o%20e%20Custo%20por%20M%C3%A1quina.mp4)
 
 Título:
 ```
-Aula 12b · Manutenção e custo por máquina | Arato
+Aula 12b: Manutenção e Custo por Máquina | Arato
 ```
 Descrição:
 ```
-Manutenção e custo por máquina: videoaula 12b do Arato, sistema de gestão para fazendas.
+Manutenção e Custo por Máquina: videoaula 12b do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -314,17 +314,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 14. Aula 13 · Funcionários, empresas e patrimônio (3:08)
+### 14. Aula 13 · Funcionários, Empresas e Patrimônio (3:08)
 
-Arquivo: [`aula13-funcionarios-e-patrimonio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula13-funcionarios-e-patrimonio.mp4)
+Arquivo: [`Aula 13 - Funcionários, Empresas e Patrimônio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2013%20-%20Funcion%C3%A1rios%2C%20Empresas%20e%20Patrim%C3%B4nio.mp4)
 
 Título:
 ```
-Aula 13 · Funcionários, empresas e patrimônio | Arato
+Aula 13: Funcionários, Empresas e Patrimônio | Arato
 ```
 Descrição:
 ```
-Funcionários, empresas e patrimônio: videoaula 13 do Arato, sistema de gestão para fazendas.
+Funcionários, Empresas e Patrimônio: videoaula 13 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -336,17 +336,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 15. Aula 14 · Usuários e permissões (2:22)
+### 15. Aula 14 · Usuários e Permissões (2:22)
 
-Arquivo: [`aula14-usuarios-e-permissoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula14-usuarios-e-permissoes.mp4)
+Arquivo: [`Aula 14 - Usuários e Permissões.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2014%20-%20Usu%C3%A1rios%20e%20Permiss%C3%B5es.mp4)
 
 Título:
 ```
-Aula 14 · Usuários e permissões | Arato
+Aula 14: Usuários e Permissões | Arato
 ```
 Descrição:
 ```
-Usuários e permissões: videoaula 14 do Arato, sistema de gestão para fazendas.
+Usuários e Permissões: videoaula 14 do Arato, sistema de gestão para fazendas.
 Etapa: Implantação – a base.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -358,17 +358,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 16. Aula 15 · Planejamento de safra e orçamento (3:01)
+### 16. Aula 15 · Orçamento da Safra (3:01)
 
-Arquivo: [`aula15-orcamento-da-safra.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula15-orcamento-da-safra.mp4)
+Arquivo: [`Aula 15 - Orçamento da Safra.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2015%20-%20Or%C3%A7amento%20da%20Safra.mp4)
 
 Título:
 ```
-Aula 15 · Planejamento de safra e orçamento | Arato
+Aula 15: Orçamento da Safra | Arato
 ```
 Descrição:
 ```
-Planejamento de safra e orçamento: videoaula 15 do Arato, sistema de gestão para fazendas.
+Orçamento da Safra: videoaula 15 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -382,11 +382,11 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 
 ### 17. Aula 16 · Plantio (1:52)
 
-Arquivo: [`aula16-plantio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula16-plantio.mp4)
+Arquivo: [`Aula 16 - Plantio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2016%20-%20Plantio.mp4)
 
 Título:
 ```
-Aula 16 · Plantio | Arato
+Aula 16: Plantio | Arato
 ```
 Descrição:
 ```
@@ -402,17 +402,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 18. Aula 16b · Tratamento de sementes (1:44)
+### 18. Aula 16b · Tratamento de Sementes (1:44)
 
-Arquivo: [`aula16b-tratamento-de-sementes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula16b-tratamento-de-sementes.mp4)
+Arquivo: [`Aula 16b - Tratamento de Sementes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2016b%20-%20Tratamento%20de%20Sementes.mp4)
 
 Título:
 ```
-Aula 16b · Tratamento de sementes | Arato
+Aula 16b: Tratamento de Sementes | Arato
 ```
 Descrição:
 ```
-Tratamento de sementes: videoaula 16b do Arato, sistema de gestão para fazendas.
+Tratamento de Sementes: videoaula 16b do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -424,17 +424,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 19. Aula 17 · Adubação e correção de solo (2:47)
+### 19. Aula 17 · Correção e Adubação de Solo (2:47)
 
-Arquivo: [`aula17-correcao-e-adubacao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula17-correcao-e-adubacao.mp4)
+Arquivo: [`Aula 17 - Correção e Adubação de Solo.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2017%20-%20Corre%C3%A7%C3%A3o%20e%20Aduba%C3%A7%C3%A3o%20de%20Solo.mp4)
 
 Título:
 ```
-Aula 17 · Adubação e correção de solo | Arato
+Aula 17: Correção e Adubação de Solo | Arato
 ```
 Descrição:
 ```
-Adubação e correção de solo: videoaula 17 do Arato, sistema de gestão para fazendas.
+Correção e Adubação de Solo: videoaula 17 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -446,17 +446,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 20. Aula 18 · Pulverização terrestre e aérea (3:11)
+### 20. Aula 18 · Pulverização Terrestre e Aérea (3:11)
 
-Arquivo: [`aula18-pulverizacoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula18-pulverizacoes.mp4)
+Arquivo: [`Aula 18 - Pulverização Terrestre e Aérea.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2018%20-%20Pulveriza%C3%A7%C3%A3o%20Terrestre%20e%20A%C3%A9rea.mp4)
 
 Título:
 ```
-Aula 18 · Pulverização terrestre e aérea | Arato
+Aula 18: Pulverização Terrestre e Aérea | Arato
 ```
 Descrição:
 ```
-Pulverização terrestre e aérea: videoaula 18 do Arato, sistema de gestão para fazendas.
+Pulverização Terrestre e Aérea: videoaula 18 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -468,17 +468,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 21. Aula 19 · Recomendações agronômicas (2:15)
+### 21. Aula 19 · Recomendações Agronômicas (2:15)
 
-Arquivo: [`aula19-recomendacoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula19-recomendacoes.mp4)
+Arquivo: [`Aula 19 - Recomendações Agronômicas.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2019%20-%20Recomenda%C3%A7%C3%B5es%20Agron%C3%B4micas.mp4)
 
 Título:
 ```
-Aula 19 · Recomendações agronômicas | Arato
+Aula 19: Recomendações Agronômicas | Arato
 ```
 Descrição:
 ```
-Recomendações agronômicas: videoaula 19 do Arato, sistema de gestão para fazendas.
+Recomendações Agronômicas: videoaula 19 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -490,17 +490,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 22. Aula 20 · Pragas, doenças e chuva (2:33)
+### 22. Aula 20 · Pragas, Doenças e Chuva (2:33)
 
-Arquivo: [`aula20-pragas-doencas-e-chuva.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula20-pragas-doencas-e-chuva.mp4)
+Arquivo: [`Aula 20 - Pragas, Doenças e Chuva.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2020%20-%20Pragas%2C%20Doen%C3%A7as%20e%20Chuva.mp4)
 
 Título:
 ```
-Aula 20 · Pragas, doenças e chuva | Arato
+Aula 20: Pragas, Doenças e Chuva | Arato
 ```
 Descrição:
 ```
-Pragas, doenças e chuva: videoaula 20 do Arato, sistema de gestão para fazendas.
+Pragas, Doenças e Chuva: videoaula 20 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -512,17 +512,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 23. Aula 21 · Colheita e romaneio (2:37)
+### 23. Aula 21 · Colheita e Romaneio (2:37)
 
-Arquivo: [`aula21-colheita-e-romaneio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula21-colheita-e-romaneio.mp4)
+Arquivo: [`Aula 21 - Colheita e Romaneio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2021%20-%20Colheita%20e%20Romaneio.mp4)
 
 Título:
 ```
-Aula 21 · Colheita e romaneio | Arato
+Aula 21: Colheita e Romaneio | Arato
 ```
 Descrição:
 ```
-Colheita e romaneio: videoaula 21 do Arato, sistema de gestão para fazendas.
+Colheita e Romaneio: videoaula 21 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -534,17 +534,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 24. Aula 21b · Corrigir romaneio lançado errado (1:06)
+### 24. Aula 21b · Estorno de Romaneio (1:06)
 
-Arquivo: [`aula21b-estornar-romaneio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula21b-estornar-romaneio.mp4)
+Arquivo: [`Aula 21b - Estorno de Romaneio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2021b%20-%20Estorno%20de%20Romaneio.mp4)
 
 Título:
 ```
-Aula 21b · Corrigir romaneio lançado errado | Arato
+Aula 21b: Estorno de Romaneio | Arato
 ```
 Descrição:
 ```
-Corrigir romaneio lançado errado: videoaula 21b do Arato, sistema de gestão para fazendas.
+Estorno de Romaneio: videoaula 21b do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -556,9 +556,9 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 25. Aula 22 · Combustível: saldo inicial e abastecimento (3:06)
+### 25. Aula 22 · Saldo de Combustível e Abastecimento (3:06)
 
-Arquivo: [`aula22-combustivel-saldo-e-abastecimento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula22-combustivel-saldo-e-abastecimento.mp4)
+Arquivo: [`Aula 22 - Saldo de Combustível e Abastecimento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2022%20-%20Saldo%20de%20Combust%C3%ADvel%20e%20Abastecimento.mp4)
 
 Título:
 ```
@@ -566,7 +566,7 @@ Aula 22 · Combustível – saldo inicial e abastecimento | Arato
 ```
 Descrição:
 ```
-Combustível: saldo inicial e abastecimento: videoaula 22 do Arato, sistema de gestão para fazendas.
+Saldo de Combustível e Abastecimento: videoaula 22 do Arato, sistema de gestão para fazendas.
 Etapa: Planejamento e lavoura.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -578,17 +578,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 26. Aula 23 · Pedido de compra (2:05)
+### 26. Aula 23 · Pedido de Compra (2:05)
 
-Arquivo: [`aula23-pedido-de-compra.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula23-pedido-de-compra.mp4)
+Arquivo: [`Aula 23 - Pedido de Compra.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2023%20-%20Pedido%20de%20Compra.mp4)
 
 Título:
 ```
-Aula 23 · Pedido de compra | Arato
+Aula 23: Pedido de Compra | Arato
 ```
 Descrição:
 ```
-Pedido de compra: videoaula 23 do Arato, sistema de gestão para fazendas.
+Pedido de Compra: videoaula 23 do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -600,17 +600,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 27. Aula 24 · Nota de fornecedor (2:59)
+### 27. Aula 24 · Nota de Fornecedor (2:59)
 
-Arquivo: [`aula24-nota-de-fornecedor.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula24-nota-de-fornecedor.mp4)
+Arquivo: [`Aula 24 - Nota de Fornecedor.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2024%20-%20Nota%20de%20Fornecedor.mp4)
 
 Título:
 ```
-Aula 24 · Nota de fornecedor | Arato
+Aula 24: Nota de Fornecedor | Arato
 ```
 Descrição:
 ```
-Nota de fornecedor: videoaula 24 do Arato, sistema de gestão para fazendas.
+Nota de Fornecedor: videoaula 24 do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -622,17 +622,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 28. Aula 24b · Nota de fornecedor por XML (2:10)
+### 28. Aula 24b · Nota de Fornecedor por XML (2:10)
 
-Arquivo: [`aula24b-nota-por-xml.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula24b-nota-por-xml.mp4)
+Arquivo: [`Aula 24b - Nota de Fornecedor por XML.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2024b%20-%20Nota%20de%20Fornecedor%20por%20XML.mp4)
 
 Título:
 ```
-Aula 24b · Nota de fornecedor por XML | Arato
+Aula 24b: Nota de Fornecedor por XML | Arato
 ```
 Descrição:
 ```
-Nota de fornecedor por XML: videoaula 24b do Arato, sistema de gestão para fazendas.
+Nota de Fornecedor por XML: videoaula 24b do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -644,17 +644,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 29. Aula 24c · Conversão de unidade na entrada (2:00)
+### 29. Aula 24c · Conversão de Unidade na Entrada (2:00)
 
-Arquivo: [`aula24c-conversao-de-unidade.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula24c-conversao-de-unidade.mp4)
+Arquivo: [`Aula 24c - Conversão de Unidade na Entrada.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2024c%20-%20Convers%C3%A3o%20de%20Unidade%20na%20Entrada.mp4)
 
 Título:
 ```
-Aula 24c · Conversão de unidade na entrada | Arato
+Aula 24c: Conversão de Unidade na Entrada | Arato
 ```
 Descrição:
 ```
-Conversão de unidade na entrada: videoaula 24c do Arato, sistema de gestão para fazendas.
+Conversão de Unidade na Entrada: videoaula 24c do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -666,17 +666,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 30. Aula 25 · Classificação automática de notas (1:55)
+### 30. Aula 25 · Classificação Automática de Notas (1:55)
 
-Arquivo: [`aula25-classificacao-automatica.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula25-classificacao-automatica.mp4)
+Arquivo: [`Aula 25 - Classificação Automática de Notas.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2025%20-%20Classifica%C3%A7%C3%A3o%20Autom%C3%A1tica%20de%20Notas.mp4)
 
 Título:
 ```
-Aula 25 · Classificação automática de notas | Arato
+Aula 25: Classificação Automática de Notas | Arato
 ```
 Descrição:
 ```
-Classificação automática de notas: videoaula 25 do Arato, sistema de gestão para fazendas.
+Classificação Automática de Notas: videoaula 25 do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -688,17 +688,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 31. Aula 26 · Devolução de compra, retornos e notas próprias (2:11)
+### 31. Aula 26 · Devolução de Compra, Retornos e Notas Próprias (2:11)
 
-Arquivo: [`aula26-devolucao-retornos-notas-proprias.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula26-devolucao-retornos-notas-proprias.mp4)
+Arquivo: [`Aula 26 - Devolução de Compra, Retornos e Notas Próprias.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2026%20-%20Devolu%C3%A7%C3%A3o%20de%20Compra%2C%20Retornos%20e%20Notas%20Pr%C3%B3prias.mp4)
 
 Título:
 ```
-Aula 26 · Devolução de compra, retornos e notas próprias | Arato
+Aula 26: Devolução de Compra, Retornos e Notas Próprias | Arato
 ```
 Descrição:
 ```
-Devolução de compra, retornos e notas próprias: videoaula 26 do Arato, sistema de gestão para fazendas.
+Devolução de Compra, Retornos e Notas Próprias: videoaula 26 do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -710,17 +710,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 32. Aula 27 · Kardex e transferência entre fazendas (2:09)
+### 32. Aula 27 · Kardex e Transferência entre Fazendas (2:09)
 
-Arquivo: [`aula27-kardex-e-transferencia.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula27-kardex-e-transferencia.mp4)
+Arquivo: [`Aula 27 - Kardex e Transferência entre Fazendas.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2027%20-%20Kardex%20e%20Transfer%C3%AAncia%20entre%20Fazendas.mp4)
 
 Título:
 ```
-Aula 27 · Kardex e transferência entre fazendas | Arato
+Aula 27: Kardex e Transferência entre Fazendas | Arato
 ```
 Descrição:
 ```
-Kardex e transferência entre fazendas: videoaula 27 do Arato, sistema de gestão para fazendas.
+Kardex e Transferência entre Fazendas: videoaula 27 do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -732,17 +732,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 33. Aula 28 · Rastreabilidade e auditoria (2:08)
+### 33. Aula 28 · Rastreabilidade e Auditoria (2:08)
 
-Arquivo: [`aula28-rastreabilidade-e-auditoria.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula28-rastreabilidade-e-auditoria.mp4)
+Arquivo: [`Aula 28 - Rastreabilidade e Auditoria.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2028%20-%20Rastreabilidade%20e%20Auditoria.mp4)
 
 Título:
 ```
-Aula 28 · Rastreabilidade e auditoria | Arato
+Aula 28: Rastreabilidade e Auditoria | Arato
 ```
 Descrição:
 ```
-Rastreabilidade e auditoria: videoaula 28 do Arato, sistema de gestão para fazendas.
+Rastreabilidade e Auditoria: videoaula 28 do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -754,9 +754,9 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 34. Aula 28b · Relatórios: pedidos de compra, romaneios e posição dos contratos (1:55)
+### 34. Aula 28b · Relatórios de Pedidos, Romaneios e Contratos (1:55)
 
-Arquivo: [`aula28b-relatorios-pedidos-romaneios-contratos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula28b-relatorios-pedidos-romaneios-contratos.mp4)
+Arquivo: [`Aula 28b - Relatórios de Pedidos, Romaneios e Contratos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2028b%20-%20Relat%C3%B3rios%20de%20Pedidos%2C%20Romaneios%20e%20Contratos.mp4)
 
 Título:
 ```
@@ -764,7 +764,7 @@ Aula 28b · Relatórios – pedidos de compra, romaneios e posição dos contrat
 ```
 Descrição:
 ```
-Relatórios: pedidos de compra, romaneios e posição dos contratos: videoaula 28b do Arato, sistema de gestão para fazendas.
+Relatórios de Pedidos, Romaneios e Contratos: videoaula 28b do Arato, sistema de gestão para fazendas.
 Etapa: Compras, notas e estoque.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -776,17 +776,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 35. Aula 29 · Contrato de grãos (2:06)
+### 35. Aula 29 · Contrato de Grãos (2:06)
 
-Arquivo: [`aula29-contrato-de-graos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula29-contrato-de-graos.mp4)
+Arquivo: [`Aula 29 - Contrato de Grãos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2029%20-%20Contrato%20de%20Gr%C3%A3os.mp4)
 
 Título:
 ```
-Aula 29 · Contrato de grãos | Arato
+Aula 29: Contrato de Grãos | Arato
 ```
 Descrição:
 ```
-Contrato de grãos: videoaula 29 do Arato, sistema de gestão para fazendas.
+Contrato de Grãos: videoaula 29 do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -798,17 +798,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 36. Aula 29b · Aditivos e novo contrato pelo saldo (2:01)
+### 36. Aula 29b · Aditivos e Novo Contrato pelo Saldo (2:01)
 
-Arquivo: [`aula29b-aditivos-e-saldo.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula29b-aditivos-e-saldo.mp4)
+Arquivo: [`Aula 29b - Aditivos e Novo Contrato pelo Saldo.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2029b%20-%20Aditivos%20e%20Novo%20Contrato%20pelo%20Saldo.mp4)
 
 Título:
 ```
-Aula 29b · Aditivos e novo contrato pelo saldo | Arato
+Aula 29b: Aditivos e Novo Contrato pelo Saldo | Arato
 ```
 Descrição:
 ```
-Aditivos e novo contrato pelo saldo: videoaula 29b do Arato, sistema de gestão para fazendas.
+Aditivos e Novo Contrato pelo Saldo: videoaula 29b do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -820,17 +820,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 37. Aula 30 · Compromissos e compra de terra (2:12)
+### 37. Aula 30 · Compromissos e Compra de Terra (2:12)
 
-Arquivo: [`aula30-compromissos-e-compra-de-terra.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula30-compromissos-e-compra-de-terra.mp4)
+Arquivo: [`Aula 30 - Compromissos e Compra de Terra.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2030%20-%20Compromissos%20e%20Compra%20de%20Terra.mp4)
 
 Título:
 ```
-Aula 30 · Compromissos e compra de terra | Arato
+Aula 30: Compromissos e Compra de Terra | Arato
 ```
 Descrição:
 ```
-Compromissos e compra de terra: videoaula 30 do Arato, sistema de gestão para fazendas.
+Compromissos e Compra de Terra: videoaula 30 do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -842,17 +842,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 38. Aula 31a · Produtor pronto para emitir NF-e (1:38)
+### 38. Aula 31a · Produtor Pronto para Emitir NF-e (1:38)
 
-Arquivo: [`aula31a-produtor-cnpj-e-ie.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula31a-produtor-cnpj-e-ie.mp4)
+Arquivo: [`Aula 31a - Produtor Pronto para Emitir NF-e.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2031a%20-%20Produtor%20Pronto%20para%20Emitir%20NF-e.mp4)
 
 Título:
 ```
-Aula 31a · Produtor pronto para emitir NF-e | Arato
+Aula 31a: Produtor Pronto para Emitir NF-e | Arato
 ```
 Descrição:
 ```
-Produtor pronto para emitir NF-e: videoaula 31a do Arato, sistema de gestão para fazendas.
+Produtor Pronto para Emitir NF-e: videoaula 31a do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -864,17 +864,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 39. Aula 31b · Parâmetros fiscais do emitente (2:02)
+### 39. Aula 31b · Parâmetros Fiscais do Emitente (2:02)
 
-Arquivo: [`aula31b-parametros-fiscais.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula31b-parametros-fiscais.mp4)
+Arquivo: [`Aula 31b - Parâmetros Fiscais do Emitente.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2031b%20-%20Par%C3%A2metros%20Fiscais%20do%20Emitente.mp4)
 
 Título:
 ```
-Aula 31b · Parâmetros fiscais do emitente | Arato
+Aula 31b: Parâmetros Fiscais do Emitente | Arato
 ```
 Descrição:
 ```
-Parâmetros fiscais do emitente: videoaula 31b do Arato, sistema de gestão para fazendas.
+Parâmetros Fiscais do Emitente: videoaula 31b do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -886,17 +886,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 40. Aula 32 · Remessa para armazém geral (2:23)
+### 40. Aula 32 · Remessa para Armazém Geral (2:23)
 
-Arquivo: [`aula32-remessa-armazem-geral.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula32-remessa-armazem-geral.mp4)
+Arquivo: [`Aula 32 - Remessa para Armazém Geral.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2032%20-%20Remessa%20para%20Armaz%C3%A9m%20Geral.mp4)
 
 Título:
 ```
-Aula 32 · Remessa para armazém geral | Arato
+Aula 32: Remessa para Armazém Geral | Arato
 ```
 Descrição:
 ```
-Remessa para armazém geral: videoaula 32 do Arato, sistema de gestão para fazendas.
+Remessa para Armazém Geral: videoaula 32 do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -908,17 +908,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 41. Aula 33b · Pesagem avulsa e estoque de grãos (2:21)
+### 41. Aula 33b · Pesagem Avulsa e Estoque de Grãos (2:21)
 
-Arquivo: [`aula33b-pesagem-avulsa-e-estoque-de-graos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula33b-pesagem-avulsa-e-estoque-de-graos.mp4)
+Arquivo: [`Aula 33b - Pesagem Avulsa e Estoque de Grãos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2033b%20-%20Pesagem%20Avulsa%20e%20Estoque%20de%20Gr%C3%A3os.mp4)
 
 Título:
 ```
-Aula 33b · Pesagem avulsa e estoque de grãos | Arato
+Aula 33b: Pesagem Avulsa e Estoque de Grãos | Arato
 ```
 Descrição:
 ```
-Pesagem avulsa e estoque de grãos: videoaula 33b do Arato, sistema de gestão para fazendas.
+Pesagem Avulsa e Estoque de Grãos: videoaula 33b do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -930,17 +930,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 42. Aula 34 · Transportadora, motorista e caminhão (2:04)
+### 42. Aula 34 · Transportadora, Motorista e Caminhão (2:04)
 
-Arquivo: [`aula34-transportadora-motorista-caminhao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula34-transportadora-motorista-caminhao.mp4)
+Arquivo: [`Aula 34 - Transportadora, Motorista e Caminhão.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2034%20-%20Transportadora%2C%20Motorista%20e%20Caminh%C3%A3o.mp4)
 
 Título:
 ```
-Aula 34 · Transportadora, motorista e caminhão | Arato
+Aula 34: Transportadora, Motorista e Caminhão | Arato
 ```
 Descrição:
 ```
-Transportadora, motorista e caminhão: videoaula 34 do Arato, sistema de gestão para fazendas.
+Transportadora, Motorista e Caminhão: videoaula 34 do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -952,17 +952,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 43. Aula 34b · Transportadora do grupo e CT-e com CIOT (3:24)
+### 43. Aula 34b · Transportadora e CT-e com CIOT (3:24)
 
-Arquivo: [`aula34b-transportadora-e-cte-com-ciot.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula34b-transportadora-e-cte-com-ciot.mp4)
+Arquivo: [`Aula 34b - Transportadora e CT-e com CIOT.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2034b%20-%20Transportadora%20e%20CT-e%20com%20CIOT.mp4)
 
 Título:
 ```
-Aula 34b · Transportadora do grupo e CT-e com CIOT | Arato
+Aula 34b: Transportadora e CT-e com CIOT | Arato
 ```
 Descrição:
 ```
-Transportadora do grupo e CT-e com CIOT: videoaula 34b do Arato, sistema de gestão para fazendas.
+Transportadora e CT-e com CIOT: videoaula 34b do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -976,11 +976,11 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 
 ### 44. Aula 34c · MDF-e com CIOT (2:30)
 
-Arquivo: [`aula34c-mdfe-com-ciot.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula34c-mdfe-com-ciot.mp4)
+Arquivo: [`Aula 34c - MDF-e com CIOT.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2034c%20-%20MDF-e%20com%20CIOT.mp4)
 
 Título:
 ```
-Aula 34c · MDF-e com CIOT | Arato
+Aula 34c: MDF-e com CIOT | Arato
 ```
 Descrição:
 ```
@@ -996,17 +996,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 45. Aula 34d · Motorista autônomo (TAC) e acerto de frete (2:28)
+### 45. Aula 34d · Motorista Autônomo (TAC) e Acerto de Frete (2:28)
 
-Arquivo: [`aula34d-motorista-tac-e-acerto-de-frete.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula34d-motorista-tac-e-acerto-de-frete.mp4)
+Arquivo: [`Aula 34d - Motorista Autônomo (TAC) e Acerto de Frete.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula 34d - Motorista Autônomo (TAC) e Acerto de Frete.mp4)
 
 Título:
 ```
-Aula 34d · Motorista autônomo (TAC) e acerto de frete | Arato
+Aula 34d: Motorista Autônomo (TAC) e Acerto de Frete | Arato
 ```
 Descrição:
 ```
-Motorista autônomo (TAC) e acerto de frete: videoaula 34d do Arato, sistema de gestão para fazendas.
+Motorista Autônomo (TAC) e Acerto de Frete: videoaula 34d do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1018,17 +1018,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 46. Aula 35 · Expedição e faturamento (2:40)
+### 46. Aula 35 · Expedição e Faturamento (2:40)
 
-Arquivo: [`aula35-expedicao-e-faturamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula35-expedicao-e-faturamento.mp4)
+Arquivo: [`Aula 35 - Expedição e Faturamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2035%20-%20Expedi%C3%A7%C3%A3o%20e%20Faturamento.mp4)
 
 Título:
 ```
-Aula 35 · Expedição e faturamento | Arato
+Aula 35: Expedição e Faturamento | Arato
 ```
 Descrição:
 ```
-Expedição e faturamento: videoaula 35 do Arato, sistema de gestão para fazendas.
+Expedição e Faturamento: videoaula 35 do Arato, sistema de gestão para fazendas.
 Etapa: Comercialização e logística.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1040,17 +1040,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 47. Aula 36 · Contas a pagar (2:15)
+### 47. Aula 36 · Contas a Pagar (2:15)
 
-Arquivo: [`aula36-contas-a-pagar.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula36-contas-a-pagar.mp4)
+Arquivo: [`Aula 36 - Contas a Pagar.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2036%20-%20Contas%20a%20Pagar.mp4)
 
 Título:
 ```
-Aula 36 · Contas a pagar | Arato
+Aula 36: Contas a Pagar | Arato
 ```
 Descrição:
 ```
-Contas a pagar: videoaula 36 do Arato, sistema de gestão para fazendas.
+Contas a Pagar: videoaula 36 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1062,17 +1062,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 48. Aula 37 · Contas a receber (1:38)
+### 48. Aula 37 · Contas a Receber (1:38)
 
-Arquivo: [`aula37-contas-a-receber.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula37-contas-a-receber.mp4)
+Arquivo: [`Aula 37 - Contas a Receber.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2037%20-%20Contas%20a%20Receber.mp4)
 
 Título:
 ```
-Aula 37 · Contas a receber | Arato
+Aula 37: Contas a Receber | Arato
 ```
 Descrição:
 ```
-Contas a receber: videoaula 37 do Arato, sistema de gestão para fazendas.
+Contas a Receber: videoaula 37 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1084,17 +1084,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 49. Aula 38 · Adiantamentos e previsão de gastos (2:08)
+### 49. Aula 38 · Adiantamentos e Previsão de Gastos (2:08)
 
-Arquivo: [`aula38-adiantamento-e-previsao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula38-adiantamento-e-previsao.mp4)
+Arquivo: [`Aula 38 - Adiantamentos e Previsão de Gastos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2038%20-%20Adiantamentos%20e%20Previs%C3%A3o%20de%20Gastos.mp4)
 
 Título:
 ```
-Aula 38 · Adiantamentos e previsão de gastos | Arato
+Aula 38: Adiantamentos e Previsão de Gastos | Arato
 ```
 Descrição:
 ```
-Adiantamentos e previsão de gastos: videoaula 38 do Arato, sistema de gestão para fazendas.
+Adiantamentos e Previsão de Gastos: videoaula 38 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1106,17 +1106,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 50. Aula 39 · Funcionário e folha de pagamento (3:01)
+### 50. Aula 39 · Funcionário e Folha de Pagamento (3:01)
 
-Arquivo: [`aula39-funcionario-e-folha.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula39-funcionario-e-folha.mp4)
+Arquivo: [`Aula 39 - Funcionário e Folha de Pagamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2039%20-%20Funcion%C3%A1rio%20e%20Folha%20de%20Pagamento.mp4)
 
 Título:
 ```
-Aula 39 · Funcionário e folha de pagamento | Arato
+Aula 39: Funcionário e Folha de Pagamento | Arato
 ```
 Descrição:
 ```
-Funcionário e folha de pagamento: videoaula 39 do Arato, sistema de gestão para fazendas.
+Funcionário e Folha de Pagamento: videoaula 39 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1128,17 +1128,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 51. Aula 39e · 13º salário (1:29)
+### 51. Aula 39e · 13º Salário (1:29)
 
-Arquivo: [`aula39e-decimo-terceiro.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula39e-decimo-terceiro.mp4)
+Arquivo: [`Aula 39e - 13º Salário.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2039e%20-%2013%C2%BA%20Sal%C3%A1rio.mp4)
 
 Título:
 ```
-Aula 39e · 13º salário | Arato
+Aula 39e: 13º Salário | Arato
 ```
 Descrição:
 ```
-13º salário: videoaula 39e do Arato, sistema de gestão para fazendas.
+13º Salário: videoaula 39e do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1152,11 +1152,11 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 
 ### 52. Aula 39f · Rescisão (1:31)
 
-Arquivo: [`aula39f-rescisao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula39f-rescisao.mp4)
+Arquivo: [`Aula 39f - Rescisão.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2039f%20-%20Rescis%C3%A3o.mp4)
 
 Título:
 ```
-Aula 39f · Rescisão | Arato
+Aula 39f: Rescisão | Arato
 ```
 Descrição:
 ```
@@ -1172,17 +1172,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 53. Aula 39g · Folha da empresa (2:13)
+### 53. Aula 39g · Folha da Empresa (2:13)
 
-Arquivo: [`aula39g-folha-da-empresa.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula39g-folha-da-empresa.mp4)
+Arquivo: [`Aula 39g - Folha da Empresa.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2039g%20-%20Folha%20da%20Empresa.mp4)
 
 Título:
 ```
-Aula 39g · Folha da empresa | Arato
+Aula 39g: Folha da Empresa | Arato
 ```
 Descrição:
 ```
-Folha da empresa: videoaula 39g do Arato, sistema de gestão para fazendas.
+Folha da Empresa: videoaula 39g do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1194,17 +1194,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 54. Aula 40 · Tesouraria e aplicações (2:32)
+### 54. Aula 40 · Tesouraria e Aplicações (2:32)
 
-Arquivo: [`aula40-tesouraria-e-aplicacao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula40-tesouraria-e-aplicacao.mp4)
+Arquivo: [`Aula 40 - Tesouraria e Aplicações.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2040%20-%20Tesouraria%20e%20Aplica%C3%A7%C3%B5es.mp4)
 
 Título:
 ```
-Aula 40 · Tesouraria e aplicações | Arato
+Aula 40: Tesouraria e Aplicações | Arato
 ```
 Descrição:
 ```
-Tesouraria e aplicações: videoaula 40 do Arato, sistema de gestão para fazendas.
+Tesouraria e Aplicações: videoaula 40 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1216,17 +1216,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 55. Aula 40b · Cartões de crédito (2:54)
+### 55. Aula 40b · Cartões de Crédito (2:54)
 
-Arquivo: [`aula40b-cartoes-de-credito.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula40b-cartoes-de-credito.mp4)
+Arquivo: [`Aula 40b - Cartões de Crédito.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2040b%20-%20Cart%C3%B5es%20de%20Cr%C3%A9dito.mp4)
 
 Título:
 ```
-Aula 40b · Cartões de crédito | Arato
+Aula 40b: Cartões de Crédito | Arato
 ```
 Descrição:
 ```
-Cartões de crédito: videoaula 40b do Arato, sistema de gestão para fazendas.
+Cartões de Crédito: videoaula 40b do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1238,17 +1238,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 56. Aula 41 · Conciliação bancária (1:48)
+### 56. Aula 41 · Conciliação Bancária (1:48)
 
-Arquivo: [`aula41-conciliacao-bancaria.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula41-conciliacao-bancaria.mp4)
+Arquivo: [`Aula 41 - Conciliação Bancária.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2041%20-%20Concilia%C3%A7%C3%A3o%20Banc%C3%A1ria.mp4)
 
 Título:
 ```
-Aula 41 · Conciliação bancária | Arato
+Aula 41: Conciliação Bancária | Arato
 ```
 Descrição:
 ```
-Conciliação bancária: videoaula 41 do Arato, sistema de gestão para fazendas.
+Conciliação Bancária: videoaula 41 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1260,17 +1260,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 57. Aula 42 · Contratos financeiros e endividamento (2:41)
+### 57. Aula 42 · Contratos Financeiros e Endividamento (2:41)
 
-Arquivo: [`aula42-contrato-financeiro.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula42-contrato-financeiro.mp4)
+Arquivo: [`Aula 42 - Contratos Financeiros e Endividamento.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2042%20-%20Contratos%20Financeiros%20e%20Endividamento.mp4)
 
 Título:
 ```
-Aula 42 · Contratos financeiros e endividamento | Arato
+Aula 42: Contratos Financeiros e Endividamento | Arato
 ```
 Descrição:
 ```
-Contratos financeiros e endividamento: videoaula 42 do Arato, sistema de gestão para fazendas.
+Contratos Financeiros e Endividamento: videoaula 42 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1282,17 +1282,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 58. Aula 43 · Seguros e consórcios (2:34)
+### 58. Aula 43 · Seguros e Consórcios (2:34)
 
-Arquivo: [`aula43-seguros-e-consorcios.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula43-seguros-e-consorcios.mp4)
+Arquivo: [`Aula 43 - Seguros e Consórcios.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2043%20-%20Seguros%20e%20Cons%C3%B3rcios.mp4)
 
 Título:
 ```
-Aula 43 · Seguros e consórcios | Arato
+Aula 43: Seguros e Consórcios | Arato
 ```
 Descrição:
 ```
-Seguros e consórcios: videoaula 43 do Arato, sistema de gestão para fazendas.
+Seguros e Consórcios: videoaula 43 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1304,17 +1304,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 59. Aula 43b · Sinistro e contemplação (1:34)
+### 59. Aula 43b · Sinistro e Contemplação (1:34)
 
-Arquivo: [`aula43b-sinistro-e-contemplacao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula43b-sinistro-e-contemplacao.mp4)
+Arquivo: [`Aula 43b - Sinistro e Contemplação.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2043b%20-%20Sinistro%20e%20Contempla%C3%A7%C3%A3o.mp4)
 
 Título:
 ```
-Aula 43b · Sinistro e contemplação | Arato
+Aula 43b: Sinistro e Contemplação | Arato
 ```
 Descrição:
 ```
-Sinistro e contemplação: videoaula 43b do Arato, sistema de gestão para fazendas.
+Sinistro e Contemplação: videoaula 43b do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1326,17 +1326,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 60. Aula 44 · Fluxo de caixa e relatórios (1:50)
+### 60. Aula 44 · Fluxo de Caixa e Relatórios (1:50)
 
-Arquivo: [`aula44-fluxo-e-relatorios.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula44-fluxo-e-relatorios.mp4)
+Arquivo: [`Aula 44 - Fluxo de Caixa e Relatórios.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2044%20-%20Fluxo%20de%20Caixa%20e%20Relat%C3%B3rios.mp4)
 
 Título:
 ```
-Aula 44 · Fluxo de caixa e relatórios | Arato
+Aula 44: Fluxo de Caixa e Relatórios | Arato
 ```
 Descrição:
 ```
-Fluxo de caixa e relatórios: videoaula 44 do Arato, sistema de gestão para fazendas.
+Fluxo de Caixa e Relatórios: videoaula 44 do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1348,17 +1348,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 61. Aula 44b · Relatórios da folha e da comercialização (2:12)
+### 61. Aula 44b · Relatórios da Folha e da Comercialização (2:12)
 
-Arquivo: [`aula44b-relatorios-folha-e-comercializacao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula44b-relatorios-folha-e-comercializacao.mp4)
+Arquivo: [`Aula 44b - Relatórios da Folha e da Comercialização.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2044b%20-%20Relat%C3%B3rios%20da%20Folha%20e%20da%20Comercializa%C3%A7%C3%A3o.mp4)
 
 Título:
 ```
-Aula 44b · Relatórios da folha e da comercialização | Arato
+Aula 44b: Relatórios da Folha e da Comercialização | Arato
 ```
 Descrição:
 ```
-Relatórios da folha e da comercialização: videoaula 44b do Arato, sistema de gestão para fazendas.
+Relatórios da Folha e da Comercialização: videoaula 44b do Arato, sistema de gestão para fazendas.
 Etapa: Financeiro.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1370,17 +1370,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 62. Aula 45 · Certificado digital e certidões (1:53)
+### 62. Aula 45 · Certificado Digital e Certidões (1:53)
 
-Arquivo: [`aula45-certificado-e-certidoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula45-certificado-e-certidoes.mp4)
+Arquivo: [`Aula 45 - Certificado Digital e Certidões.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2045%20-%20Certificado%20Digital%20e%20Certid%C3%B5es.mp4)
 
 Título:
 ```
-Aula 45 · Certificado digital e certidões | Arato
+Aula 45: Certificado Digital e Certidões | Arato
 ```
 Descrição:
 ```
-Certificado digital e certidões: videoaula 45 do Arato, sistema de gestão para fazendas.
+Certificado Digital e Certidões: videoaula 45 do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1392,17 +1392,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 63. Aula 46 · Pendências fiscais, GNRE e triangulação (2:10)
+### 63. Aula 46 · Pendências Fiscais, GNRE e Triangulação (2:10)
 
-Arquivo: [`aula46-pendencias-gnre-triangulacao.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula46-pendencias-gnre-triangulacao.mp4)
+Arquivo: [`Aula 46 - Pendências Fiscais, GNRE e Triangulação.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2046%20-%20Pend%C3%AAncias%20Fiscais%2C%20GNRE%20e%20Triangula%C3%A7%C3%A3o.mp4)
 
 Título:
 ```
-Aula 46 · Pendências fiscais, GNRE e triangulação | Arato
+Aula 46: Pendências Fiscais, GNRE e Triangulação | Arato
 ```
 Descrição:
 ```
-Pendências fiscais, GNRE e triangulação: videoaula 46 do Arato, sistema de gestão para fazendas.
+Pendências Fiscais, GNRE e Triangulação: videoaula 46 do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1416,11 +1416,11 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 
 ### 64. Aula 47 · LCDPR (1:35)
 
-Arquivo: [`aula47-lcdpr.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula47-lcdpr.mp4)
+Arquivo: [`Aula 47 - LCDPR.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2047%20-%20LCDPR.mp4)
 
 Título:
 ```
-Aula 47 · LCDPR | Arato
+Aula 47: LCDPR | Arato
 ```
 Descrição:
 ```
@@ -1436,17 +1436,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 65. Aula 47b · LCDPR do produtor pessoa física (2:19)
+### 65. Aula 47b · LCDPR do Produtor Pessoa Física (2:19)
 
-Arquivo: [`aula47b-lcdpr-produtor-pf.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula47b-lcdpr-produtor-pf.mp4)
+Arquivo: [`Aula 47b - LCDPR do Produtor Pessoa Física.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2047b%20-%20LCDPR%20do%20Produtor%20Pessoa%20F%C3%ADsica.mp4)
 
 Título:
 ```
-Aula 47b · LCDPR do produtor pessoa física | Arato
+Aula 47b: LCDPR do Produtor Pessoa Física | Arato
 ```
 Descrição:
 ```
-LCDPR do produtor pessoa física: videoaula 47b do Arato, sistema de gestão para fazendas.
+LCDPR do Produtor Pessoa Física: videoaula 47b do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1458,17 +1458,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 66. Aula 48 · Preparação contábil e eSocial (1:28)
+### 66. Aula 48 · Preparação Contábil e eSocial (1:28)
 
-Arquivo: [`aula48-contabil-e-esocial.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula48-contabil-e-esocial.mp4)
+Arquivo: [`Aula 48 - Preparação Contábil e eSocial.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2048%20-%20Prepara%C3%A7%C3%A3o%20Cont%C3%A1bil%20e%20eSocial.mp4)
 
 Título:
 ```
-Aula 48 · Preparação contábil e eSocial | Arato
+Aula 48: Preparação Contábil e eSocial | Arato
 ```
 Descrição:
 ```
-Preparação contábil e eSocial: videoaula 48 do Arato, sistema de gestão para fazendas.
+Preparação Contábil e eSocial: videoaula 48 do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1480,9 +1480,9 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 67. Aula 49 · Parcerias e IBS/CBS (1:57)
+### 67. Aula 49 · Parcerias, IBS e CBS (1:57)
 
-Arquivo: [`aula49-parceria-e-ibs.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula49-parceria-e-ibs.mp4)
+Arquivo: [`Aula 49 - Parcerias, IBS e CBS.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2049%20-%20Parcerias%2C%20IBS%20e%20CBS.mp4)
 
 Título:
 ```
@@ -1490,7 +1490,7 @@ Aula 49 · Parcerias e IBS e CBS | Arato
 ```
 Descrição:
 ```
-Parcerias e IBS/CBS: videoaula 49 do Arato, sistema de gestão para fazendas.
+Parcerias, IBS e CBS: videoaula 49 do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1502,17 +1502,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 68. Aula 50 · Parâmetros e operações fiscais (1:41)
+### 68. Aula 50 · Parâmetros e Operações Fiscais (1:41)
 
-Arquivo: [`aula50-parametros-e-operacoes-fiscais.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula50-parametros-e-operacoes-fiscais.mp4)
+Arquivo: [`Aula 50 - Parâmetros e Operações Fiscais.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2050%20-%20Par%C3%A2metros%20e%20Opera%C3%A7%C3%B5es%20Fiscais.mp4)
 
 Título:
 ```
-Aula 50 · Parâmetros e operações fiscais | Arato
+Aula 50: Parâmetros e Operações Fiscais | Arato
 ```
 Descrição:
 ```
-Parâmetros e operações fiscais: videoaula 50 do Arato, sistema de gestão para fazendas.
+Parâmetros e Operações Fiscais: videoaula 50 do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1524,17 +1524,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 69. Aula 51 · Relatórios de notas (1:13)
+### 69. Aula 51 · Relatórios de Notas (1:13)
 
-Arquivo: [`aula51-relatorios-de-notas.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula51-relatorios-de-notas.mp4)
+Arquivo: [`Aula 51 - Relatórios de Notas.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2051%20-%20Relat%C3%B3rios%20de%20Notas.mp4)
 
 Título:
 ```
-Aula 51 · Relatórios de notas | Arato
+Aula 51: Relatórios de Notas | Arato
 ```
 Descrição:
 ```
-Relatórios de notas: videoaula 51 do Arato, sistema de gestão para fazendas.
+Relatórios de Notas: videoaula 51 do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1546,17 +1546,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 70. Aula 51b · Painel de Notas e venda avulsa (2:13)
+### 70. Aula 51b · Painel de Notas e Venda Avulsa (2:13)
 
-Arquivo: [`aula51b-painel-e-venda-avulsa.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula51b-painel-e-venda-avulsa.mp4)
+Arquivo: [`Aula 51b - Painel de Notas e Venda Avulsa.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2051b%20-%20Painel%20de%20Notas%20e%20Venda%20Avulsa.mp4)
 
 Título:
 ```
-Aula 51b · Painel de Notas e venda avulsa | Arato
+Aula 51b: Painel de Notas e Venda Avulsa | Arato
 ```
 Descrição:
 ```
-Painel de Notas e venda avulsa: videoaula 51b do Arato, sistema de gestão para fazendas.
+Painel de Notas e Venda Avulsa: videoaula 51b do Arato, sistema de gestão para fazendas.
 Etapa: Fiscal e obrigações.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1568,17 +1568,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 71. Aula 52 · DRE agrícola e margens (1:42)
+### 71. Aula 52 · DRE Agrícola e Margens (1:42)
 
-Arquivo: [`aula52-dre-agricola.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula52-dre-agricola.mp4)
+Arquivo: [`Aula 52 - DRE Agrícola e Margens.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2052%20-%20DRE%20Agr%C3%ADcola%20e%20Margens.mp4)
 
 Título:
 ```
-Aula 52 · DRE agrícola e margens | Arato
+Aula 52: DRE Agrícola e Margens | Arato
 ```
 Descrição:
 ```
-DRE agrícola e margens: videoaula 52 do Arato, sistema de gestão para fazendas.
+DRE Agrícola e Margens: videoaula 52 do Arato, sistema de gestão para fazendas.
 Etapa: Resultados – onde a informação vira decisão.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1590,17 +1590,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 72. Aula 53 · Custos totais e custo por hectare (1:46)
+### 72. Aula 53 · Custos Totais e Custo por Hectare (1:46)
 
-Arquivo: [`aula53-custos.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula53-custos.mp4)
+Arquivo: [`Aula 53 - Custos Totais e Custo por Hectare.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2053%20-%20Custos%20Totais%20e%20Custo%20por%20Hectare.mp4)
 
 Título:
 ```
-Aula 53 · Custos totais e custo por hectare | Arato
+Aula 53: Custos Totais e Custo por Hectare | Arato
 ```
 Descrição:
 ```
-Custos totais e custo por hectare: videoaula 53 do Arato, sistema de gestão para fazendas.
+Custos Totais e Custo por Hectare: videoaula 53 do Arato, sistema de gestão para fazendas.
 Etapa: Resultados – onde a informação vira decisão.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1612,17 +1612,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 73. Aula 54 · Produtividade e aplicações por ciclo (1:24)
+### 73. Aula 54 · Produtividade e Aplicações por Ciclo (1:24)
 
-Arquivo: [`aula54-produtividade-e-aplicacoes.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula54-produtividade-e-aplicacoes.mp4)
+Arquivo: [`Aula 54 - Produtividade e Aplicações por Ciclo.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2054%20-%20Produtividade%20e%20Aplica%C3%A7%C3%B5es%20por%20Ciclo.mp4)
 
 Título:
 ```
-Aula 54 · Produtividade e aplicações por ciclo | Arato
+Aula 54: Produtividade e Aplicações por Ciclo | Arato
 ```
 Descrição:
 ```
-Produtividade e aplicações por ciclo: videoaula 54 do Arato, sistema de gestão para fazendas.
+Produtividade e Aplicações por Ciclo: videoaula 54 do Arato, sistema de gestão para fazendas.
 Etapa: Resultados – onde a informação vira decisão.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1634,17 +1634,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 74. Aula 55 · Taxas de referência e painel inicial (1:26)
+### 74. Aula 55 · Taxas de Referência e Painel Inicial (1:26)
 
-Arquivo: [`aula55-taxas-e-inicio.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula55-taxas-e-inicio.mp4)
+Arquivo: [`Aula 55 - Taxas de Referência e Painel Inicial.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2055%20-%20Taxas%20de%20Refer%C3%AAncia%20e%20Painel%20Inicial.mp4)
 
 Título:
 ```
-Aula 55 · Taxas de referência e painel inicial | Arato
+Aula 55: Taxas de Referência e Painel Inicial | Arato
 ```
 Descrição:
 ```
-Taxas de referência e painel inicial: videoaula 55 do Arato, sistema de gestão para fazendas.
+Taxas de Referência e Painel Inicial: videoaula 55 do Arato, sistema de gestão para fazendas.
 Etapa: Resultados – onde a informação vira decisão.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
@@ -1656,17 +1656,17 @@ Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração
 #Arato #GestaoAgricola #SoftwareParaFazenda #Agro
 ```
 
-### 75. Aula 56 · Olívia, aprendizado e suporte (1:24)
+### 75. Aula 56 · Olívia, Aprendizado e Suporte (1:24)
 
-Arquivo: [`aula56-olivia-e-suporte.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/aula56-olivia-e-suporte.mp4)
+Arquivo: [`Aula 56 - Olívia, Aprendizado e Suporte.mp4`](https://github.com/adminRaccolto/arato-instagram/raw/main/aulas/Aula%2056%20-%20Ol%C3%ADvia%2C%20Aprendizado%20e%20Suporte.mp4)
 
 Título:
 ```
-Aula 56 · Olívia, aprendizado e suporte | Arato
+Aula 56: Olívia, Aprendizado e Suporte | Arato
 ```
 Descrição:
 ```
-Olívia, aprendizado e suporte: videoaula 56 do Arato, sistema de gestão para fazendas.
+Olívia, Aprendizado e Suporte: videoaula 56 do Arato, sistema de gestão para fazendas.
 Etapa: Ajuda e extras.
 
 Passo a passo na tela real do Arato, com dados fictícios de exemplo. Narração com voz gerada por IA.
