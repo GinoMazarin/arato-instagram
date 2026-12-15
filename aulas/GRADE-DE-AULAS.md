@@ -98,11 +98,11 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 45 | Certificado digital e certidões | Fiscal → Certificado Digital; Certidões (CND) | ✅ `aula45-certificado-e-certidoes.mp4` (1min53). Certificado só mostrado (formulário cancelado, nada carregado). CND Federal fictícia cadastrada. |
-| 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ✅ `aula46-pendencias-gnre-triangulacao.mp4` (2min05). Regravada após as correções 84 e 85. Triangulação mostrada sem salvar (tabela inexistente, Banco de Dúvidas 96). |
+| 46 | Pendências fiscais, GNRE e triangulação | Pendências Fiscais; GNRE; Triangulação de NF | ✅ `aula46-pendencias-gnre-triangulacao.mp4` (2min10). Regravada em 15/12/2026: GNRE e triangulação salvas (itens 84, 85 e 96 corrigidos). |
 | 47 | LCDPR | Fiscal → Obrigações → LCDPR | ✅ `aula47-lcdpr.mp4` (1min35). Cadastro LCDPR (CAEPF, contador), Auditoria, Importação, Exportação. Produtor de exemplo é PJ: livro vazio (livro cheio com produtor PF: Aula 47b). |
 | 47b | LCDPR do produtor pessoa física (extra) | Cadastros → Produtores (PF); Fiscal → Obrigações → LCDPR (Produtores e Participações, Lançamento manual, Livro Caixa, Exportação) | ✅ `aula47b-lcdpr-produtor-pf.mp4` (2min19). Antônio Exemplo Pereira (fictício); receita R$ 118.000,00, despesa R$ 32.000,00, saldo R$ 86.000,00. |
 | 48 | Preparação contábil e eSocial | Preparação contábil (SPED); eSocial Rural; Contabilidade | ✅ `aula48-contabil-e-esocial.mp4` (1min29). Só leitura. |
-| 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ✅ parcial `aula49-parceria-e-ibs.mp4` (1min54). Parceria preenchida e não salva (Banco de Dúvidas 89); IBS/CBS completo. |
+| 49 | Parcerias e IBS/CBS | Parcerias & Grupos; IBS / CBS — 2027 | ✅ `aula49-parceria-e-ibs.mp4` (1min57). Regravada em 15/12/2026: parceria salva (item 89 corrigido); IBS/CBS completo. |
 | 50 | Parâmetros e operações fiscais | Configurações → Parâmetros Fiscais (NF-e); Operações Fiscais / CFOP; Histórico Fiscal | ✅ `aula50-parametros-e-operacoes-fiscais.mp4` (1min35). Só leitura; padrões de NCM não carregados (permissão do usuário demo, Banco de Dúvidas 90). |
 | 51 | Relatórios de notas | Processamento de NF e NFS-e; NFs Canceladas pelo Emitente | ✅ `aula51-relatorios-de-notas.mp4` (1min13). Só leitura. Canceladas vazio (depende do SIEG). |
 
@@ -110,7 +110,7 @@ Legenda: ✅ pronta · 🎬 em produção · ⏳ a fazer
 | # | Aula | Telas | Status |
 |---|---|---|---|
 | 52 | DRE agrícola e margens | Resultados → DRE Agrícola; Margens por Safra; DRE por Empresa | ✅ parcial `aula52-dre-agricola.mp4` (1min10). DRE por Empresa dá erro (Banco de Dúvidas 91); Margens por Safra é a mesma tela (92). |
-| 53 | Custos totais e custo por hectare | Custos Totais; Custo / ha; Regras de Rateio | ✅ `aula53-custos.mp4` (1min35). Só leitura; a regra de rateio não é criada (Centros de Custo vazio, Banco de Dúvidas 93). |
+| 53 | Custos totais e custo por hectare | Custos Totais; Custo / ha; Regras de Rateio | ✅ `aula53-custos.mp4` (1min46). Regravada em 15/12/2026: regra de rateio "Rateio Administrativo 26/27" salva (itens 93 e 98 corrigidos). |
 | 54 | Produtividade e aplicações por ciclo | Produtividade; Aplicações por Ciclo; Manutenção de Máquinas | ✅ `aula54-produtividade-e-aplicacoes.mp4` (1min24). Só leitura. Manutenção vazia (sem lançamento de manutenção na conta). |
 | 55 | Taxas de referência e painel inicial | Configurações → Taxas de Referência; tela Início (alertas e pendências) | ✅ `aula55-taxas-e-inicio.mp4` (1min26). Só leitura. |
 

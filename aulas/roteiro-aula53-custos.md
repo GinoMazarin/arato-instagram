@@ -1,8 +1,8 @@
 # Aula 53 · Custos totais, custo por hectare e rateio (roteiro)
 > Bloco 7 · voz da Lucilene · uma fala por clique · selo "EXEMPLO · dados fictícios". Layout novo (dock). Conta Raccolto.
-> Só leitura. Custos Totais (todas as fazendas, Safra 2026/2027 → 01/08/2026 a 31/07/2027 → Gerar: R$ 24.800 de desembolso operacional);
+> Custos Totais (todas as fazendas, Safra 2026/2027 → 01/08/2026 a 31/07/2027 → Gerar: R$ 24.800 de desembolso operacional);
 > Custo / ha (3 ciclos → R$ por hectare); Regras de Rateio → + Nova Regra (Por Área Plantada, Fazenda Boa Esperança, 2026/2027,
-> "Rateio Administrativo 26/27") → **Cancelar**: a lista de Centros de Custo vem vazia e o Criar Regra fica bloqueado (Banco de Dúvidas 93).
+> "Rateio Administrativo 26/27", CC 7 · Administrativo) → **Criar Regra**: a regra fica na lista. Regravada em 15/12/2026, depois das correções 93 e 98.
 > Fala 2 da Aula 52.
 
 | # | Clique / tela | Fala |
@@ -19,3 +19,4 @@
 | 10 | Resultados → Custos → Regras de Rateio | Por fim, as regras de rateio. Vá em Resultados, Custos, e clique em Regras de Rateio. |
 | 11 | Explicação, + Nova Regra | Uma regra distribui um centro de custo entre os ciclos da fazenda. Clique em Nova Regra. |
 | 12 | Modo, fazenda, safra, nome | Escolha o modo: atribuído, com percentuais, ou por área plantada, que o Arato calcula sozinho. Depois, a fazenda, o ano safra, o nome e os centros de custo, e clique em Criar Regra. |
+| 13 | Lista de regras | A regra aparece na lista. No fechamento da DRE, o custo do centro escolhido é distribuído entre os ciclos. |
