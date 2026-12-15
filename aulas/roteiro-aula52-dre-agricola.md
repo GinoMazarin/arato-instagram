@@ -15,3 +15,6 @@
 | 7 | Resumo e DRE | No topo, a receita, o custo e o resultado. Embaixo, a DRE com uma coluna por ciclo, das receitas até o resultado gerencial. |
 | 8 | R$ por hectare | Troque os valores para ver por hectare, por saca, ou em percentual da receita. No nosso exemplo, por hectare. |
 | 9 | Sem ciclo, Imprimir / Excel | Os custos sem ciclo ficam numa coluna separada, para você conferir o rateio. Você pode imprimir, ou baixar em Excel. |
+| 10 | Resultados → Resultado Econômico → DRE por Empresa | Para ver o resultado de cada empresa do grupo, vá em Resultados, Resultado Econômico, e clique em DRE por Empresa. |
+| 11 | Empresa, competência, Atualizar | Escolha a empresa e o período de competência, e clique em Atualizar. No nosso exemplo, todas as empresas, de outubro a dezembro. |
+| 12 | DRE da Transportes Boa Esperança | Cada empresa tem a sua DRE: receitas, custos, a folha com os encargos, as despesas, e o resultado. No nosso exemplo, a transportadora mostra a folha de dezembro, com o INSS e o FGTS da empresa. |

@@ -1,9 +1,9 @@
 // Aula 52: DRE agrícola (só leitura). Resultados → Resultado Econômico → DRE Agrícola: Todas as fazendas, Safra 2026/2027, receita pelos
-// títulos reais do CR, 3 ciclos → Gerar relatório; ciclos em colunas; R$ por hectare. DRE por Empresa dá erro (Banco de Dúvidas 91).
+// títulos reais do CR, 3 ciclos → Gerar relatório; ciclos em colunas; R$ por hectare. Depois, DRE por Empresa (todas as empresas, Out–Dez/2026 → Atualizar), acrescentada em 15/12/2026 (itens 91, 97 e 110 corrigidos).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '7.11,1.83,2.93,1.93,14.08,4.13,9.77,7.24,7.65').split(',').map(Number);
+const DUR = (process.env.DUR || '7.11,1.83,2.93,1.93,14.08,4.13,9.77,7.24,7.65,7.71,8.62,14.18').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 const SALVAR = process.env.SALVAR !== '0';
 
@@ -58,6 +58,9 @@ const SALVAR = process.env.SALVAR !== '0';
   await fala(8, async () => { await p.evaluate(() => window.scrollTo({ top: 0, behavior: 'smooth' })); await pausa(p, 500); const vs = V(p.locator('select').filter({ hasText: 'R$ por hectare' })); if (await vs.count()) await sel(vs, 'R$ por hectare', 1500); else await clicar(p, V(p.getByRole('button', { name: 'R$ por hectare' })), 1500); await tenta(p.getByText('Área plantada (ha)').first()); await shot('ha'); });
   await fala(9, async () => { await tenta(p.getByText('Sem ciclo / rateio pendente').first()); await pausa(p, 1800); await p.evaluate(() => window.scrollTo({ top: 0, behavior: 'smooth' })); await pausa(p, 500); await tenta(p.getByRole('button', { name: /Imprimir/ })); await pausa(p, 800); await tenta(p.getByRole('button', { name: /^Excel/ })); await shot('final'); });
   await pausa(p, 1500);
+  await fala(10, async () => { await moverPara(p, RES()); await clicar(p, RES(), 300); await clicar(p, dlg('Resultado Econômico'), 300); await clicar(p, dlg('DRE por Empresa'), 300); });
+  await fala(11, async () => { await pausa(p, 1500); await tenta(V(p.locator('select').filter({ hasText: 'Todas as empresas' }))); await pausa(p, 1500); await tenta(p.getByText(/DE \(COMPETÊNCIA\)/i).first()); await pausa(p, 1200); const a = V(p.getByRole('button', { name: 'Atualizar' })); if (await a.count()) await clicar(p, a, 500); });
+  await fala(12, async () => { await pausa(p, 1000); const t = V(p.getByText('Transportes Boa Esperança').last()); await centro(t).catch(() => {}); await tenta(t); await pausa(p, 1500); await tenta(p.getByText('Salários brutos e complemento').last()); await pausa(p, 1500); await tenta(p.getByText('INSS Patronal').last()); await pausa(p, 1200); await tenta(p.getByText('FGTS', { exact: true }).last()); await pausa(p, 1500); await tenta(p.getByText(/RESULTADO GERENCIAL/).last()); await shot('empresa'); });
   const video = p.video(); await ctx.close(); await b.close();
   const caminho = await video.path();
   fs.writeFileSync(`${SAIDA}/aula52-tempos.json`, JSON.stringify({ video: caminho, inicioUtil, marcas, avisos, eventos, fim: (Date.now() - t0) / 1000 }, null, 1));

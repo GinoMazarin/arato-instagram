@@ -1,8 +1,7 @@
 # Aula 50 · Parâmetros e operações fiscais (roteiro)
 > Bloco 6 · voz da Lucilene · uma fala por clique · selo "EXEMPLO · dados fictícios". Layout novo (dock). Conta Raccolto.
-> Só leitura: Configurações → Sistema → Parâmetros Fiscais (NF-e): Fiscal — NF-e (não muda ambiente nem certificado); Tributação NCM →
-> "Carregar padrões do agro" abre a janela com os 51 NCMs e é **cancelada** — o usuário de demonstração não tem permissão de criar
-> nessa tela (Banco de Dúvidas 90); Operações Fiscais → Editar "Remessa para Armazém / Depósito" (abre e cancela); Cadastros →
+> Configurações → Sistema → Parâmetros Fiscais (NF-e): Fiscal — NF-e (não muda ambiente nem certificado); Tributação NCM →
+> "Carregar padrões do agro" → **confirmado**: os 51 NCMs entram na tabela (regravada em 15/12/2026, depois da correção do item 90); Operações Fiscais → Editar "Remessa para Armazém / Depósito" (abre e cancela); Cadastros →
 > Cadastros — Financeiro → Histórico Fiscal (CFOPs).
 
 | # | Clique / tela | Fala |

@@ -1,12 +1,8 @@
-# Pendências das aulas (13/12/2026)
+# Pendências das aulas (15/12/2026)
 
 ## A. Aulas bloqueadas por correção no sistema
 1. ~~Aula 40~~ e ~~Aula 42 (Garantias)~~: gravadas em 13/12/2026 depois das correções 74 e 77.
-2. **Aula 46**: GNRE e menu da Triangulação corrigidos e regravados; falta **salvar a triangulação** (item 96, `TRI_SALVA=1`).
-3. **Aula 49 · salvar a parceria** espera o item 89 (`PARC_SALVA=1`) — conferido em 13/12: ainda 404.
-3b. **Aula 50 · carregar os NCMs** espera o item 90 (permissão do usuário demo) — conferido em 13/12: ainda bloqueado.
-3c. **Aula 52 · DRE por Empresa**: abre (item 91 corrigido), mas sai zerada (item 97).
-3d. **Aula 53 · criar a regra de rateio**: centros de custo aparecem (item 93 corrigido), mas salvar dá erro nas linhas (item 98, `RATEIO_SALVA=1`).
+2. ~~Aula 46 (triangulação)~~, ~~Aula 49 (parceria)~~, ~~Aula 50 (NCMs)~~, ~~Aula 52 (DRE por Empresa)~~ e ~~Aula 53 (regra de rateio)~~: regravadas em 15/12/2026 depois das correções 89, 90, 96, 97, 98 e 110.
 
 ## B. Aulas ainda a fazer na grade
 3. ~~21b~~ · Corrigir romaneio lançado errado — pronta.
@@ -63,16 +59,16 @@
 - **86** · Aporte em aplicação sem titular → fora do LCDPR.
 - **87** · Apuração do eSocial diverge da folha fechada.
 - **88** · Preparação contábil lista pendências por código interno.
-- **89** · Salvar Parceria: tabela `parcerias` inexistente (404).
-- **90** · Usuário demo sem permissão para carregar os padrões de NCM.
+- ~~89~~ · Salvar Parceria: tabela `parcerias` inexistente (404).
+- ~~90~~ · Usuário demo sem permissão para carregar os padrões de NCM.
 - ~~91~~ · DRE por Empresa: coluna `empresas.cnpj` inexistente. **Corrigido.**
 - **92** · DRE Agrícola e Margens por Safra abrem a mesma tela.
 - ~~93~~ · Nova Regra de rateio sem lista de Centros de Custo. **Corrigido.**
 - **94** · Taxas de Referência com meses fora de ordem.
 - **95** · Olívia mostra markdown cru (asteriscos).
-- **96** · Salvar triangulação: tabela `triangulacoes` inexistente.
+- ~~96~~ · Salvar triangulação: tabela `triangulacoes` inexistente.
 - ~~97~~ · DRE por Empresa zerada. **Corrigido (14/12).**
-- **98** · Regra de rateio: tabela `regras_rateio_linhas` inexistente.
+- ~~98~~ · Regra de rateio: tabela `regras_rateio_linhas` inexistente.
 - **99** · Aditivo de contrato não tem excluir nem estornar.
 - **100** · Preço no aditivo: "1200000" vira R$ 1.200.000,00/sc, sem alerta.
 - **101** · Rescisão desconta o 13º já pago, mas não soma o 13º proporcional.
@@ -82,7 +78,7 @@
 - ~~105~~ · Acerto de frete só soma CT-e autorizado; TAC sem CT-e próprio não tem onde lançar o frete.
 - ~~106~~ · Acerto de frete: "Nenhum motorista TAC cadastrado" quando todos já têm acerto; não há excluir acerto.
 - ~~107~~ · Acerto de frete: líquido negativo aparece como R$ 0,00. **Corrigidos 105–107.**
-- **110** · DRE por Empresa sem a folha fechada de Dez/2026 (Transportes zerada).
+- ~~110~~ · DRE por Empresa sem a folha fechada de Dez/2026 (Transportes zerada).
 - **109** · Folha: aba Resumo soma funcionários de outro empregador; "INSS Patronal (28%)" com 26,8%; empregador repetido na sub-linha.
 - ~~108~~ · Fechar acerto de frete. **Corrigido (15/12); Aula 34d regravada com o fechamento.**
 

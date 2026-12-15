@@ -55,8 +55,9 @@ const SALVAR = process.env.SALVAR !== '0';
   await fala(6, async () => { await abaP('Tributação NCM'); await tenta(p.getByText(/Tributação por NCM/)); await pausa(p, 2500); await clicar(p, V(p.getByRole('button', { name: /Carregar padrões do agro/ })), 800); });
   await fala(7, async () => { const o = p.locator('[data-arato-overlay="true"]').filter({ hasText: 'Carregar padrões do agro' }).last(); await pausa(p, 600); await tenta(o.getByText(/Grãos \(venda\)/)); await pausa(p, 1200); await tenta(o.getByText(/Defensivos e inoculantes/)); await pausa(p, 1200); await shot('ncm');
     const ok = V(o.getByRole('button', { name: /^(Confirmar|Carregar)/ })); if (await ok.count()) await moverPara(p, ok); await pausa(p, 1500);
-    // usuário demo sem permissão de criar na Tributação NCM (Banco de Dúvidas 90): cancela
-    const c = V(o.getByRole('button', { name: 'Cancelar', exact: true })); if (await c.count()) await clicar(p, c, 500); else await p.keyboard.press('Escape'); });
+    // NCM_SALVA=1 confirma (item 90 corrigido em 15/12/2026); sem a variável, cancela.
+    if (process.env.NCM_SALVA === '1' && await ok.count()) { await clicar(p, ok, 400); const cf = p.getByRole('button', { name: 'Confirmar', exact: true }).filter({ visible: true }); await cf.last().waitFor({ timeout: 3000 }).catch(() => {}); if (await cf.count()) { await cf.last().click(); } await pausa(p, 2500); await shot('ncm-carregado'); }
+    else { const c = V(o.getByRole('button', { name: 'Cancelar', exact: true })); if (await c.count()) await clicar(p, c, 500); else await p.keyboard.press('Escape'); } });
   await fala(8, async () => { await abaP('Operações Fiscais'); await tenta(p.getByText(/Define o perfil fiscal/)); await pausa(p, 1500); await tenta(p.getByText('Remessa para Armazém / Depósito').first()); await pausa(p, 1200); await tenta(p.getByText(/^5905/).first()); });
   await fala(9, async () => { const r = V(p.locator('tr').filter({ hasText: 'Remessa para Armazém / Depósito' })); await clicar(p, r.getByRole('button', { name: 'Editar' }), 1500); await shot('editar');
     await pausa(p, 1200); const c = V(m().getByRole('button', { name: /^(Cancelar|Fechar)$/ })); if (await c.count()) await clicar(p, c, 500); else { await p.keyboard.press('Escape'); avisos.push('sem cancelar no editar'); }
