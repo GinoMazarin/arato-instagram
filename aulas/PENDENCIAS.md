@@ -17,7 +17,7 @@
 ## C. Temas deixados "para depois" dentro de aulas prontas
 7. Bloco 4 · Logística e fiscal de saída:
    - **Exigem nota autorizada:** peso no destino, NF complementar, migração de NF entre contratos, cargas em trânsito (NF emitida → MDF-e → em trânsito) e retorno de armazém (a remessa da Aula 32 está em rascunho, então não aparece em "Remessas aguardando retorno"). (~~MDF-e~~ e ~~CT-e~~ com CIOT, em rascunho: Aulas 34b e 34c.)
-   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d; o fechamento espera o item 108). Romaneios de transferência entre fazendas já estão na Aula 27.
+   - **Não exigem:** ~~acerto de frete (TAC)~~ (Aula 34d, completa). Romaneios de transferência entre fazendas já estão na Aula 27.
 8. **Mapa de Talhões**: espera o GPS aceitar coordenadas negativas.
 9. ~~Relatório de Pedidos de Compra~~ (Aula 28b); **SIEG**, que precisa de uma chave na conta.
 10. ~~Contratos de grãos: aditivos e novo contrato pelo saldo~~ — Aula 29b pronta.
@@ -84,7 +84,7 @@
 - ~~107~~ · Acerto de frete: líquido negativo aparece como R$ 0,00. **Corrigidos 105–107.**
 - **110** · DRE por Empresa sem a folha fechada de Dez/2026 (Transportes zerada).
 - **109** · Folha: aba Resumo soma funcionários de outro empregador; "INSS Patronal (28%)" com 26,8%; empregador repetido na sub-linha.
-- **108** · Fechar acerto de frete: `lancamentos.data_lancamento` nulo (erro 400). Aula 34d regravada até os itens; falta o fechamento.
+- ~~108~~ · Fechar acerto de frete. **Corrigido (15/12); Aula 34d regravada com o fechamento.**
 
 ## E. Sobras na conta Raccolto (dados fictícios)
 - Importação OFX de teste (10/11 a 20/11/2026) presa no Histórico da Conciliação: 2 linhas ignoradas; não sai por causa do item 75.

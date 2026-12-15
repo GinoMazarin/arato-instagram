@@ -1,11 +1,11 @@
 // Aula 34d, parte B: acerto de frete do motorista TAC. Comercial & Logística → Fretes e Transporte → Acerto de Frete →
-// Fazenda Boa Esperança, Novembro/2026 → + Abrir Acerto — Carlos Autônomo Exemplo → Confirmar; itens: Frete (sem CT-e) 37 t × R$ 100,00/t
+// Fazenda Boa Esperança, Outubro/2026 → + Abrir Acerto — Carlos Autônomo Exemplo → Confirmar; itens: Frete (sem CT-e) 37 t × R$ 100,00/t
 // = R$ 3.700,00, Adiantamento R$ 1.500,00, Combustível (diesel 200 L) R$ 1.240,00, Bônus R$ 250,00 → líquido R$ 1.210,00 →
 // Fechar Acerto e Gerar CP. Rotas de emissão bloqueadas. Locução audio34d3 (f2 da Aula 29, f3 da 34b; f10, f11 da versão anterior).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '2.27,2.85,2.87,1.99,6.09,6.50,9.48,14.42,5.96,9.48,7.44,12.72,4.88').split(',').map(Number);
+const DUR = (process.env.DUR || '2.27,2.85,2.87,1.99,6.50,6.50,9.48,14.42,5.96,9.48,7.44,12.72,4.88').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 const SALVAR = process.env.SALVAR !== '0';
 
@@ -48,12 +48,12 @@ const SALVAR = process.env.SALVAR !== '0';
   await fala(2, async () => { await clicar(p, CL(), 400); });
   await fala(3, async () => { await clicar(p, dlg('Fretes e Transporte'), 400); });
   await fala(4, async () => { await clicar(p, dlg('Acerto de Frete (TAC)'), 400); });
-  await fala(5, async () => { await V(p.getByText(/^Período:/)).waitFor({ timeout: 15000 }).catch(() => {}); await sel(S('Fazenda Boa Esperança'), { label: 'Fazenda Boa Esperança' }, 1500); await sel(S('Novembro'), { label: 'Novembro' }, 800); await tenta(S('2026')); });
+  await fala(5, async () => { await V(p.getByText(/^Período:/)).waitFor({ timeout: 15000 }).catch(() => {}); await sel(S('Fazenda Boa Esperança'), { label: 'Fazenda Boa Esperança' }, 1500); await sel(S('Outubro'), { label: 'Outubro' }, 800); await tenta(S('2026')); });
   await fala(6, async () => { const ab = V(p.getByText(/Abrir Acerto — Carlos/)); await ab.waitFor({ timeout: 10000 }).catch(() => {}); await tenta(p.getByText(/Motoristas TAC sem acerto/i).first()); await pausa(p, 1500); if (SALVAR) { await clicar(p, ab, 500); const c = p.getByRole('button', { name: 'Confirmar', exact: true }).filter({ visible: true }); await c.last().waitFor({ timeout: 5000 }).catch(() => {}); if (await c.count()) { await moverPara(p, c.last()); await c.last().click(); await pausa(p, 1200); } } });
   const ap = t => V(m().locator(`xpath=.//*[normalize-space(text())="${t}"]/following::input[1]`));
   await fala(7, async () => { await pausa(p, 1200); await tenta(m().getByText(/Itens do acerto/i).first()); await pausa(p, 3500); await tenta(V(m().locator('select').filter({ hasText: 'Frete (sem CT-e)' }))); });
   await fala(8, async () => { await sel(V(m().locator('select').filter({ hasText: 'Frete (sem CT-e)' })), { label: 'Frete (sem CT-e)' }, 500); await digita(V(m().getByPlaceholder(/Ex: /)), 'Soja Nova Mutum → Rondonópolis', 300, 30); await digita(V(m().getByPlaceholder('0,000')), '37', 400, 90); await digita(m().getByPlaceholder('0,00', { exact: true }).nth(1), '100', 400, 90); await pausa(p, 1000); await tenta(m().getByPlaceholder('0,00').first()); await pausa(p, 800); await clicar(p, V(m().getByRole('button', { name: '+ Adicionar' })), 500); await pausa(p, 1200); });
-  await fala(9, async () => { await item('Adiantamento', 'Adiantamento de 05/11', '1500'); });
+  await fala(9, async () => { await item('Adiantamento', 'Adiantamento de 05/10', '1500'); });
   await fala(10, async () => { await item('Combustível', 'Diesel 200 L no posto', '1240'); });
   await fala(11, async () => { await item('Bônus', 'Bônus pela entrega no prazo', '250'); });
   await p.screenshot({ path: `${SAIDA}/aula34d2-itens.png` });

@@ -2,11 +2,11 @@
 > Bloco 4 (extra) · voz da Lucilene · uma fala por clique · selo "EXEMPLO · dados fictícios". Layout novo (dock). Conta Raccolto.
 > Gravada em duas partes (A: motorista; B: acerto) e montada num vídeo só.
 > Parte A: Carlos Autônomo Exemplo (fictício), CPF 222.333.444-05, CNH 98765432100 cat. E MT, validade 30/06/2031, sem transportadora (TAC).
-> Parte B: Acerto de Frete, Fazenda Boa Esperança, Novembro/2026 → Abrir Acerto (Carlos) → itens: Adiantamento de 05/11 R$ 1.500,00,
-> Diesel 200 L no posto R$ 1.240,00, Bônus pela entrega no prazo R$ 250,00. O acerto **não foi fechado**: ele só importa CT-e
-> autorizado ou encerrado do motorista no mês, e no exemplo nenhum CT-e foi transmitido (líquido negativo, botão desabilitado).
-> Ver itens 105 a 107 do Banco de Dúvidas. Falas A2–A5 da Aula 34; B2 da Aula 29; B3 da Aula 34b.
-> Ficou também um acerto vazio de Dezembro/2026 (aberto na exploração; o Arato não tem como excluir acerto).
+> Parte B: Acerto de Frete, Fazenda Boa Esperança, Outubro/2026 → Abrir Acerto (Carlos) → itens: Frete (sem CT-e) "Soja Nova Mutum →
+> Rondonópolis" 37 t × R$ 100,00 = R$ 3.700,00; Adiantamento de 05/10 R$ 1.500,00; Diesel 200 L no posto R$ 1.240,00; Bônus pela entrega
+> no prazo R$ 250,00 → líquido R$ 1.210,00 → Fechar Acerto e Gerar CP → Fechado (conta a pagar gerada).
+> Regravada em 15/12/2026 depois das correções 105–108. O acerto de Nov/2026 (fechado no teste da correção 108, com a mesma composição)
+> também ficou na conta, com a sua conta a pagar. Falas A2–A5 da Aula 34; B2 da Aula 29; B3 da Aula 34b.
 
 | # | Clique / tela | Fala |
 |---|---|---|
@@ -21,10 +21,12 @@
 | B2 | Dock: Comercial & Logística | Clique em Comercial e Logística. |
 | B3 | Fretes e Transporte | Depois em Fretes e Transporte. |
 | B4 | Acerto de Frete (TAC) | E em Acerto de Frete. |
-| B5 | Fazenda, mês, ano | Escolha a fazenda, o mês e o ano. No nosso exemplo, novembro de 2026. |
+| B5 | Fazenda, mês, ano | Escolha a fazenda, o mês e o ano. No nosso exemplo, outubro de 2026. |
 | B6 | + Abrir Acerto → Confirmar | Os motoristas TAC sem acerto no mês aparecem aqui. Clique em Abrir Acerto, e confirme. |
-| B7 | Itens do acerto | Os CT-e autorizados do motorista no mês aparecem no acerto para importar, e somam o valor bruto dos fretes. No nosso exemplo, o CT-e não foi transmitido, então nenhum aparece. |
-| B8 | Adiantamento | Para lançar um item, escolha o tipo, escreva a descrição e o valor, e clique em Adicionar. No nosso exemplo, um adiantamento de mil e quinhentos reais. |
-| B9 | Combustível | Depois, o combustível que o motorista abasteceu por conta da fazenda. No nosso exemplo, duzentos litros de diesel, mil duzentos e quarenta reais. |
-| B10 | Bônus | Descontos e bônus também entram. No nosso exemplo, um bônus de duzentos e cinquenta reais, pela entrega no prazo. |
-| B11 | Líquido, Fechar Acerto e Gerar CP (só aponta) | O acerto calcula o líquido: fretes e bônus, menos combustível, adiantamentos e descontos. Clique em Fechar Acerto e Gerar CP, e o líquido vai para o Contas a Pagar do motorista. No nosso exemplo, sem CT-e autorizado, o acerto fica aberto. |
+| B7 | Itens do acerto | Os CT-e autorizados do motorista no mês aparecem no acerto para importar. Se o TAC foi contratado direto, sem CT-e, lance o frete como um item. |
+| B8 | Frete (sem CT-e): toneladas × R$/t, Adicionar | Escolha Frete sem CT-e, escreva a descrição, e informe as toneladas e o valor por tonelada: o valor sai calculado. Clique em Adicionar. No nosso exemplo, trinta e sete toneladas, a cem reais a tonelada. |
+| B9 | Adiantamento | Depois, os descontos. No nosso exemplo, um adiantamento de mil e quinhentos reais. |
+| B10 | Combustível | Depois, o combustível que o motorista abasteceu por conta da fazenda. No nosso exemplo, duzentos litros de diesel, mil duzentos e quarenta reais. |
+| B11 | Bônus | Descontos e bônus também entram. No nosso exemplo, um bônus de duzentos e cinquenta reais, pela entrega no prazo. |
+| B12 | Líquido, Fechar Acerto e Gerar CP → Confirmar | O acerto calcula o líquido: fretes e bônus, menos combustível, adiantamentos e descontos. No nosso exemplo, mil duzentos e dez reais. Clique em Fechar Acerto e Gerar CP, e confirme. |
+| B13 | Lista: Fechado | O acerto fica fechado, e o líquido vai para o Contas a Pagar do motorista. |
