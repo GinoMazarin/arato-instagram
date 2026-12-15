@@ -2,6 +2,7 @@
 import subprocess
 
 def gerar(numero, titulo, D):
+    tam = 104 if len(titulo) <= 30 else 88 if len(titulo) <= 42 else 76
     cards = f"""
     const {{ chromium }} = require('playwright'); const fs = require('fs');
     const logo = 'data:image/png;base64,' + fs.readFileSync('/home/user/arato-instagram/marca/logo_completo_transparente_1080.png').toString('base64');
@@ -9,7 +10,7 @@ def gerar(numero, titulo, D):
     .topo{{height:520px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:28px}}
     .faixa{{flex:1;background:#14501C;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-top:12px solid #D4A800}}
     .olho{{font-size:34px;font-weight:800;letter-spacing:6px;color:#fff;opacity:.92}}
-    .tit{{margin-top:22px;font-family:'Inter Display',Inter;font-weight:900;font-size:104px;letter-spacing:-3px;line-height:1}}
+    .tit{{margin-top:22px;padding:0 120px;font-family:'Inter Display',Inter;font-weight:900;font-size:{tam}px;letter-spacing:-2px;line-height:1.05}}
     .lema{{font-family:'Inter Display',Inter;font-weight:800;font-size:44px;color:#1F3A68;letter-spacing:-1px}}
     .cta{{font-family:'Inter Display',Inter;font-weight:900;font-size:76px;letter-spacing:-2px;line-height:1.05}}
     .url{{margin-top:34px;background:#fff;color:#14501C;border-radius:999px;padding:20px 64px;font-size:56px;font-weight:900;letter-spacing:-1px}}
