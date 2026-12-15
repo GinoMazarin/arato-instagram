@@ -562,7 +562,7 @@ Arquivo: [`Aula 22 - Saldo de Combustível e Abastecimento.mp4`](https://github.
 
 Título:
 ```
-Aula 22 · Combustível – saldo inicial e abastecimento | Arato
+Aula 22: Saldo de Combustível e Abastecimento | Arato
 ```
 Descrição:
 ```
@@ -760,7 +760,7 @@ Arquivo: [`Aula 28b - Relatórios de Pedidos, Romaneios e Contratos.mp4`](https:
 
 Título:
 ```
-Aula 28b · Relatórios – pedidos de compra, romaneios e posição dos contratos | Arato
+Aula 28b: Relatórios de Pedidos, Romaneios e Contratos | Arato
 ```
 Descrição:
 ```
@@ -1486,7 +1486,7 @@ Arquivo: [`Aula 49 - Parcerias, IBS e CBS.mp4`](https://github.com/adminRaccolto
 
 Título:
 ```
-Aula 49 · Parcerias e IBS e CBS | Arato
+Aula 49: Parcerias, IBS e CBS | Arato
 ```
 Descrição:
 ```
