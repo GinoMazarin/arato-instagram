@@ -3,7 +3,7 @@
 > Duas gravações emendadas: falas 1–9 (pesagem) e 10–16 (estoque). Ticket de saída: placa EXE2B34, Motorista Exemplo, Milho,
 > Vizinho Exemplo (fictícios); tara 14.800 kg, bruto 41.800 kg, líquido 27.000 kg. Estoque de Grãos na Fazenda Boa Esperança
 > (500 sc de soja no Silo Boa Esperança, entrada pelo romaneio 0001 e saída pelo contrato); nenhuma regra de quebra criada.
-> Falas 2 e 11 da Aula 28b. Ver itens 114 e 115 do banco.
+> Falas 2 e 11 da Aula 28b. Itens 114 e 115 do banco corrigidos; falas 10–16 regravadas em 15/12/2026.
 
 | # | Clique / tela | Fala |
 |---|---|---|
@@ -22,4 +22,4 @@
 | 13 | Fazenda, Posição Atual | A Posição Atual mostra, por produto e depósito, as entradas, a quebra, as saídas e o saldo, em sacas. No nosso exemplo, quinhentas sacas de soja entraram no Silo Boa Esperança, e saíram pelo contrato. |
 | 14 | Movimentações, Quebra Técnica, Qualidade | Em Movimentações, cada entrada e saída, com a origem. Em Quebra Técnica e em Qualidade, o peso classificado, a umidade e a impureza de cada romaneio. |
 | 15 | Configuração | Em Configuração, cadastre a regra de quebra técnica: o percentual descontado das entradas, por tipo de depósito. Os valores típicos aparecem na tela. |
-| 16 | Estoque → Romaneios de Terceiros | Por fim, o item Romaneios de Terceiros, em Estoque, abre o Relatório de Romaneios, o mesmo da aula vinte e oito b, com as entradas da lavoura no armazém. |
+| 16 | Estoque → Romaneios de Terceiros | Por fim, em Estoque, Romaneios de Terceiros, você consulta os romaneios de grãos de terceiros, com a origem. Filtre por fazenda, safra, ciclo, origem e status. No nosso exemplo, ainda não há nenhum. |

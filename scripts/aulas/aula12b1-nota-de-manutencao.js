@@ -1,14 +1,14 @@
 // Aula 12b, parte A: manutenção de máquina pela nota de fornecedor (layout novo, dock). Documentos Fiscais → Entradas →
-// Notas de Fornecedores → + Nova NF de Produtos → Manual, tipo Peças / Manutenção; NF 7001 da Agro Insumos Exemplo Ltda,
-// R$ 850,00, boleto 10/01/2027, operação 2.01.01.03.001 Manutenção de Máq./Equip./Implem., Agropecuária Boa Esperança,
-// Safra 2026/2027, Soja 26/27 Boa Esperança; item "TROCA DE OLEO E FILTROS" 1 UN × R$ 850,00, CC 2 Manutenção de Máquinas,
-// apropriação Maquinário, máquina Trator 01. SALVAR=0: preenche e exclui o rascunho em vez de processar. Locução audio12b1
+// Notas de Fornecedores → + Nova NF de Produtos → Manual, tipo Peças / Manutenção; NF 7002 da Agro Insumos Exemplo Ltda,
+// R$ 1.400,00 (regravada em 15/12/2026; a 1ª gravação lançou a NF 7001, troca de óleo, R$ 850,00), boleto 10/01/2027, operação 2.01.01.03.001 Manutenção de Máq./Equip./Implem., Agropecuária Boa Esperança,
+// Safra 2026/2027, Soja 26/27 Boa Esperança; item "REVISAO DE 500 HORAS" 1 UN × R$ 1.400,00, CC 2 Manutenção de Máquinas,
+// apropriação Maquinário, máquina Trator 01, Preventiva, horímetro 1.250 h. SALVAR=0: preenche e exclui o rascunho em vez de processar. Locução audio12b1
 // (f2–f4 da Aula 24).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SALVAR = process.env.SALVAR !== '0';
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '8.28,2.27,2.09,2.35,7.18,9.74,14.81,10.21,8.83,5.69').split(',').map(Number);
+const DUR = (process.env.DUR || '8.28,2.27,2.09,2.35,7.18,10.00,14.81,17.24,8.39,5.69').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 
 (async () => {
@@ -44,10 +44,10 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
   await fala(4, async () => { await clicar(p, dock('Notas de Fornecedores'), 400); });
   await fala(5, async () => { await pausa(p, 1500); await clicar(p, V(p.getByRole('button', { name: /Nova NF de Produtos/ })), 700); await pausa(p, 700); await clicar(p, V(m().getByRole('button', { name: /Manual/ })), 900); await selOp('Peças / Manutenção', 'Peças / Manutenção', 1200); await tenta(m().getByText(/Cada item é vinculado/)); });
   await fala(6, async () => {
-    await digita(V(m().getByText(/^Número da NF/)).locator('xpath=following::input[1]'), '7001', 600, 180);
+    await digita(V(m().getByText(/^Número da NF/)).locator('xpath=following::input[1]'), '7002', 600, 180);
     await clicar(p, V(m().getByText('Selecionar do cadastro…')), 1200); await p.keyboard.type('Agro Ins', { delay: 60 }); await pausa(p, 900);
     await clicar(p, p.getByText('Agro Insumos Exemplo Ltda', { exact: true }).filter({ visible: true }).last(), 500);
-    await digita(V(m().getByText(/^Valor Produtos/)).locator('xpath=following::input[1]'), '850,00', 1200, 150);
+    await digita(V(m().getByText(/^Valor Produtos/)).locator('xpath=following::input[1]'), '1400,00', 1200, 150);
   });
   await fala(7, async () => {
     await selOp('A Prazo — Boleto', 'A Prazo — Boleto', 1000);
@@ -65,11 +65,13 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
     await selOp('Manutenção de Máquinas e Implementos', '🔧 2 — Manutenção de Máquinas e Implementos', 1500);
     await selOp('Maquinário', 'Maquinário', 1500);
     await selOp('Selecionar máquina', 'Trator 01', 1200);
+    await selOp('Preventiva', 'Preventiva', 1200);
+    await digita(V(m().getByPlaceholder('Leitura no serviço')), '1250', 800, 150);
   });
   await fala(9, async () => {
-    await digita(V(m().getByPlaceholder('Descrição')), 'TROCA DE OLEO E FILTROS', 500, 60);
+    await digita(V(m().getByPlaceholder('Descrição')), 'REVISAO DE 500 HORAS', 500, 60);
     await digita(V(m().getByPlaceholder('0,000')), '1', 700, 150);
-    await digita(V(m().getByPlaceholder('0,00000')), '850,00', 700, 150);
+    await digita(V(m().getByPlaceholder('0,00000')), '1400,00', 700, 150);
     await m().getByText('Itens da remessa').first().click({ force: true }); await pausa(p, 600);
     await clicar(p, V(m().getByRole('button', { name: /Aplicar este centro de custo/ })), 600);
     await tenta(m().getByText(/Total itens/));

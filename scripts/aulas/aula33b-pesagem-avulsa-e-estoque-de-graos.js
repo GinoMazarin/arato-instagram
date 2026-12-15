@@ -1,13 +1,13 @@
 // Aula 33b: pesagem avulsa e estoque de grãos (layout novo, dock). Comercial & Logística → Pesagem Avulsa → + Nova Pesagem
 // (Tara): Saída, placa EXE2B34, Motorista Exemplo, Milho, Vizinho Exemplo (fictícios), tara 14.800 kg; Pesar Bruto 41.800 kg,
 // líquido 27.000 kg; Finalizadas. Relatórios → Estoque de Grãos (Posição, Movimentações, Quebra Técnica, Qualidade,
-// Configuração, sem criar regra). Estoque → Romaneios de Terceiros (abre o Relatório de Romaneios). SALVAR=0 não grava; INICIO=10 grava só o estoque.
+// Configuração, sem criar regra). Estoque → Romaneios de Terceiros (relatório com filtro de origem; regravado em 15/12/2026). SALVAR=0 não grava; INICIO=10 grava só o estoque.
 // Locução audio33b (f2 e f11 da Aula 28b).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SALVAR = process.env.SALVAR !== '0';
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '5.75,2.85,1.88,10.21,8.07,11.00,6.97,12.38,8.12,4.60,1.85,1.96,14.08,10.34,9.95,9.56').split(',').map(Number);
+const DUR = (process.env.DUR || '5.75,2.85,1.88,10.21,8.07,11.00,6.97,12.38,8.12,4.60,1.85,1.96,14.08,10.34,9.95,14.65').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 
 (async () => {
@@ -102,7 +102,7 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
   });
   await fala(16, async () => {
     await clicar(p, CL(), 400); await pausa(p, 500); await clicar(p, dlg('Estoque'), 400); await pausa(p, 500); await clicar(p, dlg('Romaneios de Terceiros'), 400);
-    await pausa(p, 1500); await tenta(p.getByText('Entrada (Lavoura → Armazém)')); await pausa(p, 900); await tenta(p.getByText('Romaneios de Entrada'));
+    await pausa(p, 1500); await tenta(p.getByText('Entrada (Romaneios de Terceiros)')); await pausa(p, 1200); for (const t of ['Fazenda', 'Ano Safra', 'Ciclo', 'Origem', 'Status']) { await tenta(p.getByText(t, { exact: true }).first()); await pausa(p, 700); } await tenta(p.getByText('Romaneios de Terceiros', { exact: true }).last());
   });
   await p.screenshot({ path: `${SAIDA}/aula33b-final.png` });
   await pausa(p, 1500);

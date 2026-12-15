@@ -1,11 +1,12 @@
-// Aula 12b, parte B: relatório de manutenções. Produção → Máquinas → Manutenções → Gerar Relatório (Trator 01, troca de óleo
-// e filtros, corretiva, R$ 850,00); depois Produção → Máquinas → Custos por Máquina, que abre o mesmo relatório. Só leitura.
+// Aula 12b, parte B: relatório de manutenções. Produção → Máquinas → Manutenções → Gerar Relatório (Trator 01: troca de óleo,
+// corretiva, R$ 850,00; revisão de 500 h, preventiva, R$ 1.400,00); depois a aba Custos por Máquina (manutenção + combustível).
+// Só leitura.
 // Locução audio12b2 (f2 da Aula 15).
 const { abrir, pausa, clicar, moverPara, escolher } = require('./aula');
 const fs = require('fs');
 const SALVAR = process.env.SALVAR !== '0';
 const SAIDA = process.env.SAIDA || `${__dirname}/videos`;
-const DUR = (process.env.DUR || '2.93,1.70,1.78,1.70,9.87,14.42,11.86').split(',').map(Number);
+const DUR = (process.env.DUR || '2.93,1.70,1.78,1.70,9.87,13.53,12.17').split(',').map(Number);
 const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
 
 (async () => {
@@ -47,13 +48,13 @@ const SELO = fs.readFileSync(`${__dirname}/selo-exemplo.js`, 'utf8');
   });
   await fala(6, async () => {
     await pausa(p, 1500);
-    for (const t of [/Trator 01Trator|Trator · Fazenda Boa Esperança/, /^15\/12\/2026$/, /^Corretiva$/, 'TROCA DE OLEO E FILTROS', /^R\$ 850,00$/]) { await tenta(typeof t === 'string' ? p.getByText(t, { exact: true }) : p.getByText(t)); await pausa(p, 1400); }
+    for (const t of [/Trator · Fazenda Boa Esperança/, /2 manutenç/, 'TROCA DE OLEO E FILTROS', /^Corretiva$/, 'REVISAO DE 500 HORAS', /^Preventiva$/]) { await tenta(typeof t === 'string' ? p.locator('table').getByText(t, { exact: true }) : p.locator('table').getByText(t)); await pausa(p, 1100); }
   });
   await p.screenshot({ path: `${SAIDA}/aula12b2-rel.png` });
   await fala(7, async () => {
-    await menu('Máquinas', 'Custos por Máquina'); await pausa(p, 1200);
-    await clicar(p, V(p.getByRole('button', { name: /Gerar Relatório/ })), 600); await pausa(p, 1200);
-    await tenta(p.getByText(/Subtotal — Trator 01/)); await pausa(p, 800); await tenta(p.getByText('CUSTO TOTAL')); await pausa(p, 800);
+    await clicar(p, V(p.getByText('Custos por Máquina', { exact: true })), 500); await pausa(p, 1200);
+    await clicar(p, V(p.getByRole('button', { name: /Gerar Relatório/ })), 600); await pausa(p, 1500);
+    for (const t of ['Manutenção', 'Combustível', 'Total']) { await tenta(p.locator('table').getByText(t, { exact: true }).first()); await pausa(p, 900); }
     await tenta(p.getByRole('button', { name: /PDF/ })); await pausa(p, 500); await tenta(p.getByRole('button', { name: /Exportar Excel/ }));
   });
   await p.screenshot({ path: `${SAIDA}/aula12b2-final.png` });

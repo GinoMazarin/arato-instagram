@@ -89,7 +89,7 @@
 - CND Federal fictícia (EX0001.2026.1234, válida até 30/05/2027) da Agropecuária Boa Esperança: entra nas informações complementares das NF-e desse produtor enquanto válida.
 - Fornecedor fictício "Trading Destino Exemplo Ltda" (CNPJ 22.333.444/0001-81), criado para a triangulação.
 - CAEPF fictício 12345678900012 na Fazenda Boa Esperança e contador fictício "Contabilidade Exemplo Ltda" no Cadastro LCDPR.
-- Manutenção do Trator 01 pela NF 7001 da Agro Insumos Exemplo (R$ 850,00, boleto 10/01/2027) — Aula 12b.
+- Manutenções do Trator 01: NF 7001 (troca de óleo, R$ 850,00) e NF 7002 (revisão de 500 h, R$ 1.400,00, horímetro 1.250 h), ambas da Agro Insumos Exemplo com boleto 10/01/2027 — Aula 12b.
 - NF-e avulsa em rascunho à Trading Exemplo (100 sc de soja, R$ 12.000,00), também numerada NF-e 000003 (item 113) — Aula 51b.
-- Dois tickets de pesagem avulsa finalizados: EXE1A23 (calcário, teste; o cancelamento não funcionou, item 114) e EXE2B34 (milho) — Aula 33b.
+- Tickets de pesagem avulsa: EXE1A23 (calcário, teste) e EXE2B34 (milho) finalizados; TST9Z99 cancelado no teste da correção 114 — Aula 33b.
 - Cartão Exemplo — Banco Exemplo •••• 4321 com a fatura de Janeiro 2027 (R$ 1.650,00) paga pela Conta Caixa — Aula 40b.
