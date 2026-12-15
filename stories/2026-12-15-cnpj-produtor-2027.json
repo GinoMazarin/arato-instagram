@@ -1,0 +1,21 @@
+{
+  "foto": "catalogo/Imagens/04_Gestao_financeira/04-024_caderno_de_planejamento_e_cafe",
+  "fonte": "Fonte: Canal Rural / LC 214/2025 e Ato Conjunto RFB/CGIBS nº 8 · Foto: Wall Boat (CC0)",
+  "data": "14/12/2026",
+  "selo": "CNPJ em 2027",
+  "capa": "consequencia",
+  "destaque": "R$ 3,6 mi",
+  "titulo": "de receita: *o seu CNPJ de produtor chega em 2027?*",
+  "pontos": [
+    "A partir de *1º/01/2027*, o produtor PF contribuinte do IBS e da CBS precisa de CNPJ. Não vira pessoa jurídica: é cadastro da atividade.",
+    "Em regra, quem fatura menos de *R$ 3,6 milhões* por ano tem dispensa até o fim de 2028. Confira o seu caso com o contador."
+  ],
+  "clareza": "Quem tem receita e despesa da fazenda *organizadas por safra* resolve isso numa tarde.",
+  "visual": {
+    "layout": "bloco",
+    "cor": "azul",
+    "etiqueta": { "topo": "RECEITA POR ANO", "valor": "R$ 3,6 mi", "base": "O LIMITE" },
+    "frase": "Produtor PF: *o CNPJ chega em 2027.* Você está dentro?",
+    "sub": "Revise receitas e despesas até 31/12. Quem tem número organizado decide sem susto."
+  }
+}

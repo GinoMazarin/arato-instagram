@@ -1,0 +1,33 @@
+{
+  "data": "15/12",
+  "dia": "Terça",
+  "noticias": [
+    {
+      "selo": "CNPJ para o produtor em 2027",
+      "numero": "R$ 3,6 mi",
+      "titulo": "de receita por ano: *acima disso, prepare o CNPJ.*",
+      "apoio": "Vale para o produtor PF contribuinte do IBS e da CBS a partir de 1º/01/2027. Abaixo do limite, há dispensa até o fim de 2028. Não vira pessoa jurídica.",
+      "fonte": "Canal Rural / LC 214/2025 e Ato Conjunto RFB/CGIBS nº 8, 14/12/2026",
+      "foto": "catalogo/Imagens/04_Gestao_financeira/04-028_anotacoes_e_organizacao_de_documentos",
+      "credito": "Lia (CC0)"
+    },
+    {
+      "selo": "Soja quase toda plantada",
+      "numero": "96%",
+      "titulo": "da área de soja 26/27 já semeada. *Colheita pontual começa.*",
+      "apoio": "No MT, chuva um pouco abaixo da média em algumas áreas, sem ameaça por ora. No PR e no MS, excesso de chuva e pouca luz preocupam.",
+      "fonte": "Canal Rural / AgRural, 14/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-009_plantula_de_soja_em_solo_vermelho",
+      "credito": "WordPress Photo Directory (CC0)"
+    },
+    {
+      "selo": "Dólar sobe",
+      "numero": "R$ 5,77",
+      "titulo": "maior fechamento desde 25/11. *Alta de 3,70% em dezembro.*",
+      "apoio": "Dólar forte lá fora e juro alto esperado nos EUA. Pesa na dívida e no insumo em dólar; ajuda o preço da soja em reais.",
+      "fonte": "Canal Rural / Estadão Conteúdo, 14/12/2026",
+      "foto": "catalogo/Imagens/05_Comercializacao_e_logistica/05-015_instalacoes_de_terminal_graneleiro",
+      "credito": "David Lee (CC BY 2.0)"
+    }
+  ]
+}
