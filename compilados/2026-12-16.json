@@ -1,0 +1,33 @@
+{
+  "data": "16/12",
+  "dia": "Quarta",
+  "noticias": [
+    {
+      "selo": "Soja perdida depois da colheita",
+      "numero": "R$ 76 bi",
+      "titulo": "em soja perdida na safra 25/26. *Cerca de 15% não chega ao destino.*",
+      "apoio": "São ~450 milhões de sacas, boa parte na armazenagem. O MT cresce mais rápido que a capacidade de guardar grão, segundo pesquisador da UFPel.",
+      "fonte": "Canal Rural / UFPel, 15/12/2026",
+      "foto": "catalogo/Imagens/05_Comercializacao_e_logistica/05-020_silo_com_elevador_de_graos",
+      "credito": "USDA (domínio público)"
+    },
+    {
+      "selo": "Soja parada no balcão",
+      "numero": "R$ 144",
+      "titulo": "em Rondonópolis, estável. *Paranaguá cai para R$ 166.*",
+      "apoio": "Chicago em baixa e comercialização fraca: produtor e trading afastados, preços quase só nominais. Cascavel caiu R$ 3.",
+      "fonte": "Canal Rural / Safras & Mercado, 15/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-020_vagens_de_soja_ainda_verdes",
+      "credito": "Ark. Agricultural Experiment Station (CC BY 4.0)"
+    },
+    {
+      "selo": "Soja Baixo Carbono em 2027",
+      "numero": "2027",
+      "titulo": "começa o selo voluntário da Embrapa. *Quem tem o registro sai na frente.*",
+      "apoio": "Para comprovar, o produtor precisa de dados de insumos, época de aplicação, diesel, adubo e calcário por área. A falta de registro é a maior dificuldade hoje.",
+      "fonte": "Canal Rural / Embrapa Soja, 15/12/2026",
+      "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-008_vista_aerea_de_talhoes_irrigados_por_pivo",
+      "credito": "Sam Beebe (CC BY 2.0)"
+    }
+  ]
+}
