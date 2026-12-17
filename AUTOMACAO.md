@@ -148,7 +148,7 @@ Facebook: `facebook_organic`, conta 1494933203703982, ação `create_photo_story
    - Conferir a imagem (abrir o .jpg) antes de seguir: texto legível, nada sobreposto.
 5. **Comentários**: ver seção D.
 6. **Commit + push** (mensagem curta em português). Montar a URL fixa:
-   `https://raw.githubusercontent.com/adminRaccolto/arato-instagram/<SHA>/stories/<arquivo>.jpg` e confirmar com `curl` que devolve 200 e image/jpeg.
+   `https://raw.githubusercontent.com/GinoMazarin/arato-instagram/<SHA>/stories/<arquivo>.jpg` e confirmar com `curl` que devolve 200 e image/jpeg.
 7. **Pedir aprovação**: `SendUserFile` com a imagem + `PushNotification` curta (ex.: "Arato 11h: Story 'O dólar mexeu…' pronto. Responda publica / ajusta / descarta").
    Na mensagem ao Gino: a notícia escolhida, a fonte com link, e o horário em que será publicado.
 8. **Resposta do Gino**:
