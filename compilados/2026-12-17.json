@@ -1,0 +1,33 @@
+{
+  "data": "17/12",
+  "dia": "Quinta",
+  "noticias": [
+    {
+      "selo": "Frete no Centro-Oeste",
+      "numero": "−8,7%",
+      "titulo": "no frete agrícola em novembro. *O menor preço entre as regiões.*",
+      "apoio": "R$ 0,336 por tonelada por km, entre o plantio e a colheita da soja. No ano, o frete de graneleiro ainda está 14,1% mais caro que em 2025.",
+      "fonte": "Canal Rural / Estadão Conteúdo / Frete.com, 16/12/2026",
+      "foto": "catalogo/Imagens/05_Comercializacao_e_logistica/05-019_estrutura_de_expedicao_de_cargas",
+      "credito": "Feral Arts (CC BY 2.0)"
+    },
+    {
+      "selo": "Soja alagada no MS",
+      "numero": "até 80%",
+      "titulo": "de perda relatada em algumas lavouras. *Excesso de chuva em Dourados e Amambai.*",
+      "apoio": "Há áreas com 30% de perda e produtores relatando até 50%; varia por talhão. 21 municípios passaram de 800 mm em 100 dias e 17 pontos de rodovias estaduais estão interditados.",
+      "fonte": "Canal Rural, 16/12/2026",
+      "foto": "catalogo/Imagens/08_Clima_riscos_e_solo/08-015_condicoes_de_chuva_no_campo",
+      "credito": "scott1346 (CC BY 2.0)"
+    },
+    {
+      "selo": "Ferrugem asiática",
+      "numero": "120",
+      "titulo": "registros no início do mês, contra 20 na safra passada. *Paraná lidera.*",
+      "apoio": "São 154 casos no país; o PR tem 100. A Embrapa orienta não esperar a doença aparecer na lavoura para começar a proteção.",
+      "fonte": "Canal Rural / Consórcio Antiferrugem (Embrapa), 16/12/2026",
+      "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-006_barra_do_pulverizador_com_os_bicos_passando_sobre_a_lavoura_de_soja",
+      "credito": "United Soybean Board (CC BY 2.0)"
+    }
+  ]
+}
