@@ -1,0 +1,33 @@
+{
+  "data": "18/12",
+  "dia": "Sexta",
+  "noticias": [
+    {
+      "selo": "Renegociação de dívidas",
+      "numero": "16/04/2027",
+      "titulo": "é o prazo para renegociar. *Agora vale dívida em atraso desde 2021.*",
+      "apoio": "O CMN incluiu financiamentos em dia e capital de giro. Parcelas em dia em 8/12 podem ser prorrogadas por até 30 dias, com vencimento até 7/01/2027.",
+      "fonte": "Canal Rural / CMN, 17/12/2026",
+      "foto": "catalogo/Imagens/06_Pessoas_lideranca_e_sucessao/06-021_produtores_conversam_na_lavoura",
+      "credito": "USDA NRCS Montana (domínio público)"
+    },
+    {
+      "selo": "Dólar derruba a soja",
+      "numero": "R$ 143",
+      "titulo": "em Rondonópolis. *Chicago subiu 1,40%, mas o dólar caiu 1,75%.*",
+      "apoio": "Dólar a R$ 5,68. Dourados também a R$ 143; Paranaguá estável em R$ 166. Mercado parado: liquidez baixa até janeiro, segundo a Safras & Mercado.",
+      "fonte": "Canal Rural / Safras & Mercado, 17/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-001_produtor_inspeciona_vagens_na_lavoura_de_soja",
+      "credito": "United Soybean Board (CC BY 2.0)"
+    },
+    {
+      "selo": "Milho safrinha no PR",
+      "numero": "2,95 mi ha",
+      "titulo": "de milho na 2ª safra 2027, recorde. *Se a colheita da soja atrasar, a janela aperta.*",
+      "apoio": "Alta de 1% sobre 2026. O Deral alerta: com mais chuva, a soja pode sair tarde e o produtor plantar fora da janela ou reduzir a área.",
+      "fonte": "Canal Rural / Deral-Seab PR, 17/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-005_talhao_verde_de_milho_sob_ceu_aberto",
+      "credito": "Bruno Kussler Marques (CC BY 2.0)"
+    }
+  ]
+}
