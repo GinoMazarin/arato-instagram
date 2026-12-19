@@ -1,0 +1,33 @@
+{
+  "data": "19/12",
+  "dia": "Sábado",
+  "noticias": [
+    {
+      "selo": "Diesel x petróleo",
+      "numero": "R$ 7,20",
+      "titulo": "o litro do diesel S-10, queda de 2,57%. *Mas o petróleo subiu 6,19% na semana.*",
+      "apoio": "Diesel comum a R$ 7,03 na 1ª quinzena de dezembro. A subvenção de R$ 2,12 por litro segura o preço; o Brent voltou a US$ 90.",
+      "fonte": "Canal Rural / Estadão Conteúdo / Edenred Ticket Log, 18/12/2026",
+      "foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-002_maquinas_agricolas",
+      "credito": "WordPress Photo Directory (CC0)"
+    },
+    {
+      "selo": "Soja sobe, mercado para",
+      "numero": "R$ 145",
+      "titulo": "em Rondonópolis, alta de R$ 2. *Negócios só em janeiro.*",
+      "apoio": "Chicago subiu 0,93% e o dólar fechou a R$ 5,66. Com o recesso de fim de ano, os preços são só nominais, segundo a Safras & Mercado.",
+      "fonte": "Canal Rural / Safras & Mercado, 18/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-004_plantas_de_soja_na_lavoura",
+      "credito": "Ibnjabal (CC BY 4.0)"
+    },
+    {
+      "selo": "CBS em 2027",
+      "numero": "10,4%",
+      "titulo": "é a alíquota padrão da CBS em 2027. *Ela substitui o PIS e a Cofins em 1º/01.*",
+      "apoio": "A Receita publicou cartilha em perguntas e respostas: transição até 2033, alíquotas reduzidas e prazo de pagamento em 2027. Confira o seu caso com o contador.",
+      "fonte": "Canal Rural / Receita Federal, 18/12/2026",
+      "foto": "catalogo/Imagens/04_Gestao_financeira/04-026_calculadora_e_caderno_de_pagamentos",
+      "credito": "K-State Research and Extension (CC BY 2.0)"
+    }
+  ]
+}
