@@ -1,0 +1,33 @@
+{
+  "data": "20/12",
+  "dia": "Domingo",
+  "noticias": [
+    {
+      "selo": "Etanol puxa o milho no MT",
+      "numero": "7,56 mi ha",
+      "titulo": "de milho na safra 26/27 no MT, +1,12% sobre novembro. *As usinas de etanol puxam a área.*",
+      "apoio": "Produção projetada em 54,28 mi t, 6,47% abaixo do recorde de 25/26. Chicago subiu 1,72% na semana, a US$ 4,46 por bushel.",
+      "fonte": "Canal Rural / Imea, 19/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-019_espiga_de_milho_em_detalhe",
+      "credito": "WordPress Photo Directory (CC0)"
+    },
+    {
+      "selo": "Calor no MT no Natal",
+      "numero": "37 °C",
+      "titulo": "em Cáceres na terça. *Sorriso, Sinop e Lucas até 36 °C na sexta.*",
+      "apoio": "São 14 municípios com máximas de 5 °C a 7,9 °C acima do normal entre 22 e 25/12. Calor seguido aumenta a demanda de água da lavoura.",
+      "fonte": "Canal Rural / Climatempo, 19/12/2026",
+      "foto": "catalogo/Imagens/08_Clima_riscos_e_solo/08-006_condicoes_de_seca_no_campo",
+      "credito": "USDA NRCS Texas (CC BY 2.0)"
+    },
+    {
+      "selo": "Seca no Matopiba",
+      "numero": "< 10 mm",
+      "titulo": "de chuva previstos no oeste da BA e sul do PI. *Risco de estresse hídrico na soja e no milho.*",
+      "apoio": "Onda de calor com máximas até 5 °C acima da média. Em áreas recém-semeadas, a falta de umidade pode causar falhas na emergência.",
+      "fonte": "Canal Rural / Inmet, 19/12/2026",
+      "foto": "catalogo/Imagens/08_Clima_riscos_e_solo/08-013_solo_rachado_sob_estiagem",
+      "credito": "WordPress Photo Directory (CC0)"
+    }
+  ]
+}
