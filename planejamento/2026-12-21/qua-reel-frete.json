@@ -1,0 +1,10 @@
+{
+ "cenas": [
+  { "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-010_operacao_de_colheita", "texto": "Quanto o frete come *da sua saca?*" },
+  { "foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-011_silos_para_armazenagem_de_graos", "texto": "No Centro-Oeste, o frete agrícola ficou em *R$ 0,336 por tonelada por km* em novembro.", "fonte": "Frete.com, via Canal Rural (16/12/2026)" },
+  { "foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-018_trator_agricola", "texto": "EXEMPLO: 500 km até o porto ou o armazém dão *R$ 10 por saca.*" },
+  { "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-003_bicos_da_barra_do_pulverizador_soltando_o_leque_de_gotas_sobre_a_lavoura_de_soja", "texto": "Com a soja a R$ 145 em Rondonópolis, é *7% do preço* só no caminhão.", "fonte": "Safras & Mercado, via Canal Rural (18/12/2026)" },
+  { "foto": "catalogo/Imagens/06_Pessoas_lideranca_e_sucessao/06-019_equipe_percorre_as_linhas_da_cultura", "texto": "E no ano o frete de graneleiro está *14,1% mais caro* que em 2025.", "fonte": "Frete.com, via Canal Rural (16/12/2026)" },
+  { "foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-019_maquinas_agricolas", "texto": "*Manda para quem negocia o frete* na sua fazenda." }
+ ]
+}

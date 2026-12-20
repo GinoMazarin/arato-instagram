@@ -1,0 +1,10 @@
+{
+ "cenas": [
+  { "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-013_operacao_de_colheita", "texto": "Tem dívida rural atrasada desde 2021? *A janela abriu.*" },
+  { "foto": "catalogo/Imagens/06_Pessoas_lideranca_e_sucessao/06-022_produtores_reunidos_ao_lado_do_trator", "texto": "O CMN regulamentou a renegociação: o prazo para contratar vai até *16/04/2027.*", "fonte": "CMN, via Canal Rural (17/12/2026)" },
+  { "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-015_operador_na_cabine_durante_o_trabalho", "texto": "Agora entram também dívidas em dia e *capital de giro.*", "fonte": "CMN, via Canal Rural (17/12/2026)" },
+  { "foto": "catalogo/Imagens/06_Pessoas_lideranca_e_sucessao/06-024_trabalhador_durante_uma_inspecao_agricola", "texto": "Médio e grande produtor: juro de até *12% ao ano*, em até 8 anos.", "fonte": "Lei 15.577/2026" },
+  { "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-022_operacao_de_colheita", "texto": "Antes de ir ao banco, *liste cada dívida por contrato e por safra.*" },
+  { "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-012_operacao_de_plantio", "texto": "*Manda para quem cuida das dívidas* na sua fazenda." }
+ ]
+}
