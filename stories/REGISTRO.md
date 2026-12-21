@@ -94,3 +94,15 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | sex 18/12 06:30 | Carrossel: renegociação de dívidas (CMN, prazo 16/04/2027); soja R$ 143 com dólar −1,75%; milho safrinha PR 2,95 mi ha (compilados/2026-12-18) | aprovado pelo Gino ("Sim", 17/12 ~23:16), IG publicado 06:30 (18104692193428633, sem Collab); FB publicado com atraso após "sim" do Gino (1494933203703982_122105293935580415) · trig_014C7cwnYTM7M1wGqZowbxtC. Comentários IG 7 dias: nenhum | |
 | sáb 19/12 06:30 | Carrossel: diesel x petróleo; soja R$ 145; CBS 10,4% (compilados/2026-12-19) | **perdido**: o "sim" do Gino chegou só sáb 19/12 ~21:38, depois do horário; não publicado | |
 | dom 20/12 06:30 | Carrossel: milho MT 7,56 mi ha (etanol); calor no MT 22–25/12; seca no Matopiba (compilados/2026-12-20) | publicado com atraso ~13:10 após "Sim publica" do Gino (sem Collab) · IG 18027755501928051 · FB 1494933203703982_122107370895580415 | |
+
+## Semana 21–27/12 (plano de arranque, aprovada pelo Gino em 20/12: "Aprovado")
+| Quando | Peça | Onde | Status | ids |
+|---|---|---|---|---|
+| seg 21/12 05:30 | Reel "dívida rural" (planejamento/2026-12-21/seg-reel-divida.mp4) | IG + FB (Windsor) · TikTok (HeyGen) | agendado | trig_01G7TH4MUrLmayPcm8chQxuk · TikTok job 4ff26c3c9a7b4e1ab742f77da7e52d7b (o job b85a2dc1… foi cancelado por erro de digitação) · asset 77f5669a685243efa31a28558864cd05 |
+| seg 21/12 07:00 | Story "Reel novo" | IG + FB | agendado | trig_01MqyyMqUBY46berP19BuYHp |
+| qua 23/12 05:30 | Reel "frete" (qua-reel-frete.mp4, texto + trilha) | IG + FB + LinkedIn página (Windsor) · TikTok + LinkedIn Gino (HeyGen) | agendado | trig_01ALFxNaAXatzroN7yqKHpXw · TikTok 4611c2e4ea4042309ec24c29e62166df · LinkedIn Gino c8bbbfc64a3646d6a286116395e0b162 · asset 3ad8a8323a27490980d44f8542869645 |
+| qua 23/12 07:00 | Story "Reel novo" | IG + FB | agendado | trig_015dqBYrFU4m7rPDAcPxSEZN |
+| sex 25/12 12:00 | Story de Natal (sem Reel no Natal, aprovado) | IG + FB | agendado | trig_01SZW3Zf44HDY92QYeGvy2No |
+| dom 27/12 12:00 | Story leve | IG + FB | agendado | trig_01KPAtJ2mzD1CFsKQEmrLJgQ |
+
+> Perguntas ao Gino (20/12), sem resposta ainda: clone para o Reel de quarta; parceiro de Collab; convites do kit enviados; perfil certo da Raccolto para Collab das notícias. LinkedIn da página do Arato sem conta selecionada no Windsor desde 18/12.
