@@ -1,0 +1,33 @@
+{
+  "data": "21/12",
+  "dia": "Segunda",
+  "noticias": [
+    {
+      "selo": "Fim da escala 6×1 no agro",
+      "numero": "+6,2%",
+      "titulo": "no custo da hora trabalhada no agro. *O algodão está entre os mais afetados.*",
+      "apoio": "Para manter a produção com 40 horas semanais, o setor precisaria repor 313,5 mil postos em tempo integral. Arroz, suínos e algodão lideram o impacto.",
+      "fonte": "Canal Rural / FGV Agro, 20/12/2026",
+      "foto": "catalogo/Imagens/06_Pessoas_lideranca_e_sucessao/06-023_equipe_trabalhando_em_campo",
+      "credito": "Amcaja (CC BY-SA 3.0)"
+    },
+    {
+      "selo": "Natal de calor e chuva",
+      "numero": "39 °C",
+      "titulo": "em Rondonópolis na quarta. *No RS, chuva acima de 200 mm até domingo.*",
+      "apoio": "17 municípios do MT com máximas de 5 °C a 6,9 °C acima do normal entre 22 e 25/12. No oeste, centro e sul gaúcho, o acumulado pode passar de 200 mm de 24 a 27/12.",
+      "fonte": "Canal Rural / Climatempo, 20/12/2026",
+      "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-011_horizonte_em_area_agricola",
+      "credito": "WordPress Photo Directory (CC0)"
+    },
+    {
+      "selo": "Morre Eliseu Alves",
+      "numero": "1973",
+      "titulo": "nasceu a Embrapa, com Eliseu Alves na 1ª diretoria. *Ele morreu no sábado, aos 95 anos.*",
+      "apoio": "Agrônomo pela UFV, presidiu a Embrapa de 1979 a 1985 e ajudou a construir a agricultura tropical que fez do Brasil potência em alimentos.",
+      "fonte": "Canal Rural, 19/12/2026",
+      "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-013_vista_aerea_de_talhoes_agricolas",
+      "credito": "U.S. Department of Agriculture (domínio público)"
+    }
+  ]
+}
