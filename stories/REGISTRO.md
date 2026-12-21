@@ -94,6 +94,7 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | sex 18/12 06:30 | Carrossel: renegociação de dívidas (CMN, prazo 16/04/2027); soja R$ 143 com dólar −1,75%; milho safrinha PR 2,95 mi ha (compilados/2026-12-18) | aprovado pelo Gino ("Sim", 17/12 ~23:16), IG publicado 06:30 (18104692193428633, sem Collab); FB publicado com atraso após "sim" do Gino (1494933203703982_122105293935580415) · trig_014C7cwnYTM7M1wGqZowbxtC. Comentários IG 7 dias: nenhum | |
 | sáb 19/12 06:30 | Carrossel: diesel x petróleo; soja R$ 145; CBS 10,4% (compilados/2026-12-19) | **perdido**: o "sim" do Gino chegou só sáb 19/12 ~21:38, depois do horário; não publicado | |
 | dom 20/12 06:30 | Carrossel: milho MT 7,56 mi ha (etanol); calor no MT 22–25/12; seca no Matopiba (compilados/2026-12-20) | publicado com atraso ~13:10 após "Sim publica" do Gino (sem Collab) · IG 18027755501928051 · FB 1494933203703982_122107370895580415 | |
+| seg 21/12 06:30 | Carrossel: escala 6×1 no agro (FGV Agro, +6,2%; Gino avisado do fundo político e manteve); Natal de calor e chuva; Eliseu Alves (compilados/2026-12-21) | aprovado pelo Gino ("Sim", 20/12 ~21:41), agendado trig_01KfS8DLFJE3zTYodFhqE9aa (sem Collab). Comentários IG 7 dias: nenhum | |
 
 ## Semana 21–27/12 (plano de arranque, aprovada pelo Gino em 20/12: "Aprovado")
 | Quando | Peça | Onde | Status | ids |
