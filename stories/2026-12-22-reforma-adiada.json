@@ -1,0 +1,27 @@
+{
+  "foto": "catalogo/Imagens/06_Pessoas_lideranca_e_sucessao/06-018_visita_tecnica_no_milharal",
+  "pos": "50% 50%",
+  "fonte": "Fonte: Canal Rural / Estadão Conteúdo · Foto: USDA NRCS Montana (domínio público)",
+  "credito": "USDA NRCS Montana (domínio público)",
+  "data": "21/12/2026",
+  "selo": "Reforma adiada",
+  "capa": "consequencia",
+  "destaque": "1º/03",
+  "titulo": "a CBS e o IBS ficaram para *1º de março de 2027.*",
+  "pontos": [
+    "Em janeiro e fevereiro continuam *PIS, Cofins, IPI e ICMS*, como em 2026. O adiamento é único e improrrogável.",
+    "O STF homologou o acordo na segunda (21); o plenário confirma até terça (22)."
+  ],
+  "clareza": "Dois meses a mais para *organizar notas e receitas por safra* antes do imposto novo.",
+  "visual": {
+    "layout": "bloco",
+    "cor": "verde",
+    "etiqueta": {
+      "topo": "CBS E IBS",
+      "valor": "1º/03/2027",
+      "base": "NOVA DATA"
+    },
+    "frase": "A reforma tributária *ficou para março.*",
+    "sub": "Em janeiro e fevereiro, nada muda: seguem PIS, Cofins e ICMS."
+  }
+}

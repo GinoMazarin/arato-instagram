@@ -1,0 +1,33 @@
+{
+  "data": "22/12",
+  "dia": "Terça",
+  "noticias": [
+    {
+      "selo": "Reforma tributária adiada",
+      "numero": "1º/03/2027",
+      "titulo": "é a nova data de início da CBS e do IBS. *Até lá, valem PIS, Cofins e ICMS.*",
+      "apoio": "O STF homologou o acordo nesta segunda (21); o plenário confirma até terça (22). O adiamento de 2 meses foi definido como único e improrrogável.",
+      "fonte": "Canal Rural / Estadão Conteúdo, 21/12/2026",
+      "foto": "catalogo/Imagens/04_Gestao_financeira/04-023_analise_de_orcamento_com_computador_e_calculadora",
+      "credito": "Digital Creators (CC BY 2.0)"
+    },
+    {
+      "selo": "Soja sobe com Chicago",
+      "numero": "R$ 146",
+      "titulo": "em Rondonópolis. *Chicago subiu até 2% com o clima no Brasil.*",
+      "apoio": "Mas a China comprou 35% menos soja do Brasil em novembro: 3,79 mi t, contra 5,85 mi t um ano antes. Negócios seguem lentos até a virada do ano.",
+      "fonte": "Canal Rural / Safras & Mercado, 21/12/2026",
+      "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-005_pulverizador_autopropelido_com_a_barra_aberta_contra_o_sol_baixo_numa_estrada_da_faze",
+      "credito": "United Soybean Board (CC BY 2.0)"
+    },
+    {
+      "selo": "Trigo: quebra no Sul",
+      "numero": "−39%",
+      "titulo": "na safra de trigo do Paraná, a pior em 20 anos. *No RS, a quebra passou de 50%.*",
+      "apoio": "O Sul colheu pouco mais de 3 mi t; o país consome mais de 10 mi t por ano. Produtores avaliam milho safrinha e canola no lugar do trigo.",
+      "fonte": "Canal Rural / Deral e Emater-RS, 21/12/2026",
+      "foto": "catalogo/Imagens/01_Lavouras_e_culturas/01-029_colheita_na_lavoura_de_trigo",
+      "credito": "Ian Sane (CC BY 2.0)"
+    }
+  ]
+}
