@@ -1,0 +1,33 @@
+{
+  "data": "23/12",
+  "dia": "Quarta",
+  "noticias": [
+    {
+      "selo": "Mais etanol de milho no MT",
+      "numero": "7 mi t",
+      "titulo": "de milho por ano é o que a FS passa a processar no MT. *A 4ª usina abriu em Campo Novo do Parecis.*",
+      "apoio": "Investimento de R$ 2 bilhões e 580 milhões de litros de etanol por ano. A 5ª usina, em Querência, deve começar em julho de 2027.",
+      "fonte": "Canal Rural / FS, 22/12/2026",
+      "foto": "catalogo/Imagens/03_Maquinas_e_infraestrutura/03-003_silos_para_armazenagem_de_graos",
+      "credito": "Chad Davis (CC BY 2.0)"
+    },
+    {
+      "selo": "Fertilizante adulterado",
+      "numero": "321 casos",
+      "titulo": "de adulteração de fertilizante entre 2021 e 2025. *Prejuízo de R$ 35 milhões.*",
+      "apoio": "Cerca de 90% dos casos foram no PR, MT, MS e SP; o Paraná concentrou 57%. Houve ainda 236 roubos e furtos de carga, 20% deles no MT.",
+      "fonte": "Canal Rural / Anda, 22/12/2026",
+      "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-007_barra_de_pulverizacao_aplicando_a_calda_sobre_o_solo_antes_do_plantio",
+      "credito": "Chafer Machinery (CC BY 2.0)"
+    },
+    {
+      "selo": "Soja parada até janeiro",
+      "numero": "R$ 143",
+      "titulo": "em Rondonópolis, queda de R$ 3. *Negócios só devem voltar entre 10 e 15/01.*",
+      "apoio": "Chicago devolveu a alta da véspera. Portos sem movimento, indústria parada e produtor fora do mercado, segundo a Safras & Mercado.",
+      "fonte": "Canal Rural / Safras & Mercado, 22/12/2026",
+      "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-010_vista_aerea_de_talhoes_agricolas",
+      "credito": "Forest and Kim Starr (CC BY 2.0)"
+    }
+  ]
+}

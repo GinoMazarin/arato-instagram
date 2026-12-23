@@ -95,6 +95,8 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | sáb 19/12 06:30 | Carrossel: diesel x petróleo; soja R$ 145; CBS 10,4% (compilados/2026-12-19) | **perdido**: o "sim" do Gino chegou só sáb 19/12 ~21:38, depois do horário; não publicado | |
 | dom 20/12 06:30 | Carrossel: milho MT 7,56 mi ha (etanol); calor no MT 22–25/12; seca no Matopiba (compilados/2026-12-20) | publicado com atraso ~13:10 após "Sim publica" do Gino (sem Collab) · IG 18027755501928051 · FB 1494933203703982_122107370895580415 | |
 | seg 21/12 06:30 | Carrossel: escala 6×1 no agro (FGV Agro, +6,2%; Gino avisado do fundo político e manteve); Natal de calor e chuva; Eliseu Alves (compilados/2026-12-21) | aprovado pelo Gino ("Sim", 20/12 ~21:41), publicado com atraso após "Sim" do Gino (sem Collab) · IG 18118917191234669 · FB 1494933203703982_122107782741580415 · trig_01KfS8DLFJE3zTYodFhqE9aa. Comentários IG 7 dias: nenhum | |
+| ter 22/12 06:30 | Carrossel: reforma adiada p/ 1º/03/2027; soja R$ 146; trigo PR −39% (compilados/2026-12-22) + Story e TikTok "reforma adiada" (stories/2026-12-22-reforma-adiada) | **perdido**: sem aprovação até 06:30; não publicado. Obs.: em 22/12 o julgamento do adiamento foi suspenso e vai ao plenário presencial em fevereiro (o adiamento segue valendo até lá) | |
+| qua 23/12 06:30 | Carrossel: 4ª usina de etanol de milho da FS no MT; fertilizante adulterado (Anda); soja R$ 143, negócios só em janeiro (compilados/2026-12-23) | aguardando aprovação | |
 
 ## Semana 21–27/12 (plano de arranque, aprovada pelo Gino em 20/12: "Aprovado")
 | Quando | Peça | Onde | Status | ids |
