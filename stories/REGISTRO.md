@@ -96,15 +96,15 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | dom 20/12 06:30 | Carrossel: milho MT 7,56 mi ha (etanol); calor no MT 22–25/12; seca no Matopiba (compilados/2026-12-20) | publicado com atraso ~13:10 após "Sim publica" do Gino (sem Collab) · IG 18027755501928051 · FB 1494933203703982_122107370895580415 | |
 | seg 21/12 06:30 | Carrossel: escala 6×1 no agro (FGV Agro, +6,2%; Gino avisado do fundo político e manteve); Natal de calor e chuva; Eliseu Alves (compilados/2026-12-21) | aprovado pelo Gino ("Sim", 20/12 ~21:41), publicado com atraso após "Sim" do Gino (sem Collab) · IG 18118917191234669 · FB 1494933203703982_122107782741580415 · trig_01KfS8DLFJE3zTYodFhqE9aa. Comentários IG 7 dias: nenhum | |
 | ter 22/12 06:30 | Carrossel: reforma adiada p/ 1º/03/2027; soja R$ 146; trigo PR −39% (compilados/2026-12-22) + Story e TikTok "reforma adiada" (stories/2026-12-22-reforma-adiada) | **perdido**: sem aprovação até 06:30; não publicado. Obs.: em 22/12 o julgamento do adiamento foi suspenso e vai ao plenário presencial em fevereiro (o adiamento segue valendo até lá) | |
-| qua 23/12 06:30 | Carrossel: 4ª usina de etanol de milho da FS no MT; fertilizante adulterado (Anda); soja R$ 143, negócios só em janeiro (compilados/2026-12-23) | aprovado pelo Gino ("Sim", 22/12 ~21:57), agendado trig_01YTDUyhyZeST61yf7vJMDzv (sem Collab) | |
+| qua 23/12 06:30 | Carrossel: 4ª usina de etanol de milho da FS no MT; fertilizante adulterado (Anda); soja R$ 143, negócios só em janeiro (compilados/2026-12-23) | aprovado pelo Gino ("Sim", 22/12 ~21:57), NÃO publicado às 06:30 (permissão sem resposta); aguardando o Gino · trig_01YTDUyhyZeST61yf7vJMDzv | |
 
 ## Semana 21–27/12 (plano de arranque, aprovada pelo Gino em 20/12: "Aprovado")
 | Quando | Peça | Onde | Status | ids |
 |---|---|---|---|---|
 | seg 21/12 05:30 | Reel "dívida rural" (planejamento/2026-12-21/seg-reel-divida.mp4) | IG + FB (Windsor) · TikTok (HeyGen) | publicado com atraso após "Sim" do Gino: IG 18107680901406655 (marcação @ginomigotto) · FB post 1494933203703982_122107781769580415 · TikTok agendado na HeyGen | trig_01G7TH4MUrLmayPcm8chQxuk · TikTok job 4ff26c3c9a7b4e1ab742f77da7e52d7b (o job b85a2dc1… foi cancelado por erro de digitação) · asset 77f5669a685243efa31a28558864cd05 |
 | seg 21/12 07:00 | Story "Reel novo" | IG + FB | publicado com atraso, depois do Reel · IG 17967262752011487 · FB story 2692823667821661 | trig_01MqyyMqUBY46berP19BuYHp |
-| qua 23/12 05:30 | Reel "frete" (qua-reel-frete.mp4, texto + trilha) | IG + FB + LinkedIn página (Windsor) · TikTok + LinkedIn Gino (HeyGen) | agendado | trig_01ALFxNaAXatzroN7yqKHpXw · TikTok 4611c2e4ea4042309ec24c29e62166df · LinkedIn Gino c8bbbfc64a3646d6a286116395e0b162 · asset 3ad8a8323a27490980d44f8542869645 |
-| qua 23/12 07:00 | Story "Reel novo" | IG + FB | agendado | trig_015dqBYrFU4m7rPDAcPxSEZN |
+| qua 23/12 05:30 | Reel "frete" (qua-reel-frete.mp4, texto + trilha) | IG + FB + LinkedIn página (Windsor) · TikTok + LinkedIn Gino (HeyGen) | IG/FB/LinkedIn página NÃO publicados às 05:30 (permissão sem resposta); aguardando o Gino · TikTok e LinkedIn Gino agendados na HeyGen | trig_01ALFxNaAXatzroN7yqKHpXw · TikTok 4611c2e4ea4042309ec24c29e62166df · LinkedIn Gino c8bbbfc64a3646d6a286116395e0b162 · asset 3ad8a8323a27490980d44f8542869645 |
+| qua 23/12 07:00 | Story "Reel novo" | IG + FB | não publicado às 07:00 (Reel não estava no ar) | trig_015dqBYrFU4m7rPDAcPxSEZN |
 | sex 25/12 12:00 | Story de Natal (sem Reel no Natal, aprovado) | IG + FB | agendado | trig_01SZW3Zf44HDY92QYeGvy2No |
 | dom 27/12 12:00 | Story leve | IG + FB | agendado | trig_01KPAtJ2mzD1CFsKQEmrLJgQ |
 
