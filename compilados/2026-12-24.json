@@ -1,0 +1,33 @@
+{
+  "data": "24/12",
+  "dia": "Quinta",
+  "noticias": [
+    {
+      "selo": "Crédito barrado",
+      "numero": "R$ 9 bi",
+      "titulo": "em crédito rural barrado em 2025 por checagem ambiental. *Tem produtor regular no meio.*",
+      "apoio": "Foram mais de 34 mil operações. A FGV aponta 14 falhas na checagem; em 2027 entra também o monitoramento por satélite (PRODES).",
+      "fonte": "Canal Rural / FGV Agro e Banco Central, 23/12/2026",
+      "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-015_vista_aerea_de_talhoes_agricolas",
+      "credito": "Forest and Kim Starr (CC BY 2.0)"
+    },
+    {
+      "selo": "Custo da soja no MT",
+      "numero": "R$ 8.210",
+      "titulo": "por hectare é o custo médio da soja no MT, alta de 6,6%. *O USDA manteve a safra em 184 mi t.*",
+      "apoio": "O custo é do Imea (outubro), citado pelo USDA. A área cresce 1,2%, abaixo da média de 4,2% dos últimos 5 anos, por juros e custos altos.",
+      "fonte": "Canal Rural / USDA e Imea, 23/12/2026",
+      "foto": "catalogo/Imagens/09_Paisagens_e_fundos/09-006_vista_aerea_de_talhoes_agricolas",
+      "credito": "Forest and Kim Starr (CC BY 2.0)"
+    },
+    {
+      "selo": "Calor puxa a soja",
+      "numero": "R$ 144",
+      "titulo": "em Rondonópolis, alta de R$ 1. *Chicago subiu 1,36% com a onda de calor no Brasil.*",
+      "apoio": "Sem negócios: preços só nominais. Para a Safras & Mercado, o mercado só volta a se mexer em 2027.",
+      "fonte": "Canal Rural / Safras & Mercado, 23/12/2026",
+      "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-014_estrutura_do_pivo_central_no_talhao",
+      "credito": "Michele Dorsey Walfred (CC BY 2.0)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "foto": "catalogo/Imagens/02_Operacoes_agricolas/02-021_tecnico_usa_sonda_no_solo",
+  "pos": "55% 50%",
+  "fonte": "Fonte: Canal Rural / FGV Agro e Banco Central · Foto: USDA NRCS Montana (domínio público)",
+  "credito": "USDA NRCS Montana (domínio público)",
+  "data": "23/12/2026",
+  "selo": "Crédito barrado",
+  "capa": "pergunta",
+  "destaque": "R$ 9 bi",
+  "titulo": "em crédito barrado por checagem ambiental. *Seu CAR está em dia?*",
+  "pontos": [
+    "Em 2025, mais de *34 mil operações* de crédito rural foram impedidas por exigências socioambientais (Banco Central).",
+    "A FGV achou *14 falhas* na checagem: tem produtor regular barrado. Em 2027 entra o monitoramento por satélite (PRODES)."
+  ],
+  "clareza": "Quem tem *CAR, documentos e contratos organizados* não perde o custeio por erro de cadastro.",
+  "visual": {
+    "layout": "foto",
+    "adesivo": "CRÉDITO BARRADO ⚠️",
+    "frase": "R$ 9 bi em crédito rural barrado. *Seu CAR está em dia?*",
+    "sub": "Tem produtor regular no meio. Confira o cadastro antes do custeio de 2027."
+  }
+}
