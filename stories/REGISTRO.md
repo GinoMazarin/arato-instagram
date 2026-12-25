@@ -107,7 +107,7 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | seg 21/12 07:00 | Story "Reel novo" | IG + FB | publicado com atraso, depois do Reel · IG 17967262752011487 · FB story 2692823667821661 | trig_01MqyyMqUBY46berP19BuYHp |
 | qua 23/12 05:30 | Reel "frete" (qua-reel-frete.mp4, texto + trilha) | IG + FB + LinkedIn página (Windsor) · TikTok + LinkedIn Gino (HeyGen) | publicado com atraso (~09:52) após "sim" do Gino: IG 18106388675185948 (aparece como VIDEO na API; marcação @ginomigotto) · FB post 1494933203703982_122108821533580415 · LinkedIn página NÃO publicado (Windsor sem conta linkedin_organic) · TikTok e LinkedIn Gino agendados na HeyGen | trig_01ALFxNaAXatzroN7yqKHpXw · TikTok 4611c2e4ea4042309ec24c29e62166df · LinkedIn Gino c8bbbfc64a3646d6a286116395e0b162 · asset 3ad8a8323a27490980d44f8542869645 |
 | qua 23/12 07:00 | Story "Reel novo" | IG + FB | publicado com atraso, depois do Reel · IG 18398418388224603 · FB story 29962282140121939 | trig_015dqBYrFU4m7rPDAcPxSEZN |
-| sex 25/12 12:00 | Story de Natal (sem Reel no Natal, aprovado) | IG + FB | agendado | trig_01SZW3Zf44HDY92QYeGvy2No |
+| sex 25/12 12:00 | Story de Natal (sem Reel no Natal, aprovado) | IG + FB | **publicado ~12:00** · IG 18141568384656526 · FB story 2006705880713376 | trig_01SZW3Zf44HDY92QYeGvy2No |
 | dom 27/12 12:00 | Story leve | IG + FB | agendado | trig_01KPAtJ2mzD1CFsKQEmrLJgQ |
 
 > Perguntas ao Gino (20/12), sem resposta ainda: clone para o Reel de quarta; parceiro de Collab; convites do kit enviados; perfil certo da Raccolto para Collab das notícias. LinkedIn da página do Arato sem conta selecionada no Windsor desde 18/12.
