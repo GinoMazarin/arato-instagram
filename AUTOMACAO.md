@@ -63,6 +63,9 @@ pela HeyGen (`publish_video_to_social_platforms`, plataforma `tiktok`), na mesma
 
 > ⏳ **Trilha dos vídeos** (Gino, 07/12): a trilha sintética precisa melhorar. Manter por enquanto; explorar alternativas (trilhas livres de direitos) depois.
 
+
+> **PAUSA (Gino, 25/12/2026: "pause tudo").** Rodada de notícias (trig_01CijwNWLKJYEzAxAn3WpUDV), planejamento semanal (trig_01Ufa3hXgjNCUX3UNpSpProV), relatório semanal (trig_01Gb9eky836vGAsyWyFFMkfz) e o Story de dom 27/12 (trig_01KPAtJ2mzD1CFsKQEmrLJgQ) estão **desativados**. Nada é publicado até o Gino pedir para retomar.
+
 ## PLANO DE ARRANQUE (Gino, 12/12/2026; vale a partir de seg 14/12) — substitui o PLANO ENXUTO
 Motivo: o @arato.agr tem 23 seguidores (Windsor, 12/12). Story só chega a quem já segue, então volume de Story não traz ninguém.
 Prioridade: Reels pensados para quem AINDA NÃO segue e semeadura com a rede do Gino (ver `planejamento/kit-semeadura.md`).
