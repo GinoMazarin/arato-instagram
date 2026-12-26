@@ -99,6 +99,7 @@ _(nenhum até 06/12/2026, rodada da tarde)_
 | qua 23/12 06:30 | Carrossel: 4ª usina de etanol de milho da FS no MT; fertilizante adulterado (Anda); soja R$ 143, negócios só em janeiro (compilados/2026-12-23) | aprovado pelo Gino ("Sim", 22/12 ~21:57), publicado com atraso após "sim" do Gino (sem Collab) · IG 18134801353871193 · FB 1494933203703982_122108822055580415 · trig_01YTDUyhyZeST61yf7vJMDzv | |
 | qui 24/12 06:30 | Carrossel: crédito barrado R$ 9 bi (FGV/BC); custo da soja MT R$ 8.210/ha e USDA 184 mi t; soja R$ 144 (compilados/2026-12-24) + Story e TikTok "crédito barrado" (stories/2026-12-24-credito-barrado) | **perdido**: sem aprovação até 06:30; não publicado | |
 | sex 25/12 06:30 | Carrossel de Natal | não produzido: véspera de Natal sem notícia relevante; proposto ao Gino pular o dia (fica só o Story de Natal das 12:00) | |
+| sáb 26/12 06:30 | Carrossel | não produzido: noticiário de Natal só com previsão do tempo; Gino sem responder desde 23/12; proposto pausar o carrossel até a volta dos negócios (~04/01) | |
 
 ## Semana 21–27/12 (plano de arranque, aprovada pelo Gino em 20/12: "Aprovado")
 | Quando | Peça | Onde | Status | ids |
