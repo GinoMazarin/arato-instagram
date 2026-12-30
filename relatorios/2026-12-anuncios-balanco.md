@@ -6,7 +6,7 @@
 
 ## Status
 - **Meta:** campanha "Arato | Tráfego | Demonstração" **PAUSADA em 25/12/2026** a pedido do Gino ("pausa tudo"), via Windsor (`pause_campaign`). Reversível.
-- **Google Ads:** pausa pedida pelo Gino em 25/12; feita por ele no Google Ads (não há conexão para fazer daqui).
+- **Google Ads:** PAUSADO pelo Gino (confirmado por ele após o pedido de 25/12/2026).
 
 ## Meta: card × vídeo
 | | Card "Incerteza 2027" (feeds) | Vídeo "Quanto sobrou" (Reels e Stories) | Total |
